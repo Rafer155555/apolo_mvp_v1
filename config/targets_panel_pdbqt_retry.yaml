@@ -1,0 +1,33 @@
+targets:
+  - query: BRAF
+    label: BRAF_Melanoma
+    uniprot_id: P15056
+    gene: BRAF
+    organism: Homo sapiens
+    disease: Melanoma
+    target_type: host
+    preferred_structure: 1UWH
+    structure_source: rcsb
+    preferred_chain: A
+
+  - query: DPP4
+    label: DPP4_Diabetes
+    uniprot_id: P27487
+    gene: DPP4
+    organism: Homo sapiens
+    disease: Diabetes tipo 2
+    target_type: host
+    preferred_structure: 4A5S
+    structure_source: rcsb
+    preferred_chain: A
+
+  - query: ERBB2
+    label: HER2_Cancer_Mama
+    uniprot_id: P04626
+    gene: ERBB2
+    organism: Homo sapiens
+    disease: Cancer de mama
+    target_type: host
+    preferred_structure: 3PP0
+    structure_source: rcsb
+    preferred_chain: A

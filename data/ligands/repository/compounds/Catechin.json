@@ -1,0 +1,15 @@
+{
+  "query": "Catechin",
+  "input_label": "Catechin",
+  "source": "PubChem",
+  "pubchem_cid": "9064",
+  "canonical_smiles": "C1C(C(OC2=CC(=CC(=C21)O)O)C3=CC(=C(C=C3)O)O)O",
+  "isomeric_smiles": "C1[C@@H]([C@H](OC2=CC(=CC(=C21)O)O)C3=CC(=C(C=C3)O)O)O",
+  "inchikey": "PFTAWBLQPZVEMU-DZGCQCFKSA-N",
+  "iupac_name": "(2R,3S)-2-(3,4-dihydroxyphenyl)-3,4-dihydro-2H-chromene-3,5,7-triol",
+  "molecular_formula": "C15H14O6",
+  "molecular_weight": "290.27",
+  "synonyms": "Cianidanol | CATECHIN | 154-23-4 | Catechuic acid | Catechinic acid | D-Catechin | Cianidol | (+)-Catechol | D-Catechol | (+)-Cyanidanol",
+  "title": "Cianidanol",
+  "stored_at": "2026-04-01T12:00:22"
+}

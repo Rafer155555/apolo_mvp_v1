@@ -1,0 +1,6 @@
+query,label,uniprot_id,pdb_id,organism
+EGFR,EGFR_Cancer_Pulmon,P00533,1M17,Homo sapiens
+HER2,HER2_Cancer_Mama,P04626,3PP0,Homo sapiens
+BRAF,BRAF_Melanoma,P15056,1UWH,Homo sapiens
+DPP4,DPP4_Diabetes,P27487,4A5S,Homo sapiens
+HIV1_Protease,HIV1_Protease_Global,P03366,1HSG,Human immunodeficiency virus 1

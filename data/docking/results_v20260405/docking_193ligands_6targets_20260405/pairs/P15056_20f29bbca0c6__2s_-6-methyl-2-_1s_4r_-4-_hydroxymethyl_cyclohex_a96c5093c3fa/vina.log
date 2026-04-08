@@ -1,0 +1,50 @@
+AutoDock Vina v1.2.7
+#################################################################
+# If you used AutoDock Vina in your work, please cite:          #
+#                                                               #
+# J. Eberhardt, D. Santos-Martins, A. F. Tillack, and S. Forli  #
+# AutoDock Vina 1.2.0: New Docking Methods, Expanded Force      #
+# Field, and Python Bindings, J. Chem. Inf. Model. (2021)       #
+# DOI 10.1021/acs.jcim.1c00203                                  #
+#                                                               #
+# O. Trott, A. J. Olson,                                        #
+# AutoDock Vina: improving the speed and accuracy of docking    #
+# with a new scoring function, efficient optimization and       #
+# multithreading, J. Comp. Chem. (2010)                         #
+# DOI 10.1002/jcc.21334                                         #
+#                                                               #
+# Please see https://github.com/ccsb-scripps/AutoDock-Vina for  #
+# more information.                                             #
+#################################################################
+
+Scoring function : vina
+Rigid receptor: C:\Users\rafer\Downloads\Pruebas GC\apolo_mvp_v1\data\targets\clean\20260404_trial_targets\pdbqt\receptor\1UWH_receptor.pdbqt
+Ligand: data\docking\results_v20260405\docking_193ligands_6targets_20260405\ligands\2s_-6-methyl-2-_1s_4r_-4-_hydroxymethyl_cyclohexyl_hept-5-en-2-ol_a96c5093c3fa.pdbqt
+Grid center: X 85.366 Y 37.333 Z 66.757
+Grid size  : X 26.615 Y 26.615 Z 26.615
+Grid space : 0.375
+Exhaustiveness: 16
+CPU: 0
+Verbosity: 1
+
+Computing Vina grid ... done.
+Performing docking (random seed: 20260401) ... 
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1       -7.361          0          0
+   2       -6.883      26.47      27.97
+   3       -6.771       2.23      7.208
+   4       -6.753      26.44       28.4
+   5       -6.536      19.69      21.49
+   6       -6.345      12.21      14.16
+   7       -6.195      26.93      28.03
+   8       -6.143      19.32      20.57
+   9       -6.115      14.69      16.54
+  10       -5.997      11.92      14.27
+
+--- STDERR ---

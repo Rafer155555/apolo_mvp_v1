@@ -1,0 +1,75 @@
+targets:
+  - query: EGFR
+    label: EGFR_Cancer_Pulmon
+    uniprot_id: P00533
+    gene: EGFR
+    organism: Homo sapiens
+    disease: Cancer de pulmon
+    target_type: host
+    preferred_structure: 1M17
+    structure_source: rcsb
+    preferred_chain: A
+    last_updated: 2026-04-01
+    therapeutic_relevance: Alta relevancia oncologica y validacion estructural abundante
+    reviewed_required: true
+    evidence_required: true
+
+  - query: ERBB2
+    label: HER2_Cancer_Mama
+    uniprot_id: P04626
+    gene: ERBB2
+    organism: Homo sapiens
+    disease: Cancer de mama
+    target_type: host
+    preferred_structure: 3PP0
+    structure_source: rcsb
+    preferred_chain: A
+    last_updated: 2026-04-01
+    therapeutic_relevance: Receptor de alta prioridad para tumores HER2 positivos
+    reviewed_required: true
+    evidence_required: true
+
+  - query: BRAF
+    label: BRAF_Melanoma
+    uniprot_id: P15056
+    gene: BRAF
+    organism: Homo sapiens
+    disease: Melanoma
+    target_type: host
+    preferred_structure: 1UWH
+    structure_source: rcsb
+    preferred_chain: A
+    last_updated: 2026-04-01
+    therapeutic_relevance: Quinasa oncogenica clave
+    reviewed_required: true
+    evidence_required: true
+
+  - query: DPP4
+    label: DPP4_Diabetes
+    uniprot_id: P27487
+    gene: DPP4
+    organism: Homo sapiens
+    disease: Diabetes tipo 2
+    target_type: host
+    preferred_structure: 4A5S
+    structure_source: rcsb
+    preferred_chain: A
+    last_updated: 2026-04-01
+    therapeutic_relevance: Blanco metabolico con sitio activo bien definido
+    reviewed_required: true
+    evidence_required: true
+
+  - query: NS3 Dengue
+    label: NS3_Dengue
+    uniprot_id: P29990
+    gene: NS3
+    organism: Dengue virus
+    disease: Dengue
+    target_type: pathogen
+    preferred_structure: AlphaFold
+    structure_source: alphafold
+    preferred_chain: A
+    last_updated: 2026-04-01
+    therapeutic_relevance: Proteasa/helicasa viral prioritaria para LATAM
+    reviewed_required: true
+    evidence_required: true

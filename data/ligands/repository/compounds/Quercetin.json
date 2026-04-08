@@ -1,0 +1,15 @@
+{
+  "query": "Quercetin",
+  "input_label": "Quercetin",
+  "source": "PubChem",
+  "pubchem_cid": "5280343",
+  "canonical_smiles": "C1=CC(=C(C=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O)O",
+  "isomeric_smiles": "C1=CC(=C(C=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O)O",
+  "inchikey": "REFJWTPEDVJJIY-UHFFFAOYSA-N",
+  "iupac_name": "2-(3,4-dihydroxyphenyl)-3,5,7-trihydroxychromen-4-one",
+  "molecular_formula": "C15H10O7",
+  "molecular_weight": "302.23",
+  "synonyms": "quercetin | 117-39-5 | Meletin | Sophoretin | Xanthaurine | Quercetine | Quercetol | Quertine | 2-(3,4-Dihydroxyphenyl)-3,5,7-trihydroxy-4H-chromen-4-one | Quercitin",
+  "title": "quercetin",
+  "stored_at": "2026-04-01T12:00:14"
+}

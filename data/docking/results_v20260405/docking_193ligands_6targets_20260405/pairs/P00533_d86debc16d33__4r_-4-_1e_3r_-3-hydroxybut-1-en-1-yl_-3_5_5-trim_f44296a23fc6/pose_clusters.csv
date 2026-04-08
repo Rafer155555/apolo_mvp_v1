@@ -1,0 +1,2 @@
+cluster_id,cluster_size,best_affinity_kcal_mol,representative_model_index,member_model_indices,representative_pose_path
+1,10,-6.355,1,1|2|3|4|5|6|7|8|9|10,data\docking\results_v20260405\docking_193ligands_6targets_20260405\pairs\P00533_d86debc16d33__4r_-4-_1e_3r_-3-hydroxybut-1-en-1-yl_-3_5_5-trim_f44296a23fc6\cluster_representatives\cluster_1_representative.pdbqt

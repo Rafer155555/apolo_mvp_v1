@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+venv/
+.venv/
+
+# Logs
+logs/
+*.log
+
+# Local editor / OS
+.DS_Store
+Thumbs.db
+
+# Generated outputs from future runs
+data/results/dti_screening/*/
+data/docking/results_v*/
+
+# Keep canonical historical run snapshots already included in this MVP by
+# re-adding them if the repo is versioned.
+!data/results/dti_screening/dti_full_20260401/
+!data/results/dti_screening/dti_full_20260401/**
+!data/results/dti_screening/dti_smoke_20260401/
+!data/results/dti_screening/dti_smoke_20260401/**
+!data/results/dti_screening/dti_193ligands_6targets_20260405/
+!data/results/dti_screening/dti_193ligands_6targets_20260405/**
+!data/docking/results_v20260401/
+!data/docking/results_v20260401/**
+!data/docking/results_v20260405/
+!data/docking/results_v20260405/**
+
+# Hugging Face / model caches
+data/models/**/.cache/
+
+# Large local model weights kept outside GitHub
+data/models/facebook_esm2_t33_650M_UR50D/model.safetensors

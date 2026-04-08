@@ -1,0 +1,15 @@
+{
+  "query": "Ellagic acid",
+  "input_label": "Ellagic_Acid",
+  "source": "PubChem",
+  "pubchem_cid": "5281855",
+  "canonical_smiles": "C1=C2C3=C(C(=C1O)O)OC(=O)C4=CC(=C(C(=C43)OC2=O)O)O",
+  "isomeric_smiles": "C1=C2C3=C(C(=C1O)O)OC(=O)C4=CC(=C(C(=C43)OC2=O)O)O",
+  "inchikey": "AFSDNFLWKVMVRB-UHFFFAOYSA-N",
+  "iupac_name": "6,7,13,14-tetrahydroxy-2,9-dioxatetracyclo[6.6.2.04,16.011,15]hexadeca-1(15),4,6,8(16),11,13-hexaene-3,10-dione",
+  "molecular_formula": "C14H6O8",
+  "molecular_weight": "302.19",
+  "synonyms": "ellagic acid | 476-66-4 | Benzoaric acid | Lagistase | Eleagic acid | Elagostasine | Alizarine Yellow | 2,3,7,8-Tetrahydroxychromeno[5,4,3-cde]chromene-5,10-dione | Gallogen | Acide ellagique",
+  "title": "ellagic acid",
+  "stored_at": "2026-04-01T12:00:17"
+}

@@ -1,0 +1,72 @@
+sources:
+  - species: Ilex guayusa
+    taxonomy_id: "287276"
+    region: Amazonia_Ecuatoriana
+    evidence: literatura_ecuatoriana
+    compounds:
+      - compound_name: Caffeine
+        plant_part: hojas
+        reported_activity: estimulante_antioxidante
+      - compound_name: Theobromine
+        plant_part: hojas
+        reported_activity: metilxantina_bioactiva
+      - compound_name: Chlorogenic acid
+        plant_part: hojas
+        reported_activity: antioxidante
+
+  - species: Chuquiraga jussieui
+    taxonomy_id: "1268583"
+    region: Andes_Ecuatorianos
+    evidence: literatura_ecuatoriana
+    compounds:
+      - compound_name: Quercetin
+        plant_part: flores
+        reported_activity: antiinflamatoria
+      - compound_name: Kaempferol
+        plant_part: flores
+        reported_activity: antioxidante
+
+  - species: Croton lechleri
+    taxonomy_id: "41684"
+    region: Amazonia_Ecuatoriana
+    evidence: literatura_ecuatoriana
+    compounds:
+      - compound_name: Catechin
+        plant_part: resina
+        reported_activity: cicatrizante
+      - compound_name: Epicatechin
+        plant_part: resina
+        reported_activity: antioxidante
+
+  - species: Cinchona officinalis
+    taxonomy_id: "13399"
+    region: Andes_Ecuatorianos
+    evidence: literatura_ecuatoriana
+    compounds:
+      - compound_name: Quinine
+        plant_part: corteza
+        reported_activity: antimalarica
+      - compound_name: Quinidine
+        plant_part: corteza
+        reported_activity: alcaloide_quinolinico
+
+  - species: Curcuma longa
+    taxonomy_id: "97180"
+    region: Cultivada_en_Ecuador
+    evidence: fitoterapia_regional
+    compounds:
+      - compound_name: Curcumin
+        plant_part: rizoma
+        reported_activity: antiinflamatoria
+
+  - species: Rubus glaucus
+    taxonomy_id: "32247"
+    region: Andes_Ecuatorianos
+    evidence: literatura_ecuatoriana
+    compounds:
+      - compound_name: Ellagic acid
+        plant_part: fruto
+        reported_activity: antioxidante
+      - compound_name: Gallic acid
+        plant_part: fruto
+        reported_activity: polifenol_bioactivo

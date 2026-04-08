@@ -1,0 +1,2 @@
+cluster_id,cluster_size,best_affinity_kcal_mol,representative_model_index,member_model_indices,representative_pose_path
+1,10,-8.083,1,1|2|3|4|5|6|7|8|9|10,C:\Users\rafer\Downloads\Pruebas GC\data\docking\results_v20260401\docking_top_hits_clustered_20260401\pairs\P15056__5280343\cluster_representatives\cluster_1_representative.pdbqt

@@ -1,0 +1,34 @@
+selection:
+  use_selected_only: true
+  docking_ready_only: true
+  probability_threshold: 0.75
+  top_n_per_target: 50
+  include_fallback_selected: false
+
+vina:
+  binary: ""
+  exhaustiveness: 16
+  num_modes: 10
+  energy_range: 3
+  seed: 20260401
+  cpu: 0
+  timeout_seconds: 600
+
+preparation:
+  ligand_embed_seed: 42
+  allow_receptor_fallback: true
+  cleanup_temp_files: true
+
+validation:
+  redocking_enabled: true
+  rmsd_threshold_a: 2.0
+  require_cocrystal_ligand: true
+  require_pass_for_screening: true
+
+postprocess:
+  pose_clustering_enabled: true
+  cluster_rmsd_threshold_a: 2.0
+  save_cluster_representatives: true
+
+checkpoint:
+  retry_failed: false

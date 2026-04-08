@@ -1,0 +1,10 @@
+resolved_label,cluster_id,is_cluster_representative,identity_smiles,pubchem_cid
+Caffeine,cluster_9,yes,Cn1c(=O)c2c(ncn2C)n(C)c1=O,
+Chlorogenic acid,cluster_8,yes,O=C(C=Cc1ccc(O)c(O)c1)OC1CC(O)(C(=O)O)CC(O)C1O,
+Quercetin,cluster_7,yes,O=c1c(O)c(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12,
+Kaempferol,cluster_6,yes,O=c1c(O)c(-c2ccc(O)cc2)oc2cc(O)cc(O)c12,
+Epicatechin,cluster_5,yes,Oc1cc(O)c2c(c1)OC(c1ccc(O)c(O)c1)C(O)C2,
+Quinine,cluster_4,yes,C=CC1CN2CCC1CC2C(O)c1ccnc2ccc(OC)cc12,
+Curcumin,cluster_3,yes,COc1cc(C=CC(=O)CC(=O)C=Cc2ccc(O)c(OC)c2)ccc1O,
+Ellagic acid,cluster_2,yes,O=c1cc(O)c2c(O)oc3c(=O)cc(O)c4c(O)oc1c2c43,
+α-copaene,cluster_1,yes,CC1=CCC2C3C(C(C)C)CCC2(C)C13,

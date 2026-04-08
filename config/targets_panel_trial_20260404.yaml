@@ -1,0 +1,60 @@
+targets:
+  - query: DPP4
+    label: DPP4_Diabetes
+    uniprot_id: P27487
+    gene: DPP4
+    organism: Homo sapiens
+    disease: Diabetes tipo 2
+    target_type: host
+    preferred_structure: 4A5S
+    structure_source: rcsb
+    preferred_chain: A
+    therapeutic_relevance: Bolsillo enzimatico profundo y altamente especifico. Excelente para validar puentes de hidrogeno.
+
+  - query: BRAF
+    label: BRAF_Melanoma
+    uniprot_id: P15056
+    gene: BRAF
+    organism: Homo sapiens
+    disease: Melanoma
+    target_type: host
+    preferred_structure: 1UWH
+    structure_source: rcsb
+    preferred_chain: A
+    therapeutic_relevance: Target clasico de inhibidores tipo 1. Valida el reposicionamiento de fitoquimicos.
+
+  - query: EGFR
+    label: EGFR_Cancer_Pulmon
+    uniprot_id: P00533
+    gene: EGFR
+    organism: Homo sapiens
+    disease: Cancer de pulmon
+    target_type: host
+    preferred_structure: 1M17
+    structure_source: rcsb
+    preferred_chain: A
+    therapeutic_relevance: Sitio activo amplio, permite evaluar polifarmacologia y clusters entropicos.
+
+  - query: NS3 Dengue
+    label: NS3_Dengue
+    uniprot_id: P29990
+    gene: NS3
+    organism: Dengue virus
+    disease: Dengue
+    target_type: pathogen
+    preferred_structure: 2JLQ
+    structure_source: rcsb
+    preferred_chain: A
+    therapeutic_relevance: Vital para la salud publica ecuatoriana. Su proteasa es un blanco terapeutico prioritario.
+
+  - query: Mpro SARS-CoV-2
+    label: Mpro_SARS_CoV_2
+    uniprot_id: P0DTD1
+    gene: Mpro
+    organism: Severe acute respiratory syndrome coronavirus 2
+    disease: COVID-19
+    target_type: pathogen
+    preferred_structure: 6LU7
+    structure_source: rcsb
+    preferred_chain: A
+    therapeutic_relevance: La proteasa principal del COVID. Cristalografia altamente validada y util para benchmarking de docking.

@@ -1,0 +1,3220 @@
+sources:
+- species: Ilex guayusa
+  taxonomy_id: ''
+  region: Ecuador
+  evidence: lotus_species_query_priority_20260404
+  compounds:
+  - compound_name: caffeine
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: thesal
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+- species: Croton lechleri
+  taxonomy_id: ''
+  region: Ecuador
+  evidence: lotus_species_query_priority_20260404
+  compounds:
+  - compound_name: stigmast-5-en-3-ol, (3β)-
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: sitosterol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: stigmast-5-en-3-ol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: sitogluside
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 2-{[1-(5-ethyl-6-methylheptan-2-yl)-9a,11a-dimethyl-1h,2h,3h,3ah,3bh,4h,6h,7h,8h,9h,9bh,10h,11h-cyclopenta[a]phenanthren-7-yl]oxy}-6-(hydroxymethyl)oxane-3,4,5-triol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (4ar,5s,6r,8ar)-5-[2-(furan-3-yl)ethyl]-5,6,8a-trimethyl-3,4,4a,6,7,8-hexahydronaphthalene-1-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 5-[2-(furan-3-yl)ethyl]-5,6,8a-trimethyl-3,4,4a,6,7,8-hexahydronaphthalene-1-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (9s)-4,5,15,16-tetramethoxy-10-methyl-10-azatetracyclo[7.7.1.0²,⁷.0¹³,¹⁷]heptadeca-1(16),2(7),3,5,13(17),14-hexaene
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 4,5,15,16-tetramethoxy-10-methyl-10-azatetracyclo[7.7.1.0²,⁷.0¹³,¹⁷]heptadeca-1(16),2(7),3,5,13(17),14-hexaene
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (+)-catechol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: gallocatechol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 3,16-dihydroxy-4,15-dimethoxy-10,10-dimethyl-10-azatetracyclo[7.7.1.0²,⁷.0¹³,¹⁷]heptadeca-1(16),2,4,6,13(17),14-hexaen-10-ium
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: magnoflorine
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: salutaridine
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 5-[2-(dimethylamino)ethyl]-7,14-dimethoxy-2,9-dioxatetracyclo[6.6.2.0⁴,¹⁶.0¹¹,¹⁵]hexadeca-1(15),4,6,8(16),11,13-hexaene-3,10-dione
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 4,15-dimethoxy-10-azatetracyclo[7.7.1.0²,⁷.0¹³,¹⁷]heptadeca-1(17),2(7),3,5,13,15-hexaene-5,16-diol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (4as,5s,6r,8ar)-5-[2-(furan-3-yl)ethyl]-5,6-dimethyl-4,4a,6,7,8,8a-hexahydro-3h-naphthalene-1-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (9s)-4,15-dimethoxy-10-methyl-10-azatetracyclo[7.7.1.0²,⁷.0¹³,¹⁷]heptadeca-1(16),2(7),3,5,13(17),14-hexaene-5,16-diol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 1-(5-ethyl-6-methylheptan-2-yl)-9a,11a-dimethyl-1h,2h,3h,3ah,3bh,4h,5h,8h,9h,9bh,10h,11h-cyclopenta[a]phenanthren-7-one
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: β-sitostenone
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (9ar,11ar)-1-[(2r,5r)-5-ethyl-6-methylheptan-2-yl]-9a,11a-dimethyl-1h,2h,3h,3ah,3bh,4h,5h,8h,9h,9bh,10h,11h-cyclopenta[a]phenanthren-7-one
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: epigallocatechin
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: tyrosol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: catechol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: ent-epicatechin
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (9r)-4,5,15,16-tetramethoxy-10-methyl-10-azatetracyclo[7.7.1.0²,⁷.0¹³,¹⁷]heptadeca-1(16),2(7),3,5,13(17),14-hexaene
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: methyl 4-(acetyloxy)-5'-(furan-3-yl)-2,4a-dimethyl-2'-oxo-2,3,4,7,8,8a-hexahydrospiro[naphthalene-1,3'-oxolane]-5-carboxylate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 4-hydroxy-4-(3-hydroxybutyl)-3,5,5-trimethylcyclohex-2-en-1-one
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (9s)-4,5,15-trimethoxy-10-methyl-10-azatetracyclo[7.7.1.0²,⁷.0¹³,¹⁷]heptadeca-1(16),2(7),3,5,13(17),14-hexaen-16-ol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: epigallocatechin
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (1s,4ar,5s,6r,8ar)-5-[2-(furan-3-yl)ethyl]-5,6,8a-trimethyl-octahydronaphthalene-1-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 4-(3-hydroxybutyl)-3,5,5-trimethylcyclohex-2-en-1-one
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 3-(3,4,5-trimethoxyphenyl)prop-2-en-1-ol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 3-(3,4,5-trimethoxyphenyl)propan-1-ol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 4-[2-(3,4-dihydroxyphenyl)-3,5,7-trihydroxy-3,4-dihydro-2h-1-benzopyran-8-yl]-2-(3,4,5-trihydroxyphenyl)-3,4-dihydro-2h-1-benzopyran-3,5,7-triol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 3-[(2s,3r)-2-(3,4-dimethoxyphenyl)-3-(hydroxymethyl)-7-methoxy-2,3-dihydro-1-benzofuran-5-yl]propan-1-ol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (2r,3s,4s)-2-(3,4-dihydroxyphenyl)-4-[(2r,3r)-2-(3,4-dihydroxyphenyl)-3,5,7-trihydroxy-3,4-dihydro-2h-1-benzopyran-8-yl]-3,4-dihydro-2h-1-benzopyran-3,5,7-triol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 2,4,6-trimethoxyphenol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (2r,3r,4r)-2-(3,4-dihydroxyphenyl)-4-[(2r,3r)-2-(3,4-dihydroxyphenyl)-3,5,7-trihydroxy-3,4-dihydro-2h-1-benzopyran-8-yl]-3,4-dihydro-2h-1-benzopyran-3,5,7-triol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (2e)-3-(3,4,5-trimethoxyphenyl)prop-2-en-1-ol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: methyl (1ar,3as,4r,5r,5's,7r,7as,7bs)-7-(acetyloxy)-5'-(furan-3-yl)-5,7a-dimethyl-2'-oxo-hexahydro-1ah-spiro[naphtho[1,2-b]oxirene-4,3'-oxolane]-7b-carboxylate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 3,4-dimethoxybenzenepropanol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (2r,3r)-2-(3,4-dihydroxyphenyl)-4-[(2r,3r)-2-(3,4-dihydroxyphenyl)-3,5,7-trihydroxy-3,4-dihydro-2h-1-benzopyran-8-yl]-3,4-dihydro-2h-1-benzopyran-3,5,7-triol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 1-(4-hydroxy-3-methoxyphenyl)-2-[4-(3-hydroxypropyl)-2-methoxyphenoxy]propane-1,3-diol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (2r,3s,4s)-2-(3,4-dihydroxyphenyl)-4-[(2r,3r)-3,5,7-trihydroxy-2-(3,4,5-trihydroxyphenyl)-3,4-dihydro-2h-1-benzopyran-8-yl]-3,4-dihydro-2h-1-benzopyran-3,5,7-triol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 3-[2-(3,4-dimethoxyphenyl)-3-(hydroxymethyl)-7-methoxy-2,3-dihydro-1-benzofuran-5-yl]propan-1-ol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 2-{2-[5-(hydroxymethyl)-1,2,4a-trimethyl-octahydronaphthalen-1-yl]ethyl}but-2-ene-1,4-diol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 8-[2-(3,4-dihydroxyphenyl)-3,5,7-trihydroxy-3,4-dihydro-2h-1-benzopyran-4-yl]-4-[3,5,7-trihydroxy-2-(3,4,5-trihydroxyphenyl)-3,4-dihydro-2h-1-benzopyran-8-yl]-2-(3,4,5-trihydroxyphenyl)-3,4-dihydro-2h-1-benzopyran-3,5,7-triol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (1s,2r)-1-(4-hydroxy-3-methoxyphenyl)-2-[4-(3-hydroxypropyl)-2-methoxyphenoxy]propane-1,3-diol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 4-[3,5,7-trihydroxy-2-(3,4,5-trihydroxyphenyl)-3,4-dihydro-2h-1-benzopyran-6-yl]-2-(3,4,5-trihydroxyphenyl)-3,4-dihydro-2h-1-benzopyran-3,5,7-triol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 2-(4-hydroxyphenyl)ethyl acetate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (1r,4ar,5s,6r,8ar)-5-[2-(furan-3-yl)ethyl]-5,6,8a-trimethyl-octahydronaphthalene-1-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 8-[3,5,7-trihydroxy-2-(3,4,5-trihydroxyphenyl)-3,4-dihydro-2h-1-benzopyran-4-yl]-4-[3,5,7-trihydroxy-2-(3,4,5-trihydroxyphenyl)-3,4-dihydro-2h-1-benzopyran-8-yl]-2-(3,4,5-trihydroxyphenyl)-3,4-dihydro-2h-1-benzopyran-3,5,7-triol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: methyl (1r,2r,4s,4ar,5's,8as)-4-(acetyloxy)-5'-(furan-3-yl)-2,4a-dimethyl-2'-oxo-2,3,4,7,8,8a-hexahydrospiro[naphthalene-1,3'-oxolane]-5-carboxylate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (2r,3s,4r)-8-[(2r,3s,4s)-2-(3,4-dihydroxyphenyl)-3,5,7-trihydroxy-3,4-dihydro-2h-1-benzopyran-4-yl]-4-[(2r,3s)-3,5,7-trihydroxy-2-(3,4,5-trihydroxyphenyl)-3,4-dihydro-2h-1-benzopyran-8-yl]-2-(3,4,5-trihydroxyphenyl)-3,4-dihydro-2h-1-benzopyran-3,5,7-triol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: veratryl alcohol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 3,4-dimethoxyphenol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 2-(3,4-dihydroxyphenyl)-4-[2-(3,4-dihydroxyphenyl)-3,5,7-trihydroxy-3,4-dihydro-2h-1-benzopyran-8-yl]-3,4-dihydro-2h-1-benzopyran-3,5,7-triol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (2z)-2-{2-[(1s,2r,4ar,8ar)-5-(hydroxymethyl)-1,2,4a-trimethyl-2,3,4,7,8,8a-hexahydronaphthalen-1-yl]ethyl}but-2-ene-1,4-diol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 2-{2-[5-(hydroxymethyl)-1,2,4a-trimethyl-2,3,4,7,8,8a-hexahydronaphthalen-1-yl]ethyl}but-2-ene-1,4-diol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 4,5,15-trimethoxy-10-methyl-10-azatetracyclo[7.7.1.0²,⁷.0¹³,¹⁷]heptadeca-1(16),2(7),3,5,13(17),14-hexaen-16-ol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: methyl (1ar,3as,4r,5r,5's,7s,7as,7bs)-7-(acetyloxy)-5'-(furan-3-yl)-5,7a-dimethyl-2'-oxo-hexahydro-1ah-spiro[naphtho[1,2-b]oxirene-4,3'-oxolane]-7b-carboxylate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl 2-(furan-3-yl)-6a,10b-dimethyl-4-oxo-1h,2h,4ah,5h,6h,9h,10h,10ah-naphtho[2,1-c]pyran-7-carboxylate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (4s)-4-hydroxy-4-[(3s)-3-hydroxybutyl]-3,5,5-trimethylcyclohex-2-en-1-one
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 4,15-dimethoxy-10-methyl-10-azatetracyclo[7.7.1.0²,⁷.0¹³,¹⁷]heptadeca-1(16),2(7),3,5,13(17),14-hexaene-5,16-diol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (4r)-4-[(3s)-3-hydroxybutyl]-3,5,5-trimethylcyclohex-2-en-1-one
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: methyl 7-(acetyloxy)-5'-(furan-3-yl)-5,7a-dimethyl-2'-oxo-hexahydro-1ah-spiro[naphtho[1,2-b]oxirene-4,3'-oxolane]-7b-carboxylate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (2r,3r,4r)-2-(3,4-dihydroxyphenyl)-4-[(2r,3s)-2-(3,4-dihydroxyphenyl)-3,5,7-trihydroxy-3,4-dihydro-2h-1-benzopyran-8-yl]-3,4-dihydro-2h-1-benzopyran-3,5,7-triol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (2s,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl (2s,4ar,6ar,10ar,10bs)-2-(furan-3-yl)-6a,10b-dimethyl-4-oxo-1h,2h,4ah,5h,6h,9h,10h,10ah-naphtho[2,1-c]pyran-7-carboxylate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (2r,3s,4r)-4-[(2s,3s)-3,5,7-trihydroxy-2-(3,4,5-trihydroxyphenyl)-3,4-dihydro-2h-1-benzopyran-6-yl]-2-(3,4,5-trihydroxyphenyl)-3,4-dihydro-2h-1-benzopyran-3,5,7-triol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (2r,3s,4s)-4-[(2r,3r)-2-(3,4-dihydroxyphenyl)-3,5,7-trihydroxy-3,4-dihydro-2h-1-benzopyran-8-yl]-2-(3,4,5-trihydroxyphenyl)-3,4-dihydro-2h-1-benzopyran-3,5,7-triol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 7-[(dimethylamino)methyl]-5,12-dimethoxy-2,9-dioxatetracyclo[6.6.2.0⁴,¹⁶.0¹¹,¹⁵]hexadeca-1(14),4(16),5,7,11(15),12-hexaene-3,10-dione
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (2r,3s,4r)-8-[(2r,3s,4s)-3,5,7-trihydroxy-2-(3,4,5-trihydroxyphenyl)-3,4-dihydro-2h-1-benzopyran-4-yl]-4-[(2r,3r)-3,5,7-trihydroxy-2-(3,4,5-trihydroxyphenyl)-3,4-dihydro-2h-1-benzopyran-8-yl]-2-(3,4,5-trihydroxyphenyl)-3,4-dihydro-2h-1-benzopyran-3,5,7-triol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (2s,3r)-2-(3,4-dimethoxyphenyl)-3-(hydroxymethyl)-5-(3-hydroxypropyl)-2,3-dihydro-1-benzofuran-7-ol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 4-hydroxy-4-(3-hydroxybut-1-en-1-yl)-3,3,5-trimethylcyclohexan-1-one
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 1,3,5-trimethoxybenzene
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 2-(3,4-dihydroxyphenyl)-4-[3,5,7-trihydroxy-2-(3,4,5-trihydroxyphenyl)-3,4-dihydro-2h-1-benzopyran-8-yl]-3,4-dihydro-2h-1-benzopyran-3,5,7-triol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (9s)-4,15-dimethoxy-10-azatetracyclo[7.7.1.0²,⁷.0¹³,¹⁷]heptadeca-1(17),2(7),3,5,13,15-hexaene-5,16-diol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 5-[2-(furan-3-yl)ethyl]-5,6,8a-trimethyl-octahydronaphthalene-1-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (4s,5s)-4-hydroxy-4-[(1e,3r)-3-hydroxybut-1-en-1-yl]-3,3,5-trimethylcyclohexan-1-one
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (2z)-2-{2-[(1s,2r,4ar,5s,8ar)-5-(hydroxymethyl)-1,2,4a-trimethyl-octahydronaphthalen-1-yl]ethyl}but-2-ene-1,4-diol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 2-[4-(3-hydroxypropyl)-2-methoxyphenoxy]propane-1,3-diol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+- species: Cinchona officinalis
+  taxonomy_id: ''
+  region: Ecuador
+  evidence: lotus_species_query_priority_20260404
+  compounds:
+  - compound_name: cinchonine
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: quinine
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: cinchonidine
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: quinidine
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: quinine
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: quin
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: '[(2r,5r)-5-ethenyl-1-azabicyclo[2.2.2]octan-2-yl](6-methoxyquinolin-4-yl)methanol'
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: '[(4s)-5-ethenyl-1-azabicyclo[2.2.2]octan-2-yl](quinolin-4-yl)methanol'
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: '[(2r,4s)-5-ethenyl-1-azabicyclo[2.2.2]octan-2-yl](quinolin-4-yl)methanol'
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+- species: Rubus glaucus
+  taxonomy_id: ''
+  region: Ecuador
+  evidence: lotus_species_query_priority_20260404
+  compounds:
+  - compound_name: quercetin 3-o-malonylglucoside
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 2-(3,4-dihydroxyphenyl)-5,7-dihydroxy-3-{[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}chromen-4-one
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 3-[(6-{[2-(3,4-dihydroxyphenyl)-5,7-dihydroxy-4-oxochromen-3-yl]oxy}-3,4,5-trihydroxyoxan-2-yl)methoxy]-3-oxopropanoic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: isoquercetin
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: galop
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 3,4,5,19,20,21,24,25,26,36,37,38-dodecahydroxy-8,16,29,34-tetraoxo-9,12,15,30,33-pentaoxaheptacyclo[33.3.1.0²,⁷.0¹⁰,³².0¹³,³¹.0¹⁷,²².0²³,²⁸]nonatriaconta-1(38),2(7),3,5,17,19,21,23(28),24,26,35(39),36-dodecaen-11-yl
+      3-{[3,4,5,19,20,21,24,25,26,36,37,38-dodecahydroxy-8,16,29,34-tetraoxo-11-(3,4,5-trihydroxybenzoyloxy)-9,12,15,30,33-pentaoxaheptacyclo[33.3.1.0²,⁷.0¹⁰,³².0¹³,³¹.0¹⁷,²².0²³,²⁸]nonatriaconta-1(39),2,4,6,17,19,21,23(28),24,26,35,37-dodecaen-27-yl]oxy}-4,5-dihydroxybenzoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: querciturone
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: miquelianin
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (10r,11s,13r,31r,32s)-3,4,5,19,20,21,24,25,26,36,37,38-dodecahydroxy-8,16,29,34-tetraoxo-9,12,15,30,33-pentaoxaheptacyclo[33.3.1.0²,⁷.0¹⁰,³².0¹³,³¹.0¹⁷,²².0²³,²⁸]nonatriaconta-1(38),2(7),3,5,17,19,21,23(28),24,26,35(39),36-dodecaen-11-yl
+      3-{[(10r,11s,13r,31r,32s)-3,4,5,19,20,21,24,25,26,36,37,38-dodecahydroxy-8,16,29,34-tetraoxo-11-(3,4,5-trihydroxybenzoyloxy)-9,12,15,30,33-pentaoxaheptacyclo[33.3.1.0²,⁷.0¹⁰,³².0¹³,³¹.0¹⁷,²².0²³,²⁸]nonatriaconta-1(38),2(7),3,5,17,19,21,23(28),24,26,35(39),36-dodecaen-27-yl]oxy}-4,5-dihydroxybenzoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+- species: Bursera graveolens
+  taxonomy_id: ''
+  region: Ecuador
+  evidence: lotus_species_query_priority_20260404
+  compounds:
+  - compound_name: amyrin
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 10-(2h-1,3-benzodioxol-5-yl)-2-methoxy-4,6,13-trioxatetracyclo[7.7.0.0³,⁷.0¹¹,¹⁵]hexadeca-1,3(7),8-trien-12-one
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (10s,11s,15r)-10-(2h-1,3-benzodioxol-4-yl)-4,6,13-trioxatetracyclo[7.7.0.0³,⁷.0¹¹,¹⁵]hexadeca-1,3(7),8-trien-12-one
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: lupeol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (10r,11s,15r)-10-(2h-1,3-benzodioxol-5-yl)-4,6,13-trioxatetracyclo[7.7.0.0³,⁷.0¹¹,¹⁵]hexadeca-1,3(7),8-trien-12-one
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: epilupeol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: kaempferol 3-o-β-d-xyloside
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: polygamain
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: lupeol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (6r,7ar)-7a-hydroxy-3,6-dimethyl-4,5,6,7-tetrahydro-1-benzofuran-2-one
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 2-(1-carboxy-1-methylethyl)-1-(carboxymethyl)-1,4a,4b,9,9-pentamethyl-3,4,5,6,7,8,10,10a,12,12a-decahydro-2h-chrysene-6a-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: hyperoside
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: polygamain
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (10r,11s,15r)-10-(2h-1,3-benzodioxol-5-yl)-2-methoxy-4,6,13-trioxatetracyclo[7.7.0.0³,⁷.0¹¹,¹⁵]hexadeca-1,3(7),8-trien-12-one
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (1r,2s,4as,4br,6ar,10ar,12ar)-2-(1-carboxy-1-methylethyl)-1-(carboxymethyl)-1,4a,4b,9,9-pentamethyl-3,4,5,6,7,8,10,10a,12,12a-decahydro-2h-chrysene-6a-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: avicularin
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (10s,11r,15r)-10-(2h-1,3-benzodioxol-4-yl)-2-methoxy-4,6,13-trioxatetracyclo[7.7.0.0³,⁷.0¹¹,¹⁵]hexadeca-1,3(7),8-trien-12-one
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 7a-hydroxy-3,6-dimethyl-4,5,6,7-tetrahydro-1-benzofuran-2-one
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: astragalin
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (1r,3ar,5ar,5br,7ar,9r,11ar,11br,13ar,13bs)-3a,5a,5b,8,8,11a-hexamethyl-1-(prop-1-en-2-yl)-hexadecahydrocyclopenta[a]chrysen-9-ol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+- species: Passiflora tripartita
+  taxonomy_id: ''
+  region: Ecuador
+  evidence: lotus_species_query_priority_20260404
+  compounds:
+  - compound_name: harmine
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: harmaline
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: isovitexin
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 1-methyl-3h,4h,9h-pyrido[3,4-b]indole
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: harmane
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: harmol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 2-phenyl-2-{[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}acetonitrile
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (s)-prunasin
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 2-(hydroxymethyl)-6-[2-methoxy-4-(prop-2-en-1-yl)phenoxy]oxane-3,4,5-triol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: prunasin
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+- species: Aristeguietia glutinosa
+  taxonomy_id: ''
+  region: Ecuador
+  evidence: lotus_species_query_priority_20260404
+  compounds:
+  - compound_name: (1z,6z,8s)-8-isopropyl-1-methyl-5-methylidenecyclodeca-1,6-diene
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (-)-germacrene d
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (3ar,9as,9br)-3a,6,6,9a-tetramethyl-octahydronaphtho[2,1-b]furan-2-one
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (2s,4ar,8ar)-2,5,5,8a-tetramethyl-1-[(2e)-3-methylpenta-2,4-dien-1-yl]-hexahydro-1h-naphthalen-2-ol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (1s,4ar,6r,8ar)-6-hydroxy-1-[(3s)-5-hydroxy-3-methylpentyl]-5,5,8a-trimethyl-1,4,4a,6,7,8-hexahydronaphthalene-2-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (1s,4as,6r,8ar)-1-[(3s)-5-hydroxy-3-methylpentyl]-5,5,8a-trimethyl-6-{[(2r,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}-1,4,4a,6,7,8-hexahydronaphthalene-2-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (1s,3as,3br,7s,9ar,9br,11ar)-3a,3b,6,6,9a-pentamethyl-1-(6-methylhepta-1,5-dien-2-yl)-dodecahydro-1h-cyclopenta[a]phenanthren-7-yl
+      acetate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (1s,4as,6r,8as)-1-[(3s)-5-hydroxy-3-methylpentyl]-5,5,8a-trimethyl-6-{[(2r,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}-1,4,4a,6,7,8-hexahydronaphthalene-2-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 6-hydroxy-1-(5-hydroxy-3-methylpentyl)-5,5,8a-trimethyl-1,4,4a,6,7,8-hexahydronaphthalene-2-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (5s)-1,5,8-trimethyl-4h,5h,5ah,6h,7h,9ah-naphtho[2,1-b]furan
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 1-(5-hydroxy-3-methylpentyl)-5,5,8a-trimethyl-6-{[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}-1,4,4a,6,7,8-hexahydronaphthalene-2-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+- species: Baccharis latifolia
+  taxonomy_id: ''
+  region: Ecuador
+  evidence: lotus_species_query_priority_20260404
+  compounds:
+  - compound_name: 2,5,7,10,15,15-hexamethyl-7-(4-methylpent-3-en-1-yl)-19-oxapentacyclo[14.2.1.0¹,¹⁴.0²,¹¹.0⁵,¹⁰]nonadecane
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (1r,2r,5s,7s,10r,11r,14r,16s)-2,5,7,10,15,15-hexamethyl-7-(4-methylpent-3-en-1-yl)-19-oxapentacyclo[14.2.1.0¹,¹⁴.0²,¹¹.0⁵,¹⁰]nonadecane
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: artepillin c
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 1-[(2s)-2-(prop-1-en-2-yl)-2,3-dihydro-1-benzofuran-5-yl]ethanone
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: tremetone
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: euparin
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (2s)-6-methyl-2-[(1s,4r)-4-(hydroxymethyl)cyclohexyl]hept-5-en-2-ol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (+)-preisocalamenediol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (2r)-6-methyl-2-[(1r,4r)-4-(hydroxymethyl)cyclohexyl]hept-5-en-2-ol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 5-[7-(acetyloxy)-2,5,5,8a-tetramethyl-1,4,4a,6,7,8-hexahydronaphthalen-1-yl]-3-methylpentyl
+      acetate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 4-(2-hydroxy-6-methylhept-5-en-2-yl)cyclohex-1-ene-1-carbaldehyde
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (3s,5r)-5-hydroxy-2-methyl-5-[(1r,4r)-4-[(acetyloxy)methyl]cyclohexyl]hex-1-en-3-yl
+      acetate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (2z,6z)-10-isopropyl-3,7-dimethylcyclodeca-2,6-dien-1-one
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 4-isopropyl-1-methylcyclodeca-2,7-dien-1-ol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 2-[4-(hydroxymethyl)cyclohexyl]-6-methylhept-5-en-2-ol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (4s)-4-[(2r)-2-hydroxy-6-methylhept-5-en-2-yl]cyclohex-1-ene-1-carbaldehyde
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 1-[(2s)-6-hydroxy-2-(prop-1-en-2-yl)-2,3-dihydro-1-benzofuran-5-yl]ethanone
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (2r,4ar,8r,8ar)-8-[(3s)-5-hydroxy-3-methylpentyl]-4,4,7,8a-tetramethyl-1,2,3,4a,5,8-hexahydronaphthalen-2-ol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 10-isopropyl-3,7-dimethylcyclodeca-2,6-dien-1-one
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: '[2-(2-hydroxy-4-methylphenyl)oxiran-2-yl]methyl 2-methylpropanoate'
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (2r,4ar,8r,8ar)-8-[(3s)-5-(acetyloxy)-3-methylpentyl]-4,4,7,8a-tetramethyl-1,2,3,4a,5,8-hexahydronaphthalen-2-yl
+      1-[(1s,4r)-4-[(2s)-2-hydroxy-6-methylhept-5-en-2-yl]cyclohexyl]methyl propanedioate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (1s,2e,4s,7e)-4-isopropyl-1-methylcyclodeca-2,7-dien-1-ol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: acoragermacrone
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: '[(1r,4r)-4-[(2r)-2-hydroxy-6-methylhept-5-en-2-yl]cyclohexyl]methyl
+      acetate'
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 8-[5-(acetyloxy)-3-methylpentyl]-4,4,7,8a-tetramethyl-1,2,3,4a,5,8-hexahydronaphthalen-2-yl
+      1-[4-(2-hydroxy-6-methylhept-5-en-2-yl)cyclohexyl]methyl propanedioate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 5-{4-[(acetyloxy)methyl]cyclohexyl}-5-hydroxy-2-methylhex-1-en-3-yl
+      acetate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (2r,4ar,8r,8as)-8-[(3s)-5-hydroxy-3-methylpentyl]-4,4,7,8a-tetramethyl-1,2,3,4a,5,8-hexahydronaphthalen-2-yl
+      1-[(1s,4r)-4-[(2s)-2-hydroxy-6-methylhept-5-en-2-yl]cyclohexyl]methyl propanedioate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 1-[6-hydroxy-2-(prop-1-en-2-yl)-2,3-dihydro-1-benzofuran-5-yl]ethanone
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (3s)-5-[(1r,4ar,7r,8ar)-7-(acetyloxy)-2,5,5,8a-tetramethyl-1,4,4a,6,7,8-hexahydronaphthalen-1-yl]-3-methylpentyl
+      acetate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: '[(2r)-2-(2-hydroxy-4-methylphenyl)oxiran-2-yl]methyl 2-methylpropanoate'
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: '[4-(2-hydroxy-6-methylhept-5-en-2-yl)cyclohexyl]methyl acetate'
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: (2r,4ar,8r,8as)-8-[(3s)-5-hydroxy-3-methylpentyl]-4,4,7,8a-tetramethyl-1,2,3,4a,5,8-hexahydronaphthalen-2-yl
+      1-methyl propanedioate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 8-(5-hydroxy-3-methylpentyl)-4,4,7,8a-tetramethyl-1,2,3,4a,5,8-hexahydronaphthalen-2-ol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+  - compound_name: 2-isopropyl-5-methyl-9-methylidenecyclodec-5-en-1-one
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for ecuador expansion
+    pubchem_cid: ''
+- species: Uncaria tomentosa
+  taxonomy_id: ''
+  region: Amazonia
+  evidence: lotus_species_query_priority_20260404
+  compounds:
+  - compound_name: ursolic acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: oleanolic acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (4as,6ar,6br,8ar,10s,12ar,12br,14bs)-2,2,6b,9,9,12a-hexamethyl-4a-({[(2s,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}carbonyl)-10-{[(2r,3r,4s,5r,6r)-3,4,5-trihydroxy-6-methyloxan-2-yl]oxy}-1,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydropicene-6a-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 1,8-dihydroxy-1,2,6a,6b,9,9,12a-heptamethyl-10-oxo-3,4,5,6,7,8,8a,11,12,12b,13,14b-dodecahydro-2h-picene-4a-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 1-{[3-ethenyl-5-(methoxycarbonyl)-2-{[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}-3,4-dihydro-2h-pyran-4-yl]methyl}-3h,4h,9h-pyrido[3,4-b]indole-3-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (4as,6ar,6br,8ar,10s,12ar,12br,14bs)-10-{[(2r,3r,4r,5r,6r)-3,4-dihydroxy-6-methyl-5-{[(2s,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}oxan-2-yl]oxy}-2,2,6b,9,9,12a-hexamethyl-1,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydropicene-4a,6a-dicarboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 1,2,6b,9,9,12a-hexamethyl-10-[(3,4,5-trihydroxy-6-methyloxan-2-yl)oxy]-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydro-1h-picene-4a,6a-dicarboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 7-methyl-1-{[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}-1h,4ah,5h,6h,7h,7ah-cyclopenta[c]pyran-4-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1s,2r,4as,6ar,6br,8ar,10s,12ar,12br,14bs)-10-hydroxy-1,2,6b,9,9,12a-hexamethyl-6a-({[(2s,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}carbonyl)-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydro-1h-picene-4a-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl 2-{6'-ethyl-2-hydroxy-3',5',6',7',8',8'a-hexahydro-2'h-spiro[indole-3,1'-indolizin]-7'-yl}-3-methoxyprop-2-enoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1r,2r,4as,6as,6br,8r,8ar,12ar,12br,14bs)-1,8-dihydroxy-1,2,6a,6b,9,9,12a-heptamethyl-10-oxo-3,4,5,6,7,8,8a,11,12,12b,13,14b-dodecahydro-2h-picene-4a-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 10-hydroxy-1,2,6b,9,9,12a-hexamethyl-6a-({[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}carbonyl)-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydro-1h-picene-4a-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1s,2r,4as,6ar,6br,8ar,10s,12ar,12br,14bs)-10-{[(2r,3r,4r,5r,6r)-3,4-dihydroxy-6-methyl-5-{[(2s,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}oxan-2-yl]oxy}-1,2,6b,9,9,12a-hexamethyl-4a-({[(2s,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}carbonyl)-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydro-1h-picene-6a-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 10-[(3,4-dihydroxy-6-methyl-5-{[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}oxan-2-yl)oxy]-2,2,6b,9,9,12a-hexamethyl-4a-({[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}carbonyl)-1,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydropicene-6a-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1s,2r,4as,6ar,6br,8ar,10s,12ar,12br,14bs)-1,2,6b,9,9,12a-hexamethyl-10-{[(2r,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydro-1h-picene-4a,6a-dicarboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 1,8,10-trihydroxy-1,2,6a,6b,9,9,12a-heptamethyl-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydropicene-4a-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 1,10-dihydroxy-9-(hydroxymethyl)-1,2,6a,6b,9,12a-hexamethyl-8-oxo-3,4,5,6,7,8a,10,11,12,12b,13,14b-dodecahydro-2h-picene-4a-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 1,8,10-trihydroxy-12a-(hydroxymethyl)-1,2,6a,6b,9,9-hexamethyl-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydropicene-4a-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1s,2r,4as,6ar,6br,8ar,10s,12ar,12br,14bs)-10-{[(2r,3r,4s,5r,6r)-3,5-dihydroxy-6-methyl-4-{[(2s,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}oxan-2-yl]oxy}-1,2,6b,9,9,12a-hexamethyl-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydro-1h-picene-4a,6a-dicarboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1s,4ar,6as,6br,8ar,9r,10s,12ar,12br,14bs)-1,10-dihydroxy-9-(hydroxymethyl)-2,2,6a,6b,9,12a-hexamethyl-8-oxo-3,4,5,6,7,8a,10,11,12,12b,13,14b-dodecahydro-1h-picene-4a-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1s,2r,4as,6ar,6br,8ar,10s,12ar,12br,14bs)-10-{[(2r,3r,4s,5r,6r)-3,5-dihydroxy-6-methyl-4-{[(2s,3r,4s,5r,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}oxan-2-yl]oxy}-1,2,6b,9,9,12a-hexamethyl-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydro-1h-picene-4a,6a-dicarboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (1's,3s,4'as,5'ar,10'as)-2-hydroxy-1'-methyl-1',4'a,5',5'a,7',8',10',10'a-octahydrospiro[indole-3,6'-pyrano[3,4-f]indolizine]-4'-carboxylate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 5-hydroxy-10-methoxy-2,6b,9,9,12a-pentamethyl-1-methylidene-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydropicene-4a,6a-dicarboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1r,2r,4as,6as,6br,8r,8ar,10s,12ar,12br,14bs)-1,8,10-trihydroxy-1,2,6a,6b,9,9,12a-heptamethyl-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydropicene-4a-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 1-{[3-ethenyl-5-(methoxycarbonyl)-2-{[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}-3,4-dihydro-2h-pyran-4-yl]methyl}-1h,2h,3h,4h,9h-pyrido[3,4-b]indole-3-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 10-[(3,4-dihydroxy-6-methyl-5-{[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}oxan-2-yl)oxy]-2,2,6b,9,9,12a-hexamethyl-1,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydropicene-4a,6a-dicarboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1r,2r,4as,6as,6br,8ar,9r,10s,12ar,12br,14bs)-1,10-dihydroxy-9-(hydroxymethyl)-1,2,6a,6b,9,12a-hexamethyl-8-oxo-3,4,5,6,7,8a,10,11,12,12b,13,14b-dodecahydro-2h-picene-4a-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1s,2r,4as,6ar,6br,8ar,10s,12ar,12br,14bs)-1,2,6b,9,9,12a-hexamethyl-10-{[(2r,3r,4r,5r,6s)-3,4,5-trihydroxy-6-methyloxan-2-yl]oxy}-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydro-1h-picene-4a,6a-dicarboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (4s,5r,6s)-5-ethenyl-4-{9h-pyrido[3,4-b]indol-1-ylmethyl}-6-{[(2s,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}-5,6-dihydro-4h-pyran-3-carboxylate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (2s,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl (4as,6br,8ar,10s,12ar,12br,14bs)-10-{[(2r,3r,4r,5r,6r)-3,4-dihydroxy-6-methyl-5-{[(2s,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}oxan-2-yl]oxy}-2,2,6b,9,9,12a-hexamethyl-3,4,5,6,7,8,8a,10,11,12,12b,13,14,14b-tetradecahydro-1h-picene-4a-carboxylate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1r,2r,4as,6as,6br,8r,8ar,10s,12as,12bs,14bs)-1,8,10-trihydroxy-12a-(hydroxymethyl)-1,2,6a,6b,9,9-hexamethyl-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydropicene-4a-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 10-[(3,5-dihydroxy-6-methyl-4-{[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}oxan-2-yl)oxy]-1,2,6b,9,9,12a-hexamethyl-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydro-1h-picene-4a,6a-dicarboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl 10-[(3,4-dihydroxy-6-methyl-5-{[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}oxan-2-yl)oxy]-2,2,6b,9,9,12a-hexamethyl-3,4,5,6,7,8,8a,10,11,12,12b,13,14,14b-tetradecahydro-1h-picene-4a-carboxylate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1r,2r,4as,6as,6br,8ar,9s,10s,12ar,12br,14bs)-9-formyl-1,10-dihydroxy-1,2,6a,6b,9,12a-hexamethyl-8-oxo-3,4,5,6,7,8a,10,11,12,12b,13,14b-dodecahydro-2h-picene-4a-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (3s)-1-{[(2s,3r,4s)-3-ethenyl-5-(methoxycarbonyl)-2-{[(2s,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}-3,4-dihydro-2h-pyran-4-yl]methyl}-3h,4h,9h-pyrido[3,4-b]indole-3-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 7-deoxyloganic acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (1's,3s,4'as,5'as,10'as)-2-hydroxy-1'-methyl-1',4'a,5',5'a,7',8',10',10'a-octahydrospiro[indole-3,6'-pyrano[3,4-f]indolizine]-4'-carboxylate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1s,2r,4as,6as,6br,8ar,10s,12as,12br,14bs)-10-hydroxy-1,2,6b,9,9,12a-hexamethyl-7-oxo-1,2,3,4,5,6,8,8a,10,11,12,12b,13,14b-tetradecahydropicene-4a,6a-dicarboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl 10-[(3,4-dihydroxy-6-methyl-5-{[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}oxan-2-yl)oxy]-1,2,6b,9,9,12a-hexamethyl-1,2,3,4,5,6,7,8,8a,10,11,12,12b,13,14,14b-hexadecahydropicene-4a-carboxylate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 1,2,6b,9,9,12a-hexamethyl-4a-({[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}carbonyl)-10-[(3,4,5-trihydroxy-6-methyloxan-2-yl)oxy]-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydro-1h-picene-6a-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: mitraphylline
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1s,2r,4as,6ar,6br,8ar,10s,12ar,12br,14bs)-10-{[(2s,3r,4s,5r,6s)-3,4-dihydroxy-6-methyl-5-{[(2s,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}oxan-2-yl]oxy}-1,2,6b,9,9,12a-hexamethyl-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydro-1h-picene-4a,6a-dicarboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl 5-ethenyl-4-{9h-pyrido[3,4-b]indol-1-ylmethyl}-6-{[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}-5,6-dihydro-4h-pyran-3-carboxylate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 1,2,6b,9,9,12a-hexamethyl-10-{[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydro-1h-picene-4a,6a-dicarboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (1's,3r,4'as,5'as,10'as)-2-hydroxy-1'-methyl-1',4'a,5',5'a,7',8',10',10'a-octahydrospiro[indole-3,6'-pyrano[3,4-f]indolizine]-4'-carboxylate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 10-[(3,4-dihydroxy-6-methyl-5-{[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}oxan-2-yl)oxy]-1,2,6b,9,9,12a-hexamethyl-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydro-1h-picene-4a,6a-dicarboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1r,2r,4as,6as,6br,8r,8ar,9s,10s,12ar,12br,14bs)-9-formyl-1,8,10-trihydroxy-1,2,6a,6b,9,12a-hexamethyl-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydropicene-4a-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1s,2r,4as,6ar,6br,8ar,10s,12ar,12br,14bs)-10-{[(2r,3r,4r,5s,6s)-3,5-dihydroxy-6-methyl-4-{[(2s,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}oxan-2-yl]oxy}-1,2,6b,9,9,12a-hexamethyl-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydro-1h-picene-4a,6a-dicarboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (3r,4's,4'ar,10'as,10'bs)-2-hydroxy-4'-methyl-4',4'a,5',6',8',9',10'a,10'b-octahydrospiro[indole-3,10'-pyrano[3,4-g]indolizine]-1'-carboxylate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (2s,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl (1s,2r,4as,6br,8ar,10s,12ar,12br,14bs)-10-{[(2r,3r,4r,5r,6r)-3,4-dihydroxy-6-methyl-5-{[(2s,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}oxan-2-yl]oxy}-1,2,6b,9,9,12a-hexamethyl-1,2,3,4,5,6,7,8,8a,10,11,12,12b,13,14,14b-hexadecahydropicene-4a-carboxylate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1s,2r,4as,6ar,6br,8ar,10s,12ar,12br,14bs)-10-{[(2r,3r,4r,5r,6r)-3,4-dihydroxy-6-methyl-5-{[(2s,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}oxan-2-yl]oxy}-1,2,6b,9,9,12a-hexamethyl-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydro-1h-picene-4a,6a-dicarboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl 2-hydroxy-1'-methyl-1',4'a,5',5'a,7',8',10',10'a-octahydrospiro[indole-3,6'-pyrano[3,4-f]indolizine]-4'-carboxylate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1s,3s)-1-{[(2s,3r,4s)-3-ethenyl-5-(methoxycarbonyl)-2-{[(2s,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}-3,4-dihydro-2h-pyran-4-yl]methyl}-1h,2h,3h,4h,9h-pyrido[3,4-b]indole-3-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (2r,4ar,5r,6ar,6br,8ar,10s,12ar,12br,14bs)-5-hydroxy-10-methoxy-2,6b,9,9,12a-pentamethyl-1-methylidene-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydropicene-4a,6a-dicarboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 10-[(3,5-dihydroxy-6-methyl-4-{[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}oxan-2-yl)oxy]-1,2,6b,9,9,12a-hexamethyl-6a-({[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}carbonyl)-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydro-1h-picene-4a-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 10-[(3,4-dihydroxy-6-methyl-5-{[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}oxan-2-yl)oxy]-1,2,6b,9,9,12a-hexamethyl-4a-({[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}carbonyl)-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydro-1h-picene-6a-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (4as,6ar,6br,8ar,10s,12ar,12br,14bs)-10-{[(2r,3r,4r,5r,6r)-3,4-dihydroxy-6-methyl-5-{[(2s,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}oxan-2-yl]oxy}-2,2,6b,9,9,12a-hexamethyl-4a-({[(2s,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}carbonyl)-1,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydropicene-6a-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 2,2,6b,9,9,12a-hexamethyl-4a-({[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}carbonyl)-10-[(3,4,5-trihydroxy-6-methyloxan-2-yl)oxy]-1,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydropicene-6a-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 9-formyl-1,8,10-trihydroxy-1,2,6a,6b,9,12a-hexamethyl-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydropicene-4a-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: rhyncophylline
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 10-hydroxy-1,2,6b,9,9,12a-hexamethyl-7-oxo-1,2,3,4,5,6,8,8a,10,11,12,12b,13,14b-tetradecahydropicene-4a,6a-dicarboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 9-formyl-1,10-dihydroxy-1,2,6a,6b,9,12a-hexamethyl-8-oxo-3,4,5,6,7,8a,10,11,12,12b,13,14b-dodecahydro-2h-picene-4a-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl 2-hydroxy-4'-methyl-4',4'a,5',6',8',9',10'a,10'b-octahydrospiro[indole-3,10'-pyrano[3,4-g]indolizine]-1'-carboxylate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 1,10-dihydroxy-9-(hydroxymethyl)-2,2,6a,6b,9,12a-hexamethyl-8-oxo-3,4,5,6,7,8a,10,11,12,12b,13,14b-dodecahydro-1h-picene-4a-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1s,2r,4as,6ar,6br,8ar,10s,12ar,12br,14bs)-10-{[(2r,3r,4r,5s,6s)-3,5-dihydroxy-6-methyl-4-{[(2s,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}oxan-2-yl]oxy}-1,2,6b,9,9,12a-hexamethyl-6a-({[(2s,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}carbonyl)-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydro-1h-picene-4a-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (1's,3r,4'as,5'as,10'ar)-2-hydroxy-1'-methyl-1',4'a,5',5'a,7',8',10',10'a-octahydrospiro[indole-3,6'-pyrano[3,4-f]indolizine]-4'-carboxylate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1s,2r,4as,6ar,6br,8ar,10s,12ar,12br,14bs)-1,2,6b,9,9,12a-hexamethyl-4a-({[(2s,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}carbonyl)-10-{[(2r,3r,4s,5s,6r)-3,4,5-trihydroxy-6-methyloxan-2-yl]oxy}-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydro-1h-picene-6a-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (-)-epigallocatechin gallate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: quinovic acid glycoside 2
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1s,2r,4as,6ar,6br,8ar,10s,12ar,12br,14bs)-1,2,6b,9,9,12a-hexamethyl-6a-({[(2s,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}carbonyl)-10-{[(2r,3r,4s,5s,6r)-3,4,5-trihydroxy-6-methyloxan-2-yl]oxy}-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydro-1h-picene-4a-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (3r)-2-hydroxy-1'-methyl-1',4'a,5',5'a,7',8',10',10'a-octahydrospiro[indole-3,6'-pyrano[3,4-f]indolizine]-4'-carboxylate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (2e)-2-[(3r,6'r,7's)-6'-ethyl-2-hydroxy-3',5',6',7',8',8'a-hexahydro-2'h-spiro[indole-3,1'-indolizin]-7'-yl]-3-methoxyprop-2-enoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (2z)-2-[(2s,3r,12bs)-3-ethenyl-1h,2h,3h,4h,6h,7h,12h,12bh-indolo[2,3-a]quinolizin-2-yl]-3-methoxyprop-2-enoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: akuammigine
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (2e)-2-[(6'r,7's)-6'-ethyl-2-hydroxy-3',5',6',7',8',8'a-hexahydro-2'h-spiro[indole-3,1'-indolizin]-7'-yl]-3-methoxyprop-2-enoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (2e)-2-[(2s,12bs)-3-ethyl-1h,2h,3h,4h,6h,7h,12h,12bh-indolo[2,3-a]quinolizin-2-yl]-3-methoxyprop-2-enoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (1'r,3s,4'as,5'as,10'ar)-2-hydroxy-1'-methyl-1',4'a,5',5'a,7',8',10',10'a-octahydrospiro[indole-3,6'-pyrano[3,4-f]indolizine]-4'-carboxylate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (1's,3r,4'as,5'ar,10'as)-2-hydroxy-1'-methyl-1',4'a,5',5'a,7',8',10',10'a-octahydrospiro[indole-3,6'-pyrano[3,4-f]indolizine]-4'-carboxylate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (2z)-2-[(2s,3r,12br)-3-ethyl-1h,2h,3h,4h,6h,7h,12h,12bh-indolo[2,3-a]quinolizin-2-yl]-3-methoxyprop-2-enoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl 2-[(3r,8'ar)-6'-ethyl-2-hydroxy-3',5',6',7',8',8'a-hexahydro-2'h-spiro[indole-3,1'-indolizin]-7'-yl]-3-methoxyprop-2-enoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1s,2r,4as,6ar,6br,8ar,10s,12ar,12br,14bs)-10-{[(2r,3r,4s,5s,6r)-3,5-dihydroxy-6-methyl-4-{[(2s,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}oxan-2-yl]oxy}-1,2,6b,9,9,12a-hexamethyl-6a-({[(2s,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}carbonyl)-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydro-1h-picene-4a-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1s,2r,4as,6ar,6br,8ar,10s,12ar,12br,14bs)-1,2,6b,9,9,12a-hexamethyl-10-{[(2r,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}-4a-({[(2s,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}carbonyl)-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydro-1h-picene-6a-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1s,2r,4as,6ar,6br,8ar,10s,12ar,12br,14bs)-1,2,6b,9,9,12a-hexamethyl-4a-({[(2s,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}carbonyl)-10-{[(2r,3r,4s,5r,6r)-3,4,5-trihydroxy-6-methyloxan-2-yl]oxy}-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydro-1h-picene-6a-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (2e)-2-[(3s,6'r,7's,8'as)-6'-ethenyl-2-hydroxy-3',5',6',7',8',8'a-hexahydro-2'h-spiro[indole-3,1'-indolizin]-7'-yl]-3-methoxyprop-2-enoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1s,2r,4as,6ar,6br,8ar,10s,12ar,12br,14bs)-10-{[(2r,3r,4s,5s,6r)-3,5-dihydroxy-6-methyl-4-{[(2s,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}oxan-2-yl]oxy}-1,2,6b,9,9,12a-hexamethyl-4a-({[(2s,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}carbonyl)-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydro-1h-picene-6a-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1r,8r,9r)-1,9-bis(3,4-dihydroxyphenyl)-6,8-dihydroxy-1h,2h,7h,8h,9h,10h-naphtho[2,1-b]pyran-3-one
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (2e)-2-[(3r,6'r,7's,8'as)-6'-ethenyl-2-hydroxy-3',5',6',7',8',8'a-hexahydro-2'h-spiro[indole-3,1'-indolizin]-7'-yl]-3-methoxyprop-2-enoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl 2-[(2r,3r,12bs)-3-ethenyl-1h,2h,3h,4h,6h,7h,12h,12bh-indolo[2,3-a]quinolizin-2-yl]-3-methoxyprop-2-enoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1s,2r,4as,6ar,6br,8ar,10s,12ar,12br,14bs)-1,2,6b,9,9,12a-hexamethyl-10-{[(2r,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}-6a-({[(2s,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}carbonyl)-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydro-1h-picene-4a-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (2e)-2-[(6'r,7's,8'as)-6'-ethyl-2-hydroxy-3',5',6',7',8',8'a-hexahydro-2'h-spiro[indole-3,1'-indolizin]-7'-yl]-3-methoxyprop-2-enoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (4s,5s,6r)-5-ethenyl-4-{9h-pyrido[3,4-b]indol-1-ylmethyl}-6-{[(2s,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}-5,6-dihydro-4h-pyran-3-carboxylate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (2e)-2-[(6'r,7's)-6'-ethenyl-2-hydroxy-3',5',6',7',8',8'a-hexahydro-2'h-spiro[indole-3,1'-indolizin]-7'-yl]-3-methoxyprop-2-enoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (2e)-2-[(6's,7's)-6'-ethyl-2-hydroxy-3',5',6',7',8',8'a-hexahydro-2'h-spiro[indole-3,1'-indolizin]-7'-yl]-3-methoxyprop-2-enoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (1's,3s,5'as,10'as)-2-hydroxy-1'-methyl-1',4'a,5',5'a,7',8',10',10'a-octahydrospiro[indole-3,6'-pyrano[3,4-f]indolizine]-4'-carboxylate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 23-aldehydepomolic acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1s,8r,9r)-1,9-bis(3,4-dihydroxyphenyl)-6,8-dihydroxy-1h,2h,7h,8h,9h,10h-naphtho[2,1-b]pyran-3-one
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1s,3s)-1-{[(2s,3s,4s)-3-ethenyl-5-(methoxycarbonyl)-2-{[(2s,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}-3,4-dihydro-2h-pyran-4-yl]methyl}-1h,2h,3h,4h,9h-pyrido[3,4-b]indole-3-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: hirsutine
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+- species: Uncaria guianensis
+  taxonomy_id: ''
+  region: Amazonia
+  evidence: lotus_species_query_priority_20260404
+  compounds:
+  - compound_name: ajmalicine
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 19-epi-ajmalicine
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (1r,15r,16s,20s)-16-methyl-17-oxa-3,13-diazapentacyclo[11.8.0.0²,¹⁰.0⁴,⁹.0¹⁵,²⁰]henicosa-2(10),4,6,8,18-pentaene-19-carboxylate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1's,3s,4'as,5'as,10'ar)-2-hydroxy-1'-methyl-1',4'a,5',5'a,7',8',10',10'a-octahydrospiro[indole-3,6'-pyrano[3,4-f]indolizine]-4'-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 2-hydroxy-1'-methyl-1',4'a,5',5'a,7',8',10',10'a-octahydrospiro[indole-3,6'-pyrano[3,4-f]indolizine]-4'-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: quinovin
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1s,2r,4as,6ar,6br,8ar,10s,12ar,12br,14bs)-1,2,6b,9,9,12a-hexamethyl-10-{[(2r,3r,4s,5r,6r)-3,4,5-trihydroxy-6-methyloxan-2-yl]oxy}-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydro-1h-picene-4a,6a-dicarboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 1,2,6b,9,9,12a-hexamethyl-6a-({[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}carbonyl)-10-[(3,4,5-trihydroxy-6-methyloxan-2-yl)oxy]-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydro-1h-picene-4a-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1s,2r,4as,6ar,6br,8ar,10s,12ar,12br,14bs)-1,2,6b,9,9,12a-hexamethyl-6a-({[(2s,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}carbonyl)-10-{[(2r,3r,4s,5r,6r)-3,4,5-trihydroxy-6-methyloxan-2-yl]oxy}-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydro-1h-picene-4a-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+- species: Euterpe oleracea
+  taxonomy_id: ''
+  region: Amazonia
+  evidence: lotus_species_query_priority_20260404
+  compounds:
+  - compound_name: syringaresinol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 6-hydroxy-2,6-dimethylocta-2,7-dienoic acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: chrysoeriol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (+)-dihydrokaempferol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 4-{4-[(4-hydroxy-3-methoxyphenyl)methyl]-3-(hydroxymethyl)oxolan-2-yl}-2-methoxyphenol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: pinoresinol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: chamomile
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 8-(4-hydroxy-3,5-dimethoxyphenyl)-6,7-bis(hydroxymethyl)-3-methoxy-5,6,7,8-tetrahydronaphthalen-2-ol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 2,6-dimethylocta-2,6-diene-1,8-diol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (2e,6s)-6-hydroxy-2,6-dimethylocta-2,7-dienoic acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: loliolide
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 3-hydroxy-1-(4-hydroxy-3,5-dimethoxyphenyl)propan-1-one
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1r,2s)-1-(4-hydroxy-3-methoxyphenyl)-2-[4-(3-hydroxypropyl)-2-methoxyphenoxy]propane-1,3-diol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: aromadendrin
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (4r)-4-[(1e,3r)-3-hydroxybut-1-en-1-yl]-3,5,5-trimethylcyclohex-2-en-1-one
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (+)-syringaresinol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: loliolide
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 4-[(2r,3s)-3-(hydroxymethyl)-5-(3-hydroxypropyl)-7-methoxy-2,3-dihydro-1-benzofuran-2-yl]-2,6-dimethoxyphenol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 4-[(2r,3s)-3-(hydroxymethyl)-5-(3-hydroxypropyl)-7-methoxy-2,3-dihydro-1-benzofuran-2-yl]-2-methoxyphenol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 3-hydroxy-1-(4-hydroxy-3-methoxyphenyl)propan-1-one
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 2,6-dimethoxy-1,4-benzoquinone
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 4-[3-(hydroxymethyl)-5-(3-hydroxypropyl)-7-methoxy-2,3-dihydro-1-benzofuran-2-yl]-2-methoxyphenol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (+)-isolariciresinol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 4-(3-hydroxybut-1-en-1-yl)-3,5,5-trimethylcyclohex-2-en-1-one
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (6r,7r,8s)-8-(4-hydroxy-3,5-dimethoxyphenyl)-6,7-bis(hydroxymethyl)-3-methoxy-5,6,7,8-tetrahydronaphthalen-2-ol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 8-(4-hydroxy-3-methoxyphenyl)-6,7-bis(hydroxymethyl)-3-methoxy-5,6,7,8-tetrahydronaphthalen-2-ol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: lariciresinol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 4-[3-(hydroxymethyl)-5-(3-hydroxypropyl)-7-methoxy-2,3-dihydro-1-benzofuran-2-yl]-2,6-dimethoxyphenol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: pinoresinol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 8-hydroxygeraniol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: dihydroconiferyl alcohol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+- species: Paullinia cupana
+  taxonomy_id: ''
+  region: Amazonia
+  evidence: lotus_species_query_priority_20260404
+  compounds:
+  - compound_name: (+)-epicatechin
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: constant-t
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: p-propenylanisole
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: limonene,
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (2r,3s,4s)-2-(3,4-dihydroxyphenyl)-4-[(2r,3s)-2-(3,4-dihydroxyphenyl)-3,5,7-trihydroxy-3,4-dihydro-2h-1-benzopyran-8-yl]-3,4-dihydro-2h-1-benzopyran-3,5,7-triol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: procyanidin a1
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: procyanidin c2
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: proanthocyanidin a2
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: caryophyllene
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: tarragon
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: α-copaene
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: procyanidin c1
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: tert-amylphenol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: cis-vaccenic acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: anethole
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1r,2s,7s,8s)-8-isopropyl-1,3-dimethyltricyclo[4.4.0.0²,⁷]dec-3-ene
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: paullinic acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: caryophyllene
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: carvacrol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+- species: Theobroma cacao
+  taxonomy_id: ''
+  region: Amazonia
+  evidence: lotus_species_query_priority_20260404
+  compounds:
+  - compound_name: vanillin
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: ethyl acetate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (2s)-3-(3,4-dihydroxyphenyl)-2-{[(2z)-3-(3,4-dihydroxyphenyl)-1-hydroxyprop-2-en-1-ylidene]amino}propanoic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 2-(3,4-dihydroxyphenyl)-8-[2-(3,4-dihydroxyphenyl)-3,5,7-trihydroxy-3,4-dihydro-2h-1-benzopyran-4-yl]-4-[2-(3,4-dihydroxyphenyl)-4-[2-(3,4-dihydroxyphenyl)-3,5,7-trihydroxy-3,4-dihydro-2h-1-benzopyran-8-yl]-3,5,7-trihydroxy-3,4-dihydro-2h-1-benzopyran-8-yl]-3,4-dihydro-2h-1-benzopyran-3,5,7-triol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: phytic acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: ferulic acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (2s)-3-(3,4-dihydroxyphenyl)-2-{[(2e)-3-(3,4-dihydroxyphenyl)-1-hydroxyprop-2-en-1-ylidene]amino}propanoic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: palmitic acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 2-isopropyl-5-methylhex-2-enal
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: syringic acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 2,5-dihydroxybenzoic acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: sinapinate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: acetophenone
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (2r,3r,4s)-2-(3,4-dihydroxyphenyl)-4-[(2r,3r)-2-(3,4-dihydroxyphenyl)-3,5,7-trihydroxy-3,4-dihydro-2h-1-benzopyran-6-yl]-3,4-dihydro-2h-1-benzopyran-3,5,7-triol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 2-ethylpyrazine
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (2r,3r,4r)-2-(3,4-dihydroxyphenyl)-8-[(2r,3r,4r)-2-(3,4-dihydroxyphenyl)-3,5,7-trihydroxy-3,4-dihydro-2h-1-benzopyran-4-yl]-4-[(2r,3r,4r)-2-(3,4-dihydroxyphenyl)-4-[(2r,3r,4s)-2-(3,4-dihydroxyphenyl)-4-[(2r,3r)-2-(3,4-dihydroxyphenyl)-3,5,7-trihydroxy-3,4-dihydro-2h-1-benzopyran-8-yl]-3,5,7-trihydroxy-3,4-dihydro-2h-1-benzopyran-8-yl]-3,5,7-trihydroxy-3,4-dihydro-2h-1-benzopyran-8-yl]-3,4-dihydro-2h-1-benzopyran-3,5,7-triol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 2-(3,4-dihydroxyphenyl)-4-[2-(3,4-dihydroxyphenyl)-3,5,7-trihydroxy-3,4-dihydro-2h-1-benzopyran-6-yl]-3,4-dihydro-2h-1-benzopyran-3,5,7-triol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 2-methylpyrazine
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: furfuryl alcohol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (2s)-2-{[(2e)-1-hydroxy-3-(4-hydroxyphenyl)prop-2-en-1-ylidene]amino}butanedioic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 2-phenyl-ethanol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: cinnamic acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: serotonin
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 2-(3,4-dihydroxyphenyl)-5,7-dihydroxy-3-{[(2s,3r,4s,5r)-3,4,5-trihydroxyoxan-2-yl]oxy}-2,3-dihydro-1-benzopyran-4-one
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: bran oil
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (+)-glucose
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: tryptamine
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methylphenyl carbinol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: sucrose
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: matairesinol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 2-(3,5-dihydroxy-4-methoxyphenyl)-8-[3,5,7-trihydroxy-2-(4-hydroxyphenyl)-3,4-dihydro-2h-1-benzopyran-4-yl]-3,4-dihydro-2h-1-benzopyran-3,5,7-triol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: pyrrole-2-carboxaldehyde
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: pyridoxine
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 4-methyl-2-phenyl-2-pentenal
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 3,4-dihydroxycinnamic acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 2-ethyl-5-methylpyrazine
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: benzoic acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: leucon
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: benzaldehyde
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (3e)-3-{2-[(4e)-1-[(3e)-5,6-dimethylhept-3-en-2-yl]-7a-methyl-hexahydro-1h-inden-4-ylidene]ethylidene}-4-methylidenecyclohexan-1-ol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: phenethyl acetate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: phenylacrylic acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 2-phenylbut-2-enal
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: ligustrazine
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 2-(3,4-dihydroxyphenyl)-8-[2-(3,4-dihydroxyphenyl)-3,5,7-trihydroxy-3,4-dihydro-2h-1-benzopyran-4-yl]-4-[2-(3,4-dihydroxyphenyl)-4-[2-(3,4-dihydroxyphenyl)-4-[2-(3,4-dihydroxyphenyl)-3,5,7-trihydroxy-3,4-dihydro-2h-1-benzopyran-8-yl]-3,5,7-trihydroxy-3,4-dihydro-2h-1-benzopyran-8-yl]-3,5,7-trihydroxy-3,4-dihydro-2h-1-benzopyran-8-yl]-3,4-dihydro-2h-1-benzopyran-3,5,7-triol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 2-{[3-(3,4-dihydroxyphenyl)-1-hydroxyprop-2-en-1-ylidene]amino}butanedioic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 2-(3,4-dihydroxyphenyl)-2-{[2-(3,4-dihydroxyphenyl)-5,7-dihydroxy-3,4-dihydro-2h-1-benzopyran-3-yl]oxy}-3,4-dihydro-1-benzopyran-3,4,5,7-tetrol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: oleic acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: cyanidin 3-glucoside
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: uridine
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: sinapoyl alcohol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (2r,3r,4r)-2-(3,4-dihydroxyphenyl)-8-[(2r,3r,4r)-2-(3,4-dihydroxyphenyl)-3,5,7-trihydroxy-3,4-dihydro-2h-1-benzopyran-4-yl]-4-[(2r,3r,4s)-2-(3,4-dihydroxyphenyl)-4-[(2r,3r)-2-(3,4-dihydroxyphenyl)-3,5,7-trihydroxy-3,4-dihydro-2h-1-benzopyran-8-yl]-3,5,7-trihydroxy-3,4-dihydro-2h-1-benzopyran-8-yl]-3,4-dihydro-2h-1-benzopyran-3,5,7-triol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 2-methyltetrahydrofuran
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: guaijaverin
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 2-pentanol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (2s,3r)-2,3-bis[(4-hydroxy-3-methoxyphenyl)(¹³c)methyl](1-¹³c)butane-1,4-diol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (2s)-2-{[(2e)-3-(3,4-dihydroxyphenyl)-1-hydroxyprop-2-en-1-ylidene]amino}-3-(4-hydroxyphenyl)propanoic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (2s)-2-{[(2e)-3-(3,4-dihydroxyphenyl)-1-hydroxyprop-2-en-1-ylidene]amino}butanedioic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: para-coumaric acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: secoisolariciresinol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: pentadecane
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: p-hydroxybenzoic acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (2s)-3-(3,4-dihydroxyphenyl)-2-{[(2e)-1-hydroxy-3-(4-hydroxyphenyl)prop-2-en-1-ylidene]amino}propanoic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 2-(3,4-dihydroxyphenyl)-5,7-dihydroxy-3-{[(2s,3r,4r,5r,6s)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}chromen-4-one
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 5-methyl-2-phenyl-2-hexenal
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (2s)-2-{[(2e)-1-hydroxy-3-(4-hydroxyphenyl)prop-2-en-1-ylidene]amino}-3-(4-hydroxyphenyl)propanoic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: keto-d-fructose
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: isovaleraldehyde
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: acetoin
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: chlorogenic acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1r,3as,3bs,7s,9ar,9bs,11ar)-1-[(2s,3e,5s)-5-ethyl-6-methylhept-3-en-2-yl]-9a,11a-dimethyl-1h,2h,3h,3ah,3bh,4h,6h,7h,8h,9h,9bh,10h,11h-cyclopenta[a]phenanthren-7-ol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: β-amin
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: '[(1r,2r,3s,4r,5s,6s)-2,3,4,5,6-pentakis(phosphonooxy)cyclohexyl]oxyphosphonic
+      acid'
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 2-{[1-hydroxy-3-(4-hydroxyphenyl)prop-2-en-1-ylidene]amino}-3-(4-hydroxyphenyl)propanoic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: acetylfuran
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: mellein
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 2-{[1-hydroxy-3-(4-hydroxyphenyl)prop-2-en-1-ylidene]amino}butanedioic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: stigmasterol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: phenylacetaldehyde
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: hydroxycinnamic acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 5-methylfurfural
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: glucose
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 2-acetylpyrrole
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 3-(3,4-dihydroxyphenyl)-2-{[3-(3,4-dihydroxyphenyl)-1-hydroxyprop-2-en-1-ylidene]amino}propanoic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: quercetin
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methional
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 3,4-dihydroxybenzoic acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: isoamylbenzoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: linoleic
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 3-(3,4-dihydroxyphenyl)-2-{[1-hydroxy-3-(4-hydroxyphenyl)prop-2-en-1-ylidene]amino}propanoic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: phenol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 3-{[(2r,3r,4r,5s)-3,4-dihydroxy-5-(hydroxymethyl)oxolan-2-yl]oxy}-2-(3,4-dihydroxyphenyl)-5,7-dihydroxychromen-4-one
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: vitamin d3
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: ferulic acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 2-(3,4-dihydroxyphenyl)-5,7-dihydroxy-3-{[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}-1λ⁴-chromen-1-ylium
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 1-pentadecene
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: isoamyl alcohol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: vanillic acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: isobutyl acetate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: guaijaverin
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: d-fructopyranose
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 2-{[3-(3,4-dihydroxyphenyl)-1-hydroxyprop-2-en-1-ylidene]amino}-3-(4-hydroxyphenyl)propanoic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+- species: Bixa orellana
+  taxonomy_id: ''
+  region: Amazonia
+  evidence: lotus_species_query_priority_20260404
+  compounds:
+  - compound_name: 1,20-dimethyl (6e,8e,10e,12e,14e,16z)-4,8,13,17-tetramethylicosa-2,4,6,8,10,12,14,16,18-nonaenedioate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (2z,4e,6e,8e,10e,12e,14e,16e,18e)-2,6,11,15,19,23-hexamethyltetracosa-2,4,6,8,10,12,14,16,18,22-decaenoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (6e,8e,10e,12e,14e)-4,8,13-trimethyl-16-oxohexadeca-2,4,6,8,10,12,14-heptaenoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (18e)-20-methoxy-4,8,13,17-tetramethyl-20-oxoicosa-2,4,6,8,10,12,14,16,18-nonaenoic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (2e,6e,10e)-3,7,11,15-tetramethylhexadeca-2,6,10,14-tetraen-1-yl
+      octadecanoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 3,7,11,15-tetramethylhexadeca-2,6,10,14-tetraen-1-yl formate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 1,20-dimethyl (2e,4z,6e,8e,10e,12e,14e,16e,18e)-4,8,13,17-tetramethylicosa-2,4,6,8,10,12,14,16,18-nonaenedioate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (6e,8e,10e,12e,14e,16e,18e,20e)-4,8,13,17,21,25-hexamethylhexacosa-2,4,6,8,10,12,14,16,18,20,24-undecaenoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (4z,6e)-4,8,13,17-tetramethyl-18-oxooctadeca-2,4,6,8,10,12,14,16-octaenoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 1,20-dimethyl (2e,4z,6e,8e,10e,12e,14e,16z,18e)-4,8,13,17-tetramethylicosa-2,4,6,8,10,12,14,16,18-nonaenedioate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (2e,4z,6e,8e,10e)-4,8-dimethyl-12-oxododeca-2,4,6,8,10-pentaenoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl 4,8,13,17,21,25-hexamethylhexacosa-2,4,6,8,10,12,14,16,18,20,24-undecaenoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 4,8,13,17-tetramethylicosa-2,4,6,8,10,12,14,16,18-nonaenedioic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 6,10,14-trimethylpentadeca-5,9,13-trien-2-one
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 1-methyl 18-(2e,6e,10e)-3,7,11,15-tetramethylhexadeca-2,6,10,14-tetraen-1-yl
+      (2e,4e,6e,8e,10e,12e,14e,16e)-2,6,11,15-tetramethyloctadeca-2,4,6,8,10,12,14,16-octaenedioate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 20-methoxy-4,8,13,17-tetramethyl-20-oxoicosa-2,4,6,8,10,12,14,16,18-nonaenoic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (6e,8e,10e,12e,14e,16e,18e)-4,8,13,17-tetramethyl-20-oxohenicosa-2,4,6,8,10,12,14,16,18-nonaenoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (16e,18e)-2,6,11,15,19,23-hexamethyltetracosa-2,4,6,8,10,12,14,16,18,22-decaenoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (2e,4z,6e,8e,10e,12e,14e,16e,18e,20e)-4,8,13,17,21,25-hexamethylhexacosa-2,4,6,8,10,12,14,16,18,20,24-undecaenoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 1-methyl 20-(3,7,11,15-tetramethylhexadeca-2,6,10,14-tetraen-1-yl)
+      4,8,13,17-tetramethylicosa-2,4,6,8,10,12,14,16,18-nonaenedioate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (2e,10e)-3,7,11,15-tetramethylhexadeca-2,6,10,14-tetraen-1-ol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: geranylgeraniols
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: isoscutellarein
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (10e,12e,14e,16e,18e)-4,8,13,17-tetramethylicosa-2,4,6,8,10,12,14,16,18-nonaenedioic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (6e,8e,10e)-4,8-dimethyl-12-oxododeca-2,4,6,8,10-pentaenoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 1-methyl 20-(3,7,11,15-tetramethylhexadeca-2,6,10,14-tetraen-1-yl)
+      (6e,8e,10e,12e,14e,16e,18e)-4,8,13,17-tetramethylicosa-2,4,6,8,10,12,14,16,18-nonaenedioate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (2s)-2,8-dimethyl-2-[(3e,7e)-4,8,12-trimethyltrideca-3,7,11-trien-1-yl]-3,4-dihydro-1-benzopyran-6-ol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 1-methyl 20-(2e,6e,10e)-3,7,11,15-tetramethylhexadeca-2,6,10,14-tetraen-1-yl
+      (2e,4e,6e,8e,10e,12e,14e,16e,18e)-4,8,13,17-tetramethylicosa-2,4,6,8,10,12,14,16,18-nonaenedioate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (2e,4e,6e,16e)-18-methoxy-4,8,11,15-tetramethyl-18-oxooctadeca-2,4,6,8,10,12,14,16-octaenoic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 2,8-dimethyl-2-(4,8,12-trimethyltrideca-3,7,11-trien-1-yl)-3,4-dihydro-1-benzopyran-6-ol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 1-methyl 18-(3,7,11,15-tetramethylhexadeca-2,6,10,14-tetraen-1-yl)
+      2,6,11,15-tetramethyloctadeca-2,4,6,8,10,12,14,16-octaenedioate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (2e,4z,6e,8e,10e,12e,14e,16e)-4,8,13,17-tetramethyl-18-oxooctadeca-2,4,6,8,10,12,14,16-octaenoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: geranylgeraniol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (2e,4e,6e,8e,10e,12e,14e,16e,18e)-2,6,11,15,19,23-hexamethyltetracosa-2,4,6,8,10,12,14,16,18,22-decaenoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (2e,4z,6e,8e,10e,12e,14e)-4,8,13-trimethyl-16-oxohexadeca-2,4,6,8,10,12,14-heptaenoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: pyrogallol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: annatto
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (2e,4e,6e,8e,10e,12e,14z,16e,18e)-2,6,11,15,19,23-hexamethyltetracosa-2,4,6,8,10,12,14,16,18,22-decaenoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (2e,6e,10e)-3,7,11,15-tetramethylhexadeca-2,6,10,14-tetraen-1-yl
+      formate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl 2,6,11,15,19,23-hexamethyltetracosa-2,4,6,8,10,12,14,16,18,22-decaenoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (5e,9e)-farnesyl acetone
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl bixin/ (bixin dimethyl ester)
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 3,7,11,15-tetramethylhexadeca-2,6,10,14-tetraen-1-yl octadecanoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (2e,4z,6e,8e,10e,12e,14e,16e,18e)-4,8,13,17-tetramethyl-20-oxohenicosa-2,4,6,8,10,12,14,16,18-nonaenoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (2e,4e,6z,8e,10e,12e,14e,16e)-2,6,11,15-tetramethyl-17-(2,6,6-trimethylcyclohex-1-en-1-yl)heptadeca-2,4,6,8,10,12,14,16-octaenoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl 2,6,11,15-tetramethyl-17-(2,6,6-trimethylcyclohex-1-en-1-yl)heptadeca-2,4,6,8,10,12,14,16-octaenoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (6e,8e,10e,12e,14e,16z,18z,20e)-4,8,13,17,21,25-hexamethylhexacosa-2,4,6,8,10,12,14,16,18,20,24-undecaenoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (2e,4e,6e,8e,10e,12e,14e)-20-methoxy-4,8,13,17-tetramethyl-20-oxoicosa-2,4,6,8,10,12,14,16,18-nonaenoic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (2e,4e,6e,8e,10e,12e,14e,16e)-2,6,11,15-tetramethyl-17-(2,6,6-trimethylcyclohex-1-en-1-yl)heptadeca-2,4,6,8,10,12,14,16-octaenoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (2e,4e,6e,8e,10e,12e,14e,16e,18e,20e)-4,8,13,17,21,25-hexamethylhexacosa-2,4,6,8,10,12,14,16,18,20,24-undecaenoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (2e,4z,6e,8e,10e,12e,14e,16z,18z,20e)-4,8,13,17,21,25-hexamethylhexacosa-2,4,6,8,10,12,14,16,18,20,24-undecaenoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (2e,4z,6e,8e,10e,12e,14e,16e,18e)-4,8,13,17-tetramethyl-20-oxoicosa-2,4,6,8,10,12,14,16,18-nonaenoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 1,20-dimethyl (6e,8e,10e,12e,14e,16e,18e)-4,8,13,17-tetramethylicosa-2,4,6,8,10,12,14,16,18-nonaenedioate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: bixin
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (6e,8e,10e,12e,14e,16e)-4,8,13,17-tetramethyl-18-oxooctadeca-2,4,6,8,10,12,14,16-octaenoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 1-methyl 20-(2e,6e,10e)-3,7,11,15-tetramethylhexadeca-2,6,10,14-tetraen-1-yl
+      (2e,4z,6e,8e,10e,12e,14e,16e,18e)-4,8,13,17-tetramethylicosa-2,4,6,8,10,12,14,16,18-nonaenedioate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: norbixin
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: delta-tocotrienol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (6e,8e,10e,12e,14e,16e,18e)-4,8,13,17-tetramethyl-20-oxoicosa-2,4,6,8,10,12,14,16,18-nonaenoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+- species: Myrciaria dubia
+  taxonomy_id: ''
+  region: Amazonia
+  evidence: lotus_species_query_priority_20260404
+  compounds:
+  - compound_name: 1,4-dimethyl 2-hydroxybutanedioate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 7,13,14-trihydroxy-6-{[(2s,3r,4r,5r,6s)-3,4,5-trihydroxy-6-methyloxan-2-yl]oxy}-2,9-dioxatetracyclo[6.6.2.0⁴,¹⁶.0¹¹,¹⁵]hexadeca-1(15),4(16),5,7,11,13-hexaene-3,10-dione
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 3-hydroxy-4-methoxy-4-oxobutanoic acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (3r)-3-hydroxy-4-methoxy-4-oxobutanoic acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 1,4-dimethyl (2r)-2-hydroxybutanedioate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: ellagic acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+- species: Bertholletia excelsa
+  taxonomy_id: ''
+  region: Amazonia
+  evidence: lotus_species_query_priority_20260404
+  compounds:
+  - compound_name: gallocatechin 3-o-gallate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 6,7,13-trihydroxy-14-methoxy-2,9-dioxatetracyclo[6.6.2.0⁴,¹⁶.0¹¹,¹⁵]hexadeca-1(15),4,6,8(16),11,13-hexaene-3,10-dione
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: kaempherol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: betulinic acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: epicatechin gallate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 9-hydroxy-5a,5b,8,8,11a-pentamethyl-1-(prop-1-en-2-yl)-hexadecahydrocyclopenta[a]chrysene-3a-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: myricetin
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 2-(3,4-dihydroxyphenyl)-5,7-dihydroxy-3,4-dihydro-2h-1-benzopyran-3-yl
+      3,4,5-trihydroxybenzoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: luteolin
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+- species: Banisteriopsis caapi
+  taxonomy_id: ''
+  region: Amazonia
+  evidence: lotus_species_query_priority_20260404
+  compounds:
+  - compound_name: methyl 7-methoxy-9h-pyrido[3,4-b]indole-1-carboxylate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (2r,3r,4r,5r)-5-{[(2s,3s,4s,5r)-3,4-dihydroxy-2,5-bis(hydroxymethyl)oxolan-2-yl]oxy}-2-(hydroxymethyl)oxane-2,3,4-triol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (+/-)-tetrahydroharmine
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: shihunine
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: harmol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 4,5,6-trihydroxy-15-methoxy-3-{[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}-8,18-diazatetracyclo[9.7.0.0²,⁸.0¹²,¹⁷]octadeca-1(11),12,14,16-tetraen-7-one
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 2-[(2s)-1-methylpyrrolidin-2-yl]benzoic acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (3r,6e)-nerolidol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 7-methoxy-3h,4h,9h-pyrido[3,4-b]indole-1-carboxylic acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: harmalol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: tetrahydroharmine
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 1-{7-methoxy-9h-pyrido[3,4-b]indol-1-yl}ethanone
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: phytosterol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 5-{[3,4-dihydroxy-2,5-bis(hydroxymethyl)oxolan-2-yl]oxy}-2-(hydroxymethyl)oxane-2,3,4-triol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (2s,3s,4s,5r,6r)-4,5,6-trihydroxy-15-methoxy-3-{[(2r,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}-8,18-diazatetracyclo[9.7.0.0²,⁸.0¹²,¹⁷]octadeca-1(11),12,14,16-tetraen-7-one
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 7-methoxy-1h,2h,3h,4h,9h-pyrido[3,4-b]indole
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (2s,3r,4s,5r,6s)-4,5,6-trihydroxy-15-methoxy-3-{[(2r,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}-8,18-diazatetracyclo[9.7.0.0²,⁸.0¹²,¹⁷]octadeca-1(11),12,14,16-tetraen-7-one
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 7-methoxy-9h-pyrido[3,4-b]indole-1-carboximidic acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+- species: Croton cajucara
+  taxonomy_id: ''
+  region: Amazonia
+  evidence: lotus_species_query_priority_20260404
+  compounds:
+  - compound_name: linalool, (+-)-
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1r,2r,4as,5'r,8as)-5'-(furan-3-yl)-2,5-dimethyl-2,3,4,4a,8,8a-hexahydrospiro[naphthalene-1,3'-oxolane]-2',7-dione
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1s,6s,7r,13r)-7-[2-(furan-3-yl)ethyl]-2,13-dimethyl-9-oxatricyclo[5.3.3.0¹,⁶]tridec-2-ene-4,8-dione
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (1r,2r,4ar,8as)-1-[2-(furan-3-yl)ethyl]-2,5-dimethyl-7-oxo-2,3,4,4a,8,8a-hexahydronaphthalene-1-carboxylate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 5'-(5-hydroxy-2-oxo-5h-furan-3-yl)-2,5-dimethyl-2,3,4,4a,8,8a-hexahydrospiro[naphthalene-1,3'-oxolane]-2',7-dione
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1r,2r,5'r,8as)-5'-(furan-3-yl)-2,5-dimethyl-2,3,4,4a,8,8a-hexahydrospiro[naphthalene-1,3'-oxolane]-2',7-dione
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1r,2r,4ar,5'r,8as)-5'-(2-hydroxy-5-oxo-2h-furan-3-yl)-2,5-dimethyl-2,3,4,4a,8,8a-hexahydrospiro[naphthalene-1,3'-oxolane]-2',7-dione
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl 4a-formyl-1-[2-(furan-3-yl)ethyl]-2,5-dimethyl-7-oxo-3,4,8,8a-tetrahydro-2h-naphthalene-1-carboxylate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl 1-[2-(furan-3-yl)ethyl]-2,5-dimethyl-7-oxo-2,3,4,4a,8,8a-hexahydronaphthalene-1-carboxylate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1r,2r,4ar,5'r,8as)-5'-(furan-3-yl)-2,5-dimethyl-2,3,4,4a,8,8a-hexahydrospiro[naphthalene-1,3'-oxolane]-2',7-dione
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1s,6r,7r,13r)-7-[2-(furan-3-yl)ethyl]-2,13-dimethyl-9-oxatricyclo[5.3.3.0¹,⁶]tridec-2-ene-4,10-dione
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1r,6r,7s,13r)-7-[2-(furan-3-yl)ethyl]-2,13-dimethyl-9-oxatricyclo[5.3.3.0¹,⁶]tridec-2-ene-4,10-dione
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1r,2r,4as,5r,5'r,8as)-5'-(furan-3-yl)-2,5-dimethyl-octahydrospiro[naphthalene-1,3'-oxolane]-2',7-dione
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (1r,2r,4as,8as)-1-[2-(furan-3-yl)ethyl]-2,5-dimethyl-7-oxo-2,3,4,4a,8,8a-hexahydronaphthalene-1-carboxylate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: acetyl aleuritolic acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 5'-(furan-3-yl)-2,5-dimethyl-2,3,4,4a,8,8a-hexahydrospiro[naphthalene-1,3'-oxolane]-2',7-dione
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (1r,2r,4as,8as)-4a-formyl-1-[2-(furan-3-yl)ethyl]-2,5-dimethyl-7-oxo-3,4,8,8a-tetrahydro-2h-naphthalene-1-carboxylate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1r,2r,4ar,5'r,8as)-5'-[(5r)-5-hydroxy-2-oxo-5h-furan-3-yl]-2,5-dimethyl-2,3,4,4a,8,8a-hexahydrospiro[naphthalene-1,3'-oxolane]-2',7-dione
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 10-(acetyloxy)-2,2,9,9,12a,14a-hexamethyl-3,4,5,6b,7,8,8a,10,11,12,12b,13,14,14b-tetradecahydro-1h-picene-4a-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: kumatakenin
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (2r,4ar,5'r,8as)-5'-(furan-3-yl)-2,5-dimethyl-2,3,4,4a,8,8a-hexahydrospiro[naphthalene-1,3'-oxolane]-2',7-dione
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 7-[2-(furan-3-yl)ethyl]-2,13-dimethyl-9-oxatricyclo[5.3.3.0¹,⁶]tridec-2-ene-4,10-dione
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1r,2r,4ar,5's,8ar)-5'-[(5r)-5-hydroxy-2-oxo-5h-furan-3-yl]-2,5-dimethyl-2,3,4,4a,8,8a-hexahydrospiro[naphthalene-1,3'-oxolane]-2',7-dione
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: nerolidol isomers
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (4as,6br,8as,10s,12ar,12br,14as,14br)-10-(acetyloxy)-2,2,9,9,12a,14a-hexamethyl-3,4,5,6b,7,8,8a,10,11,12,12b,13,14,14b-tetradecahydro-1h-picene-4a-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1r,2r,4ar,5'r,8as)-5'-(5-hydroxy-2-oxo-5h-furan-3-yl)-2,5-dimethyl-2,3,4,4a,8,8a-hexahydrospiro[naphthalene-1,3'-oxolane]-2',7-dione
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 5'-(furan-3-yl)-2,5-dimethyl-octahydrospiro[naphthalene-1,3'-oxolane]-2',7-dione
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+- species: Copaifera langsdorffii
+  taxonomy_id: ''
+  region: Amazonia
+  evidence: lotus_species_query_priority_20260404
+  compounds:
+  - compound_name: (2s,4r)-4-hydroxy-1-methylpyrrolidine-2-carboxylic acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: caryophyllene oxide
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: β-selinene
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 4-isopropyl-1,6-dimethyl-2,3,4,4a,7,8-hexahydronaphthalene
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: β-caryophyllene oxide
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: selinene
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: ent-kaur-16-en-19-oic acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: delta-cadinene
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: α-selinene
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1s,5r,7s,10r)-7-isopropyl-4,10-dimethyltricyclo[4.4.0.0¹,⁵]dec-3-ene
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: cyperene
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: cyperene
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (4e,8e)-β-humulene
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (5r,9s,13s)-5,9-dimethyl-14-methylidenetetracyclo[11.2.1.0¹,¹⁰.0⁴,⁹]hexadecane-5-carboxylic
+      acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (+)-gamma-cadinene
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: β-humulene
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: β-copaene
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: gamma-muurolene
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (-)-α-cubebene
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 4-isopropyl-6-methyl-1-methylidene-3,4,4a,7,8,8a-hexahydro-2h-naphthalene
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+- species: Piper aduncum
+  taxonomy_id: ''
+  region: Amazonia
+  evidence: lotus_species_query_priority_20260404
+  compounds:
+  - compound_name: 1,1,7,7a-tetramethyl-1ah,2h,3h,5h,6h,7h,7bh-cyclopropa[a]naphthalene
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl 4-hydroxy-3-(3-methylbut-2-en-1-yl)benzoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 8-[4,5-dihydroxy-6-(hydroxymethyl)-3-[(3,4,5-trihydroxy-6-methyloxan-2-yl)oxy]oxan-2-yl]-5,7-dihydroxy-2-(4-methoxyphenyl)chromen-4-one
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: farnesene
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 1-(2,6-dihydroxy-4-methoxycyclohexa-2,4-dien-1-yl)-3-phenylprop-2-en-1-one
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: carotenoid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl (2s)-2-methyl-8-(3-methylbut-2-en-1-yl)-2-(4-methylpent-3-en-1-yl)chromene-6-carboxylate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl 3-[(1r)-1-[2,4-dihydroxy-6-methoxy-3-(3-phenylpropanoyl)phenyl]-3-methylbut-2-en-1-yl]-4-hydroxybenzoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (2r)-2,5,7,8-tetramethyl-2-[(4s,8s)-4,8,12-trimethyltridecyl]-3,4-dihydro-1-benzopyran-6-ol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (2r)-5-hydroxy-7-methoxy-2-phenyl-2,3-dihydro-1-benzopyran-4-one
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: dillapiol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 3,5,5-trimethyl-4-(3-{[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}butyl)cyclohex-2-en-1-one
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (-)-α-tocopherol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: p-anisic acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (e)-calamene
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1as,4as,7s,7ar,7bs)-1,1,7-trimethyl-4-methylidene-octahydrocyclopropa[e]azulen-7-ol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 1-(2,6-dihydroxy-4-methoxyphenyl)-3-phenylprop-2-en-1-one
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 3-[(2e)-3,7-dimethylocta-2,6-dien-1-yl]-4-methoxybenzoic acid
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: geranyl acetate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl 8-hydroxy-2,2-dimethyl-3,4-dihydro-1-benzopyran-6-carboxylate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: (1ar,4ar,7r,7ar,7bs)-1,1,7-trimethyl-4-methylidene-octahydro-1ah-cyclopropa[e]azulene
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: methyl 3-[(2e)-3,7-dimethylocta-2,6-dien-1-yl]-4-methoxybenzoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 4-(hydroxymethyl)-1,1,7-trimethyl-octahydrocyclopropa[e]azulene-4,7-diol
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 8-isopropyl-1-methyl-5-methylidenecyclodeca-1,6-diene
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''
+  - compound_name: 4-hydroxy-3-polyprenylbenzoate
+    plant_part: ''
+    reported_activity: lotus_species_association
+    notes: LOTUS species query prioritized for amazonia expansion
+    pubchem_cid: ''

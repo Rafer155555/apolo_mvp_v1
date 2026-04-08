@@ -1,0 +1,48 @@
+# Configuración del Proyecto de Bioinformática
+
+project:
+  name: "bioinformatics-project"
+  version: "0.1.0"
+  description: "Proyecto de análisis bioinformático"
+
+paths:
+  data:
+    raw: "data/raw"
+    processed: "data/processed"
+    interim: "data/interim"
+    external: "data/external"
+  output: "output"
+  figures: "figures"
+  logs: "logs"
+
+parameters:
+  # Parámetros de procesamiento
+  min_sequence_length: 50
+  max_sequence_length: 10000
+  quality_threshold: 20
+  
+  # Parámetros de análisis
+  alignment:
+    method: "blast"
+    e_value: 0.001
+    max_hits: 100
+  
+  # Filtrado
+  filter:
+    remove_duplicates: true
+    remove_low_quality: true
+
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "logs/pipeline.log"
+
+# Configuración de herramientas externas
+tools:
+  blast:
+    path: "blastn"
+    database: "nt"
+  
+  fastqc:
+    enabled: true
+    threads: 4

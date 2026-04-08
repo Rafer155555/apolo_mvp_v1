@@ -1,0 +1,2 @@
+Target,Ligando,SMILES,Binding_Affinity_kcal_mol,Estado
+GAPDH,Joyapa,CC1(C2CCC3(C(C2(CCC1O)C)C(=O)CC4C3(CCC(C4(C)C)O)C)C)C,13.851,success

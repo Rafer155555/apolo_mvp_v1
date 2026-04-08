@@ -1,0 +1,11 @@
+pair_key,target_id,ligand_id,ligand_name,affinity_kcal_mol,pose_cluster_count,primary_cluster_id,primary_cluster_size,primary_cluster_best_affinity_kcal_mol,best_pose_cluster_id,best_pose_model_index,pose_cluster_summary_csv
+P15056::1794427,P15056,1794427,Chlorogenic acid,-8.626,2,2,6,-8.486,1,1,C:\Users\rafer\Downloads\Pruebas GC\data\docking\results_v20260401\docking_top_hits_clustered_20260401\pairs\P15056__1794427\pose_clusters.csv
+P15056::5280343,P15056,5280343,Quercetin,-8.083,1,1,10,-8.083,1,1,C:\Users\rafer\Downloads\Pruebas GC\data\docking\results_v20260401\docking_top_hits_clustered_20260401\pairs\P15056__5280343\pose_clusters.csv
+P15056::5280863,P15056,5280863,Kaempferol,-7.834,1,1,10,-7.834,1,1,C:\Users\rafer\Downloads\Pruebas GC\data\docking\results_v20260401\docking_top_hits_clustered_20260401\pairs\P15056__5280863\pose_clusters.csv
+P15056::441074,P15056,441074,Quinidine,-7.235,3,2,8,-7.176,1,1,C:\Users\rafer\Downloads\Pruebas GC\data\docking\results_v20260401\docking_top_hits_clustered_20260401\pairs\P15056__441074\pose_clusters.csv
+P15056::3034034,P15056,3034034,Quinine,-6.983,2,1,8,-6.983,1,1,C:\Users\rafer\Downloads\Pruebas GC\data\docking\results_v20260401\docking_top_hits_clustered_20260401\pairs\P15056__3034034\pose_clusters.csv
+P27487::969516,P27487,969516,Curcumin,-8.666,6,1,4,-8.666,1,1,C:\Users\rafer\Downloads\Pruebas GC\data\docking\results_v20260401\docking_top_hits_clustered_20260401\pairs\P27487__969516\pose_clusters.csv
+P27487::9064,P27487,9064,Catechin,-8.327,1,1,10,-8.327,1,1,C:\Users\rafer\Downloads\Pruebas GC\data\docking\results_v20260401\docking_top_hits_clustered_20260401\pairs\P27487__9064\pose_clusters.csv
+P27487::1794427,P27487,1794427,Chlorogenic acid,-8.263,2,1,5,-8.263,1,1,C:\Users\rafer\Downloads\Pruebas GC\data\docking\results_v20260401\docking_top_hits_clustered_20260401\pairs\P27487__1794427\pose_clusters.csv
+P27487::72276,P27487,72276,Epicatechin,-8.167,1,1,10,-8.167,1,1,C:\Users\rafer\Downloads\Pruebas GC\data\docking\results_v20260401\docking_top_hits_clustered_20260401\pairs\P27487__72276\pose_clusters.csv
+P27487::3034034,P27487,3034034,Quinine,-8.108,1,1,10,-8.108,1,1,C:\Users\rafer\Downloads\Pruebas GC\data\docking\results_v20260401\docking_top_hits_clustered_20260401\pairs\P27487__3034034\pose_clusters.csv

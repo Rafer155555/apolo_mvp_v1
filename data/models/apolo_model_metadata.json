@@ -1,0 +1,39 @@
+{
+  "date": "2026-04-01 21:55:06.923853",
+  "model_type": "XGBoost",
+  "esm_version": "facebook/esm2_t33_650M_UR50D",
+  "features_dim": 2304,
+  "threshold_nM": 1000,
+  "metrics": {
+    "roc_auc": 0.9154936942045094,
+    "auprc": 0.9165189586294453
+  },
+  "training_environment": {
+    "platform": "Google Colab",
+    "accelerator": "GPU"
+  },
+  "training_dataset": {
+    "source": "BindingDB_Kd",
+    "download_scope": "complete",
+    "precomputed_pairs": 30000,
+    "label_threshold_nM": 1000
+  },
+  "feature_pipeline": {
+    "protein_encoder": "facebook/esm2_t33_650M_UR50D",
+    "ligand_features": {
+      "type": "Morgan",
+      "radius": 2,
+      "bits": 1024
+    },
+    "chunking": {
+      "chunk_residues": 1000,
+      "chunk_overlap": 200
+    }
+  },
+  "training_notes": {
+    "imbalance_handling": "XGBoost with class-imbalance handling",
+    "embedding_stage": "ESM-2 embeddings precomputed on GPU",
+    "intended_use": "massive DTI screening for Apolo"
+  },
+  "production_status": "ready_for_inference"
+}

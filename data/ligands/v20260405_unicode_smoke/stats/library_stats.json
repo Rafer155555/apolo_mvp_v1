@@ -1,0 +1,31 @@
+{
+  "run_generated_at": "2026-04-05T03:30:48",
+  "total_rows": 13,
+  "kept_rows": 9,
+  "status_counts": {
+    "stored": 9,
+    "not_found": 3,
+    "duplicate": 1
+  },
+  "mw": {
+    "count": 9,
+    "min": 194.194,
+    "max": 368.385,
+    "mean": 291.84588888888885
+  },
+  "logp": {
+    "count": 9,
+    "min": -1.0293,
+    "max": 4.2709,
+    "mean": 1.8075666666666668
+  },
+  "unique_species": [
+    "Chuquiraga jussieui",
+    "Cinchona officinalis",
+    "Croton lechleri",
+    "Curcuma longa",
+    "Ilex guayusa",
+    "Rubus glaucus"
+  ],
+  "cluster_count": 9
+}

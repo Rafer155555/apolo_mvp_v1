@@ -1,0 +1,2 @@
+cluster_id,cluster_size,best_affinity_kcal_mol,representative_model_index,member_model_indices,representative_pose_path
+1,10,-9.424,1,1|2|3|4|5|6|7|8|9|10,data\docking\results_v20260405\docking_193ligands_6targets_20260405\pairs\P27487__procyanidin_a1\cluster_representatives\cluster_1_representative.pdbqt

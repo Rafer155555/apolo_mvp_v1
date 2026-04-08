@@ -1,0 +1,586 @@
+Protein,Ligand,Probability_Score
+P00533_EGFR_Cancer_Pulmon,Curcumin,77.27
+P00533_EGFR_Cancer_Pulmon,Cinnamaldehyde,75.6
+P00533_EGFR_Cancer_Pulmon,Kaempferol,74.41
+P00533_EGFR_Cancer_Pulmon,Eugenol,73.11
+P00533_EGFR_Cancer_Pulmon,Quercetin,72.975
+P00533_EGFR_Cancer_Pulmon,Phyllanthin,72.64
+P00533_EGFR_Cancer_Pulmon,Gallic acid,72.585
+P00533_EGFR_Cancer_Pulmon,Epicatechin,72.035
+P00533_EGFR_Cancer_Pulmon,Catechin,72.035
+P00533_EGFR_Cancer_Pulmon,Coumarin,72.035
+P00533_EGFR_Cancer_Pulmon,Scopoletin,71.665
+P00533_EGFR_Cancer_Pulmon,Harmaline,71.48
+P00533_EGFR_Cancer_Pulmon,Carvone,71.31
+P00533_EGFR_Cancer_Pulmon,alpha-Terpineol,70.97
+P00533_EGFR_Cancer_Pulmon,Cyanidin,70.785
+P00533_EGFR_Cancer_Pulmon,Boldine,70.225
+P00533_EGFR_Cancer_Pulmon,Cinchonine,70.195
+P00533_EGFR_Cancer_Pulmon,Cinchonidine,70.195
+P00533_EGFR_Cancer_Pulmon,Lapachol,69.94
+P00533_EGFR_Cancer_Pulmon,Limonene,69.765
+P00533_EGFR_Cancer_Pulmon,Isomitraphylline,69.7
+P00533_EGFR_Cancer_Pulmon,Pteropodine,69.7
+P00533_EGFR_Cancer_Pulmon,Uncarine C,69.7
+P00533_EGFR_Cancer_Pulmon,Mitraphylline,69.7
+P00533_EGFR_Cancer_Pulmon,Theobromine,69.65
+P00533_EGFR_Cancer_Pulmon,Chlorogenic acid,69.61
+P00533_EGFR_Cancer_Pulmon,Harmine,69.6
+P00533_EGFR_Cancer_Pulmon,Taspine,68.28
+P00533_EGFR_Cancer_Pulmon,Ellagic acid,68.205
+P00533_EGFR_Cancer_Pulmon,Emetine,68.18
+P00533_EGFR_Cancer_Pulmon,Quinidine,68.145
+P00533_EGFR_Cancer_Pulmon,Quinine,68.145
+P00533_EGFR_Cancer_Pulmon,Piperine,67.985
+P00533_EGFR_Cancer_Pulmon,Caffeine,67.57
+P00533_EGFR_Cancer_Pulmon,Artemisinin,67.505
+P00533_EGFR_Cancer_Pulmon,Rutin,67.14
+P00533_EGFR_Cancer_Pulmon,Caryophyllene,67.125
+P00533_EGFR_Cancer_Pulmon,Berberine,67.085
+P00533_EGFR_Cancer_Pulmon,Ursolic acid,64.795
+P15056_BRAF_Melanoma,Gallic acid,51.11
+Q32ZE1_NS3_Zika,Gallic acid,50.88
+Q32ZE1_NS3_Zika,Carvone,50.77
+Q32ZE1_NS3_Zika,Cinnamaldehyde,50.67
+Q32ZE1_NS3_Zika,Catechin,50.585
+Q32ZE1_NS3_Zika,Epicatechin,50.585
+Q32ZE1_NS3_Zika,Coumarin,49.855
+Q32ZE1_NS3_Zika,Limonene,49.595
+Q32ZE1_NS3_Zika,Caryophyllene,49.34
+Q32ZE1_NS3_Zika,Curcumin,48.745
+Q32ZE1_NS3_Zika,alpha-Terpineol,48.6
+Q32ZE1_NS3_Zika,Theobromine,48.585
+Q32ZE1_NS3_Zika,Phyllanthin,48.345
+Q32ZE1_NS3_Zika,Ellagic acid,48.2
+Q32ZE1_NS3_Zika,Lapachol,48.2
+Q32ZE1_NS3_Zika,Scopoletin,47.875
+Q32ZE1_NS3_Zika,Artemisinin,47.81
+Q32ZE1_NS3_Zika,Kaempferol,47.605
+P15056_BRAF_Melanoma,Cinnamaldehyde,47.53
+P15056_BRAF_Melanoma,Curcumin,47.41
+Q32ZE1_NS3_Zika,Berberine,47.395
+Q32ZE1_NS3_Zika,Eugenol,47.36
+Q32ZE1_NS3_Zika,Cyanidin,47.085
+Q32ZE1_NS3_Zika,Piperine,47.05
+P15056_BRAF_Melanoma,Coumarin,46.775
+Q32ZE1_NS3_Zika,Caffeine,46.48
+P15056_BRAF_Melanoma,Scopoletin,46.46
+Q32ZE1_NS3_Zika,Harmaline,46.44
+P15056_BRAF_Melanoma,Theobromine,46.135
+Q32ZE1_NS3_Zika,Boldine,46.06
+P15056_BRAF_Melanoma,Eugenol,45.935
+P15056_BRAF_Melanoma,Harmine,45.78
+Q32ZE1_NS3_Zika,Ursolic acid,45.585
+Q32ZE1_NS3_Zika,Harmine,45.05
+Q32ZE1_NS3_Zika,Chlorogenic acid,44.895
+Q32ZE1_NS3_Zika,Isomitraphylline,44.885
+Q32ZE1_NS3_Zika,Mitraphylline,44.885
+Q32ZE1_NS3_Zika,Pteropodine,44.885
+Q32ZE1_NS3_Zika,Uncarine C,44.885
+P15056_BRAF_Melanoma,Chlorogenic acid,44.83
+Q32ZE1_NS3_Zika,Quercetin,44.535
+P15056_BRAF_Melanoma,Harmaline,44.39
+P15056_BRAF_Melanoma,Cyanidin,44.23
+P15056_BRAF_Melanoma,Boldine,44.21
+Q32ZE1_NS3_Zika,Emetine,44.135
+P15056_BRAF_Melanoma,Phyllanthin,44.075
+Q32ZE1_NS3_Zika,Cinchonidine,44.06
+Q32ZE1_NS3_Zika,Cinchonine,44.06
+Q32ZE1_NS3_Zika,Rutin,44.01
+P15056_BRAF_Melanoma,Caffeine,43.955
+P15056_BRAF_Melanoma,Caryophyllene,43.425
+P15056_BRAF_Melanoma,alpha-Terpineol,43.295
+Q32ZE1_NS3_Zika,Taspine,43.185
+P15056_BRAF_Melanoma,Ellagic acid,42.97
+P15056_BRAF_Melanoma,Kaempferol,42.9
+P15056_BRAF_Melanoma,Artemisinin,42.84
+P15056_BRAF_Melanoma,Epicatechin,42.73
+P15056_BRAF_Melanoma,Catechin,42.73
+P15056_BRAF_Melanoma,Lapachol,42.095
+P15056_BRAF_Melanoma,Mitraphylline,41.615
+P15056_BRAF_Melanoma,Uncarine C,41.615
+P15056_BRAF_Melanoma,Isomitraphylline,41.615
+P15056_BRAF_Melanoma,Pteropodine,41.615
+P15056_BRAF_Melanoma,Cinchonine,41.365
+P15056_BRAF_Melanoma,Cinchonidine,41.365
+P15056_BRAF_Melanoma,Quercetin,41.24
+P15056_BRAF_Melanoma,Emetine,41.22
+P15056_BRAF_Melanoma,Berberine,40.56
+Q32ZE1_NS3_Zika,Quinidine,40.4
+Q32ZE1_NS3_Zika,Quinine,40.4
+P15056_BRAF_Melanoma,Taspine,39.33
+P15056_BRAF_Melanoma,Quinidine,38.96
+P15056_BRAF_Melanoma,Quinine,38.96
+P15056_BRAF_Melanoma,Carvone,38.785
+P15056_BRAF_Melanoma,Piperine,38.61
+P15056_BRAF_Melanoma,Limonene,38.365
+P15056_BRAF_Melanoma,Ursolic acid,37.735
+P15056_BRAF_Melanoma,Rutin,37.51
+P0DTD1_Mpro_SARS_CoV_2,Gallic acid,33.74
+P0DTD1_Mpro_SARS_CoV_2,Ellagic acid,33.345
+P0DTD1_Mpro_SARS_CoV_2,Theobromine,33.08
+P0DTD1_Mpro_SARS_CoV_2,Coumarin,32.89
+P0DTD1_Mpro_SARS_CoV_2,Artemisinin,32.715
+P0DTD1_Mpro_SARS_CoV_2,Caffeine,32.56
+P0DTD1_Mpro_SARS_CoV_2,Ursolic acid,32.365
+P0DTD1_Mpro_SARS_CoV_2,Kaempferol,32.16
+P0DTD1_Mpro_SARS_CoV_2,Chlorogenic acid,31.9
+P0DTD1_Mpro_SARS_CoV_2,Quercetin,31.83
+P0DTD1_Mpro_SARS_CoV_2,Lapachol,31.65
+P0DTD1_Mpro_SARS_CoV_2,Cinnamaldehyde,31.56
+P0DTD1_Mpro_SARS_CoV_2,alpha-Terpineol,31.335
+P0DTD1_Mpro_SARS_CoV_2,Carvone,31.335
+P0DTD1_Mpro_SARS_CoV_2,Epicatechin,31.27
+P0DTD1_Mpro_SARS_CoV_2,Catechin,31.27
+P0DTD1_Mpro_SARS_CoV_2,Caryophyllene,31.23
+P0DTD1_Mpro_SARS_CoV_2,Piperine,31.16
+P0DTD1_Mpro_SARS_CoV_2,Mitraphylline,30.9
+P0DTD1_Mpro_SARS_CoV_2,Uncarine C,30.9
+P0DTD1_Mpro_SARS_CoV_2,Isomitraphylline,30.9
+P0DTD1_Mpro_SARS_CoV_2,Pteropodine,30.9
+P0DTD1_Mpro_SARS_CoV_2,Cyanidin,30.55
+P0DTD1_Mpro_SARS_CoV_2,Rutin,30.54
+P0DTD1_Mpro_SARS_CoV_2,Limonene,30.5
+P0DTD1_Mpro_SARS_CoV_2,Cinchonine,30.44
+P0DTD1_Mpro_SARS_CoV_2,Cinchonidine,30.44
+P0DTD1_Mpro_SARS_CoV_2,Scopoletin,30.365
+P0DTD1_Mpro_SARS_CoV_2,Curcumin,30.05
+P29990_NS3_Dengue,Gallic acid,29.435
+P0DTD1_Mpro_SARS_CoV_2,Eugenol,29.32
+P29990_NS3_Dengue,Piperine,29.075
+P0DTD1_Mpro_SARS_CoV_2,Taspine,29.045
+P0DTD1_Mpro_SARS_CoV_2,Berberine,29.035
+P29990_NS3_Dengue,Ellagic acid,28.895
+P0DTD1_Mpro_SARS_CoV_2,Boldine,28.865
+P0DTD1_Mpro_SARS_CoV_2,Phyllanthin,28.725
+P29990_NS3_Dengue,Carvone,28.405
+P29990_NS3_Dengue,Chlorogenic acid,28.325
+P29990_NS3_Dengue,Limonene,28.24
+P29990_NS3_Dengue,Cinnamaldehyde,28.185
+P29990_NS3_Dengue,Kaempferol,28.125
+P29990_NS3_Dengue,Lapachol,28.08
+P29990_NS3_Dengue,Curcumin,28.06
+P29990_NS3_Dengue,Uncarine C,28.01
+P29990_NS3_Dengue,Isomitraphylline,28.01
+P29990_NS3_Dengue,Pteropodine,28.01
+P29990_NS3_Dengue,Mitraphylline,28.01
+P29990_NS3_Dengue,Caryophyllene,27.91
+P29990_NS3_Dengue,Catechin,27.86
+P29990_NS3_Dengue,Epicatechin,27.86
+P29990_NS3_Dengue,Artemisinin,27.755
+P29990_NS3_Dengue,Eugenol,27.715
+O96062_Trypanothione_Leishmania,Coumarin,27.505
+P0DTD1_Mpro_SARS_CoV_2,Harmaline,27.49
+P0DTD1_Mpro_SARS_CoV_2,Harmine,27.235
+P29990_NS3_Dengue,Cyanidin,27.22
+P29990_NS3_Dengue,Quercetin,27.195
+P29990_NS3_Dengue,Ursolic acid,27.12
+O96062_Trypanothione_Leishmania,Kaempferol,27.12
+P29990_NS3_Dengue,Scopoletin,27.115
+P29990_NS3_Dengue,Rutin,27.055
+O96062_Trypanothione_Leishmania,Scopoletin,26.895
+P29990_NS3_Dengue,alpha-Terpineol,26.835
+O96062_Trypanothione_Leishmania,Ellagic acid,26.82
+P29990_NS3_Dengue,Boldine,26.805
+P29990_NS3_Dengue,Cinchonidine,26.77
+P29990_NS3_Dengue,Cinchonine,26.77
+P0DTD1_Mpro_SARS_CoV_2,Emetine,26.76
+O96062_Trypanothione_Leishmania,Caryophyllene,26.68
+O96062_Trypanothione_Leishmania,Lapachol,26.615
+P0DTD1_Mpro_SARS_CoV_2,Quinine,26.42
+P0DTD1_Mpro_SARS_CoV_2,Quinidine,26.42
+O96062_Trypanothione_Leishmania,Gallic acid,26.385
+O96062_Trypanothione_Leishmania,Quercetin,26.315
+P29990_NS3_Dengue,Emetine,26.16
+O96062_Trypanothione_Leishmania,Carvone,26.16
+P29990_NS3_Dengue,Phyllanthin,25.995
+P29990_NS3_Dengue,Coumarin,25.86
+P00698_Lysozyme_Antibacterial,Theobromine,25.82
+P00698_Lysozyme_Antibacterial,Caffeine,25.815
+P00698_Lysozyme_Antibacterial,Gallic acid,25.795
+O96062_Trypanothione_Leishmania,Epicatechin,25.74
+O96062_Trypanothione_Leishmania,Catechin,25.74
+O96062_Trypanothione_Leishmania,Eugenol,25.72
+O96062_Trypanothione_Leishmania,Chlorogenic acid,25.69
+O96062_Trypanothione_Leishmania,Phyllanthin,25.645
+P00698_Lysozyme_Antibacterial,Eugenol,25.64
+P00698_Lysozyme_Antibacterial,Curcumin,25.635
+O96062_Trypanothione_Leishmania,Artemisinin,25.635
+O96062_Trypanothione_Leishmania,Curcumin,25.495
+P00698_Lysozyme_Antibacterial,Piperine,25.46
+P00698_Lysozyme_Antibacterial,Catechin,25.385
+P00698_Lysozyme_Antibacterial,Epicatechin,25.385
+P00698_Lysozyme_Antibacterial,Emetine,25.285
+O96062_Trypanothione_Leishmania,Boldine,25.24
+P29990_NS3_Dengue,Berberine,25.21
+P00698_Lysozyme_Antibacterial,Limonene,25.205
+P00698_Lysozyme_Antibacterial,alpha-Terpineol,25.125
+P00698_Lysozyme_Antibacterial,Phyllanthin,25.095
+P29990_NS3_Dengue,Quinidine,25.02
+P29990_NS3_Dengue,Quinine,25.02
+P00698_Lysozyme_Antibacterial,Cinnamaldehyde,24.97
+P00698_Lysozyme_Antibacterial,Scopoletin,24.93
+O96062_Trypanothione_Leishmania,Cyanidin,24.87
+O96062_Trypanothione_Leishmania,Rutin,24.84
+P00698_Lysozyme_Antibacterial,Coumarin,24.825
+P00698_Lysozyme_Antibacterial,Mitraphylline,24.705
+P00698_Lysozyme_Antibacterial,Isomitraphylline,24.705
+P00698_Lysozyme_Antibacterial,Uncarine C,24.705
+P00698_Lysozyme_Antibacterial,Pteropodine,24.705
+O96062_Trypanothione_Leishmania,Emetine,24.68
+O96062_Trypanothione_Leishmania,Piperine,24.67
+O96062_Trypanothione_Leishmania,Cinnamaldehyde,24.605
+O96062_Trypanothione_Leishmania,Berberine,24.595
+P29990_NS3_Dengue,Harmaline,24.595
+O96062_Trypanothione_Leishmania,Taspine,24.585
+P00698_Lysozyme_Antibacterial,Ellagic acid,24.575
+P00698_Lysozyme_Antibacterial,Cyanidin,24.545
+O96062_Trypanothione_Leishmania,Limonene,24.52
+O96062_Trypanothione_Leishmania,alpha-Terpineol,24.515
+O96062_Trypanothione_Leishmania,Theobromine,24.51
+P00698_Lysozyme_Antibacterial,Cinchonidine,24.495
+P00698_Lysozyme_Antibacterial,Cinchonine,24.495
+P00698_Lysozyme_Antibacterial,Carvone,24.46
+P29990_NS3_Dengue,Harmine,24.36
+P00698_Lysozyme_Antibacterial,Lapachol,24.32
+P00698_Lysozyme_Antibacterial,Quercetin,24.17
+P00698_Lysozyme_Antibacterial,Boldine,24.07
+P29990_NS3_Dengue,Taspine,24.025
+P00698_Lysozyme_Antibacterial,Berberine,23.97
+P00698_Lysozyme_Antibacterial,Caryophyllene,23.945
+O96062_Trypanothione_Leishmania,Caffeine,23.92
+O96062_Trypanothione_Leishmania,Pteropodine,23.89
+O96062_Trypanothione_Leishmania,Isomitraphylline,23.89
+O96062_Trypanothione_Leishmania,Uncarine C,23.89
+O96062_Trypanothione_Leishmania,Mitraphylline,23.89
+P00698_Lysozyme_Antibacterial,Kaempferol,23.825
+P29990_NS3_Dengue,Theobromine,23.685
+P29990_NS3_Dengue,Caffeine,23.655
+O96062_Trypanothione_Leishmania,Ursolic acid,23.425
+O96062_Trypanothione_Leishmania,Cinchonidine,23.4
+O96062_Trypanothione_Leishmania,Cinchonine,23.4
+P00698_Lysozyme_Antibacterial,Taspine,23.3
+P00698_Lysozyme_Antibacterial,Ursolic acid,23.19
+P00698_Lysozyme_Antibacterial,Harmaline,23.005
+P00698_Lysozyme_Antibacterial,Chlorogenic acid,22.825
+P00698_Lysozyme_Antibacterial,Harmine,22.61
+P00698_Lysozyme_Antibacterial,Rutin,22.325
+P25779_Cruzipaina_Chagas,Ellagic acid,22.27
+P00698_Lysozyme_Antibacterial,Quinine,22.145
+P00698_Lysozyme_Antibacterial,Quinidine,22.145
+P25779_Cruzipaina_Chagas,Coumarin,22.03
+P25779_Cruzipaina_Chagas,Gallic acid,21.905
+P25779_Cruzipaina_Chagas,Caryophyllene,21.745
+O96062_Trypanothione_Leishmania,Harmaline,21.72
+P25779_Cruzipaina_Chagas,Limonene,21.685
+P25779_Cruzipaina_Chagas,Cinnamaldehyde,21.53
+P25779_Cruzipaina_Chagas,Carvone,21.455
+O96062_Trypanothione_Leishmania,Quinidine,21.37
+O96062_Trypanothione_Leishmania,Quinine,21.37
+P25779_Cruzipaina_Chagas,Piperine,21.335
+P25779_Cruzipaina_Chagas,Caffeine,21.235
+P25779_Cruzipaina_Chagas,Lapachol,20.795
+P00698_Lysozyme_Antibacterial,Artemisinin,20.735
+O96062_Trypanothione_Leishmania,Harmine,20.62
+P25779_Cruzipaina_Chagas,Ursolic acid,20.515
+P25779_Cruzipaina_Chagas,Theobromine,20.405
+P25779_Cruzipaina_Chagas,Artemisinin,20.28
+P25779_Cruzipaina_Chagas,Catechin,20.25
+P25779_Cruzipaina_Chagas,Epicatechin,20.25
+P25779_Cruzipaina_Chagas,Cyanidin,20.11
+P25779_Cruzipaina_Chagas,alpha-Terpineol,20.07
+P25779_Cruzipaina_Chagas,Kaempferol,19.995
+P25779_Cruzipaina_Chagas,Isomitraphylline,19.985
+P25779_Cruzipaina_Chagas,Uncarine C,19.985
+P25779_Cruzipaina_Chagas,Pteropodine,19.985
+P25779_Cruzipaina_Chagas,Mitraphylline,19.985
+P25779_Cruzipaina_Chagas,Scopoletin,19.685
+P25779_Cruzipaina_Chagas,Phyllanthin,19.515
+P25779_Cruzipaina_Chagas,Harmaline,19.345
+P25779_Cruzipaina_Chagas,Quercetin,19.265
+P25779_Cruzipaina_Chagas,Cinchonidine,19.265
+P25779_Cruzipaina_Chagas,Cinchonine,19.265
+P25779_Cruzipaina_Chagas,Berberine,19.26
+P25779_Cruzipaina_Chagas,Chlorogenic acid,19.17
+P25779_Cruzipaina_Chagas,Boldine,19.135
+P25779_Cruzipaina_Chagas,Taspine,19.095
+P25779_Cruzipaina_Chagas,Eugenol,19.09
+P25779_Cruzipaina_Chagas,Emetine,19.065
+P25779_Cruzipaina_Chagas,Curcumin,18.185
+P25779_Cruzipaina_Chagas,Harmine,17.77
+P03366_Proteasa_HIV1,Lapachol,17.545
+P03366_Proteasa_HIV1,Theobromine,17.465
+P03366_Proteasa_HIV1,Caffeine,17.375
+P25779_Cruzipaina_Chagas,Rutin,17.375
+P03366_Proteasa_HIV1,Scopoletin,17.24
+P03366_Proteasa_HIV1,Cinchonidine,17.135
+P03366_Proteasa_HIV1,Cinchonine,17.135
+P03366_Proteasa_HIV1,Gallic acid,17.095
+P03366_Proteasa_HIV1,Catechin,16.945
+P03366_Proteasa_HIV1,Epicatechin,16.945
+P03366_Proteasa_HIV1,Limonene,16.935
+P03366_Proteasa_HIV1,Kaempferol,16.905
+P03366_Proteasa_HIV1,Cinnamaldehyde,16.86
+P03366_Proteasa_HIV1,Carvone,16.85
+P25779_Cruzipaina_Chagas,Quinidine,16.825
+P25779_Cruzipaina_Chagas,Quinine,16.825
+P27487_DPP4_Diabetes,Caryophyllene,16.73
+P27487_DPP4_Diabetes,Boldine,16.65
+P27487_DPP4_Diabetes,Cinnamaldehyde,16.565
+P03366_Proteasa_HIV1,Coumarin,16.56
+P03366_Proteasa_HIV1,alpha-Terpineol,16.53
+P27487_DPP4_Diabetes,Epicatechin,16.485
+P27487_DPP4_Diabetes,Catechin,16.485
+P03366_Proteasa_HIV1,Ursolic acid,16.475
+P03366_Proteasa_HIV1,Ellagic acid,16.42
+P03366_Proteasa_HIV1,Cyanidin,16.415
+P03366_Proteasa_HIV1,Caryophyllene,16.395
+P03366_Proteasa_HIV1,Phyllanthin,16.345
+P03366_Proteasa_HIV1,Eugenol,16.325
+P03366_Proteasa_HIV1,Curcumin,16.26
+P27487_DPP4_Diabetes,Cyanidin,16.225
+P27487_DPP4_Diabetes,Scopoletin,16.19
+P03366_Proteasa_HIV1,Artemisinin,16.17
+P27487_DPP4_Diabetes,Coumarin,16.155
+P03366_Proteasa_HIV1,Quinine,16.065
+P03366_Proteasa_HIV1,Quinidine,16.065
+P03366_Proteasa_HIV1,Boldine,16.025
+P03366_Proteasa_HIV1,Chlorogenic acid,16.015
+P03366_Proteasa_HIV1,Taspine,15.925
+P03366_Proteasa_HIV1,Quercetin,15.875
+P27487_DPP4_Diabetes,Rutin,15.875
+P27487_DPP4_Diabetes,Gallic acid,15.825
+P27487_DPP4_Diabetes,alpha-Terpineol,15.81
+P27487_DPP4_Diabetes,Carvone,15.77
+P27487_DPP4_Diabetes,Berberine,15.765
+P27487_DPP4_Diabetes,Chlorogenic acid,15.735
+P27487_DPP4_Diabetes,Eugenol,15.73
+P27487_DPP4_Diabetes,Quercetin,15.725
+P27487_DPP4_Diabetes,Kaempferol,15.67
+P27487_DPP4_Diabetes,Curcumin,15.59
+P03366_Proteasa_HIV1,Rutin,15.44
+P27487_DPP4_Diabetes,Phyllanthin,15.385
+P03366_Proteasa_HIV1,Piperine,15.27
+P03366_Proteasa_HIV1,Uncarine C,15.2
+P03366_Proteasa_HIV1,Isomitraphylline,15.2
+P03366_Proteasa_HIV1,Pteropodine,15.2
+P03366_Proteasa_HIV1,Mitraphylline,15.2
+P27487_DPP4_Diabetes,Artemisinin,15.19
+P27487_DPP4_Diabetes,Harmine,15.19
+P27487_DPP4_Diabetes,Limonene,15.17
+P03366_Proteasa_HIV1,Harmine,15.105
+P27487_DPP4_Diabetes,Cinchonidine,15.065
+P27487_DPP4_Diabetes,Cinchonine,15.065
+P27487_DPP4_Diabetes,Caffeine,14.98
+P27487_DPP4_Diabetes,Harmaline,14.975
+P03366_Proteasa_HIV1,Berberine,14.87
+P27487_DPP4_Diabetes,Theobromine,14.77
+P27487_DPP4_Diabetes,Quinidine,14.745
+P27487_DPP4_Diabetes,Quinine,14.745
+P27487_DPP4_Diabetes,Ellagic acid,14.68
+P27487_DPP4_Diabetes,Emetine,14.655
+P27487_DPP4_Diabetes,Uncarine C,14.605
+P27487_DPP4_Diabetes,Mitraphylline,14.605
+P27487_DPP4_Diabetes,Isomitraphylline,14.605
+P27487_DPP4_Diabetes,Pteropodine,14.605
+P03366_Proteasa_HIV1,Emetine,14.595
+P03366_Proteasa_HIV1,Harmaline,14.595
+P27487_DPP4_Diabetes,Ursolic acid,14.42
+P9WGR1_InhA_Tuberculosis,Scopoletin,14.395
+P9WGR1_InhA_Tuberculosis,Artemisinin,14.355
+P9WGR1_InhA_Tuberculosis,Kaempferol,14.21
+P9WGR1_InhA_Tuberculosis,Caryophyllene,13.945
+P9WGR1_InhA_Tuberculosis,Carvone,13.865
+P9WGR1_InhA_Tuberculosis,Epicatechin,13.79
+P9WGR1_InhA_Tuberculosis,Limonene,13.79
+P9WGR1_InhA_Tuberculosis,Catechin,13.79
+P9WGR1_InhA_Tuberculosis,Ursolic acid,13.78
+P9WGR1_InhA_Tuberculosis,alpha-Terpineol,13.725
+P9WGR1_InhA_Tuberculosis,Boldine,13.725
+P9WGR1_InhA_Tuberculosis,Eugenol,13.62
+P27487_DPP4_Diabetes,Lapachol,13.61
+P9WGR1_InhA_Tuberculosis,Gallic acid,13.585
+P9WGR1_InhA_Tuberculosis,Curcumin,13.58
+P9WGR1_InhA_Tuberculosis,Quercetin,13.57
+P9WGR1_InhA_Tuberculosis,Phyllanthin,13.555
+P9WGR1_InhA_Tuberculosis,Piperine,13.46
+P9WGR1_InhA_Tuberculosis,Coumarin,13.44
+P27487_DPP4_Diabetes,Piperine,13.385
+P9WGR1_InhA_Tuberculosis,Berberine,13.375
+P9WGR1_InhA_Tuberculosis,Cinnamaldehyde,13.355
+P9WGR1_InhA_Tuberculosis,Caffeine,13.26
+P9WGR1_InhA_Tuberculosis,Mitraphylline,13.23
+P9WGR1_InhA_Tuberculosis,Isomitraphylline,13.23
+P9WGR1_InhA_Tuberculosis,Pteropodine,13.23
+P9WGR1_InhA_Tuberculosis,Uncarine C,13.23
+P9WGR1_InhA_Tuberculosis,Chlorogenic acid,13.215
+P9WGR1_InhA_Tuberculosis,Cyanidin,13.115
+P9WGR1_InhA_Tuberculosis,Theobromine,13.11
+P9WGR1_InhA_Tuberculosis,Harmaline,12.99
+P9WGR1_InhA_Tuberculosis,Lapachol,12.985
+P27487_DPP4_Diabetes,Taspine,12.835
+P9WGR1_InhA_Tuberculosis,Harmine,12.805
+P9WGR1_InhA_Tuberculosis,Quinidine,12.645
+P9WGR1_InhA_Tuberculosis,Quinine,12.645
+P9WGR1_InhA_Tuberculosis,Cinchonine,12.58
+P9WGR1_InhA_Tuberculosis,Cinchonidine,12.58
+P9WGR1_InhA_Tuberculosis,Emetine,12.575
+P9WGR1_InhA_Tuberculosis,Rutin,12.515
+P9WGR1_InhA_Tuberculosis,Ellagic acid,12.475
+P04626_HER2_Cancer_Mama,Mitraphylline,11.295
+P04626_HER2_Cancer_Mama,Pteropodine,11.295
+P04626_HER2_Cancer_Mama,Uncarine C,11.295
+P04626_HER2_Cancer_Mama,Isomitraphylline,11.295
+P9WGR1_InhA_Tuberculosis,Taspine,10.985
+P04626_HER2_Cancer_Mama,Artemisinin,10.675
+P04626_HER2_Cancer_Mama,Ursolic acid,10.58
+P01116_KRAS_Cancer_Pancreas,Scopoletin,10.555
+P04626_HER2_Cancer_Mama,Caryophyllene,10.17
+P01116_KRAS_Cancer_Pancreas,Curcumin,9.965
+P01116_KRAS_Cancer_Pancreas,Lapachol,9.89
+P01116_KRAS_Cancer_Pancreas,Caryophyllene,9.755
+P01116_KRAS_Cancer_Pancreas,Cinchonine,9.725
+P01116_KRAS_Cancer_Pancreas,Cinchonidine,9.725
+P01116_KRAS_Cancer_Pancreas,Eugenol,9.69
+P01116_KRAS_Cancer_Pancreas,Coumarin,9.635
+P01116_KRAS_Cancer_Pancreas,Emetine,9.635
+P01116_KRAS_Cancer_Pancreas,Ellagic acid,9.595
+P01116_KRAS_Cancer_Pancreas,Caffeine,9.565
+P01116_KRAS_Cancer_Pancreas,Boldine,9.54
+P01116_KRAS_Cancer_Pancreas,alpha-Terpineol,9.445
+P01116_KRAS_Cancer_Pancreas,Harmaline,9.34
+P01116_KRAS_Cancer_Pancreas,Theobromine,9.3
+P01116_KRAS_Cancer_Pancreas,Cinnamaldehyde,9.295
+P01116_KRAS_Cancer_Pancreas,Kaempferol,9.2
+P01116_KRAS_Cancer_Pancreas,Carvone,9.17
+P01116_KRAS_Cancer_Pancreas,Quinine,9.135
+P01116_KRAS_Cancer_Pancreas,Piperine,9.135
+P01116_KRAS_Cancer_Pancreas,Quinidine,9.135
+P01116_KRAS_Cancer_Pancreas,Gallic acid,9.065
+P01116_KRAS_Cancer_Pancreas,Chlorogenic acid,8.885
+P01116_KRAS_Cancer_Pancreas,Quercetin,8.8
+P13254_DHFR_Malaria,Chlorogenic acid,8.785
+P01116_KRAS_Cancer_Pancreas,Isomitraphylline,8.78
+P01116_KRAS_Cancer_Pancreas,Pteropodine,8.78
+P01116_KRAS_Cancer_Pancreas,Uncarine C,8.78
+P01116_KRAS_Cancer_Pancreas,Mitraphylline,8.78
+P13254_DHFR_Malaria,Scopoletin,8.75
+P13254_DHFR_Malaria,Piperine,8.75
+P01116_KRAS_Cancer_Pancreas,Ursolic acid,8.72
+P01116_KRAS_Cancer_Pancreas,Rutin,8.695
+P01116_KRAS_Cancer_Pancreas,Cyanidin,8.69
+P13254_DHFR_Malaria,Carvone,8.69
+P13254_DHFR_Malaria,Curcumin,8.685
+P01116_KRAS_Cancer_Pancreas,Berberine,8.62
+P04626_HER2_Cancer_Mama,Carvone,8.56
+P01116_KRAS_Cancer_Pancreas,Epicatechin,8.555
+P01116_KRAS_Cancer_Pancreas,Catechin,8.555
+P13254_DHFR_Malaria,Theobromine,8.54
+P13254_DHFR_Malaria,Coumarin,8.515
+P13254_DHFR_Malaria,Caffeine,8.5
+P04626_HER2_Cancer_Mama,Kaempferol,8.49
+P01116_KRAS_Cancer_Pancreas,Phyllanthin,8.475
+P04626_HER2_Cancer_Mama,Limonene,8.475
+P13254_DHFR_Malaria,Gallic acid,8.465
+P13254_DHFR_Malaria,Taspine,8.445
+P01116_KRAS_Cancer_Pancreas,Harmine,8.435
+P13254_DHFR_Malaria,Cinnamaldehyde,8.425
+P13254_DHFR_Malaria,Artemisinin,8.37
+P04626_HER2_Cancer_Mama,Rutin,8.36
+P04626_HER2_Cancer_Mama,Berberine,8.28
+P04626_HER2_Cancer_Mama,Gallic acid,8.255
+P04626_HER2_Cancer_Mama,Quercetin,8.22
+P04626_HER2_Cancer_Mama,Eugenol,8.19
+P04626_HER2_Cancer_Mama,Curcumin,8.175
+P13254_DHFR_Malaria,Caryophyllene,8.165
+P04626_HER2_Cancer_Mama,Scopoletin,8.16
+P13254_DHFR_Malaria,Ellagic acid,8.14
+P04626_HER2_Cancer_Mama,Phyllanthin,8.125
+P04626_HER2_Cancer_Mama,Boldine,8.035
+P04626_HER2_Cancer_Mama,Coumarin,8.025
+P13254_DHFR_Malaria,Cinchonidine,7.96
+P13254_DHFR_Malaria,Cinchonine,7.96
+P04626_HER2_Cancer_Mama,Piperine,7.955
+P13254_DHFR_Malaria,Berberine,7.915
+P13254_DHFR_Malaria,Harmaline,7.91
+P01116_KRAS_Cancer_Pancreas,Limonene,7.9
+P13254_DHFR_Malaria,Kaempferol,7.89
+P04626_HER2_Cancer_Mama,Cinnamaldehyde,7.85
+P13254_DHFR_Malaria,Quinine,7.85
+P13254_DHFR_Malaria,Quinidine,7.85
+P04626_HER2_Cancer_Mama,Chlorogenic acid,7.785
+P01116_KRAS_Cancer_Pancreas,Taspine,7.77
+P13254_DHFR_Malaria,Epicatechin,7.765
+P13254_DHFR_Malaria,Catechin,7.765
+P13254_DHFR_Malaria,Boldine,7.725
+P13254_DHFR_Malaria,Limonene,7.715
+P13254_DHFR_Malaria,Ursolic acid,7.71
+P13254_DHFR_Malaria,Isomitraphylline,7.69
+P13254_DHFR_Malaria,Uncarine C,7.69
+P13254_DHFR_Malaria,Pteropodine,7.69
+P13254_DHFR_Malaria,Mitraphylline,7.69
+P13254_DHFR_Malaria,alpha-Terpineol,7.68
+P04626_HER2_Cancer_Mama,alpha-Terpineol,7.625
+P04626_HER2_Cancer_Mama,Catechin,7.595
+P04626_HER2_Cancer_Mama,Epicatechin,7.595
+P13254_DHFR_Malaria,Eugenol,7.58
+P04626_HER2_Cancer_Mama,Lapachol,7.525
+P13254_DHFR_Malaria,Phyllanthin,7.52
+P13254_DHFR_Malaria,Emetine,7.515
+P13254_DHFR_Malaria,Quercetin,7.505
+P01116_KRAS_Cancer_Pancreas,Artemisinin,7.45
+P04626_HER2_Cancer_Mama,Harmaline,7.415
+P13254_DHFR_Malaria,Lapachol,7.38
+P13254_DHFR_Malaria,Harmine,7.3
+P13254_DHFR_Malaria,Rutin,7.265
+P04626_HER2_Cancer_Mama,Cinchonine,7.24
+P04626_HER2_Cancer_Mama,Cinchonidine,7.24
+P04626_HER2_Cancer_Mama,Emetine,7.055
+P04626_HER2_Cancer_Mama,Ellagic acid,6.895
+P04626_HER2_Cancer_Mama,Quinidine,6.87
+P04626_HER2_Cancer_Mama,Quinine,6.87
+P13254_DHFR_Malaria,Cyanidin,6.85
+P04626_HER2_Cancer_Mama,Taspine,6.81
+P04626_HER2_Cancer_Mama,Harmine,6.575
+P04626_HER2_Cancer_Mama,Cyanidin,6.51
+P04626_HER2_Cancer_Mama,Caffeine,5.505
+P04626_HER2_Cancer_Mama,Theobromine,5.205
+P56817_BACE1_Alzheimer,Artemisinin,2.195
+P56817_BACE1_Alzheimer,Chlorogenic acid,2.15
+P56817_BACE1_Alzheimer,Ursolic acid,2.125
+P56817_BACE1_Alzheimer,Rutin,2.11
+P56817_BACE1_Alzheimer,Quercetin,1.965
+P56817_BACE1_Alzheimer,Pteropodine,1.93
+P56817_BACE1_Alzheimer,Uncarine C,1.93
+P56817_BACE1_Alzheimer,Isomitraphylline,1.93
+P56817_BACE1_Alzheimer,Mitraphylline,1.93
+P56817_BACE1_Alzheimer,Caryophyllene,1.89
+P56817_BACE1_Alzheimer,Scopoletin,1.18
+P56817_BACE1_Alzheimer,Theobromine,0.855
+P56817_BACE1_Alzheimer,Caffeine,0.835
+P56817_BACE1_Alzheimer,Taspine,0.795
+P56817_BACE1_Alzheimer,Quinidine,0.73
+P56817_BACE1_Alzheimer,Quinine,0.73
+P56817_BACE1_Alzheimer,Harmaline,0.725
+P56817_BACE1_Alzheimer,Lapachol,0.69
+P56817_BACE1_Alzheimer,Cinchonine,0.68
+P56817_BACE1_Alzheimer,Cinchonidine,0.68
+P56817_BACE1_Alzheimer,Gallic acid,0.66
+P56817_BACE1_Alzheimer,Emetine,0.64
+P56817_BACE1_Alzheimer,Catechin,0.625
+P56817_BACE1_Alzheimer,Epicatechin,0.625
+P56817_BACE1_Alzheimer,Kaempferol,0.61
+P56817_BACE1_Alzheimer,Boldine,0.565
+P56817_BACE1_Alzheimer,Curcumin,0.55
+P56817_BACE1_Alzheimer,Eugenol,0.535
+P56817_BACE1_Alzheimer,Berberine,0.52
+P56817_BACE1_Alzheimer,Ellagic acid,0.5
+P56817_BACE1_Alzheimer,Carvone,0.455
+P56817_BACE1_Alzheimer,Cyanidin,0.45
+P56817_BACE1_Alzheimer,Piperine,0.45
+P56817_BACE1_Alzheimer,Harmine,0.435
+P56817_BACE1_Alzheimer,Limonene,0.435
+P56817_BACE1_Alzheimer,Phyllanthin,0.43
+P56817_BACE1_Alzheimer,Coumarin,0.385
+P56817_BACE1_Alzheimer,Cinnamaldehyde,0.365
+P56817_BACE1_Alzheimer,alpha-Terpineol,0.35

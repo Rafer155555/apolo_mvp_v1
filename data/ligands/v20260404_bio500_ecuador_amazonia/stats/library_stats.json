@@ -1,0 +1,46 @@
+{
+  "run_generated_at": "2026-04-05T00:29:39",
+  "total_rows": 600,
+  "kept_rows": 256,
+  "status_counts": {
+    "stored": 256,
+    "filtered": 67,
+    "duplicate": 274,
+    "not_found": 3
+  },
+  "mw": {
+    "count": 256,
+    "min": 106.124,
+    "max": 594.525,
+    "mean": 274.03605078125
+  },
+  "logp": {
+    "count": 256,
+    "min": -1.0397,
+    "max": 5.9245,
+    "mean": 2.716000390625
+  },
+  "unique_species": [
+    "Aristeguietia glutinosa",
+    "Baccharis latifolia",
+    "Banisteriopsis caapi",
+    "Bertholletia excelsa",
+    "Bixa orellana",
+    "Bursera graveolens",
+    "Cinchona officinalis",
+    "Copaifera langsdorffii",
+    "Croton cajucara",
+    "Croton lechleri",
+    "Euterpe oleracea",
+    "Ilex guayusa",
+    "Myrciaria dubia",
+    "Passiflora tripartita",
+    "Paullinia cupana",
+    "Piper aduncum",
+    "Rubus glaucus",
+    "Theobroma cacao",
+    "Uncaria guianensis",
+    "Uncaria tomentosa"
+  ],
+  "cluster_count": 239
+}

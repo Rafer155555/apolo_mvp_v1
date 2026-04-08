@@ -1,0 +1,2 @@
+cluster_id,cluster_size,best_affinity_kcal_mol,representative_model_index,member_model_indices,representative_pose_path
+1,1,-9.465,1,1,data\docking\results_v20260405\docking_193ligands_6targets_20260405\pairs\P29990_741c850b17a5__methyl_1_s_3s_4_as_5_ar_10_as_-2-hydroxy-1_-meth_03fa889b3a3e\cluster_representatives\cluster_1_representative.pdbqt

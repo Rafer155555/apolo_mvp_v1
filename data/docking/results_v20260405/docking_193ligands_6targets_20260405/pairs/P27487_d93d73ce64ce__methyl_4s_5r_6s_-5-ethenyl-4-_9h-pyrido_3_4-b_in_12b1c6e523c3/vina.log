@@ -1,0 +1,51 @@
+AutoDock Vina v1.2.7
+#################################################################
+# If you used AutoDock Vina in your work, please cite:          #
+#                                                               #
+# J. Eberhardt, D. Santos-Martins, A. F. Tillack, and S. Forli  #
+# AutoDock Vina 1.2.0: New Docking Methods, Expanded Force      #
+# Field, and Python Bindings, J. Chem. Inf. Model. (2021)       #
+# DOI 10.1021/acs.jcim.1c00203                                  #
+#                                                               #
+# O. Trott, A. J. Olson,                                        #
+# AutoDock Vina: improving the speed and accuracy of docking    #
+# with a new scoring function, efficient optimization and       #
+# multithreading, J. Comp. Chem. (2010)                         #
+# DOI 10.1002/jcc.21334                                         #
+#                                                               #
+# Please see https://github.com/ccsb-scripps/AutoDock-Vina for  #
+# more information.                                             #
+#################################################################
+
+Scoring function : vina
+Rigid receptor: C:\Users\rafer\Downloads\Pruebas GC\apolo_mvp_v1\data\targets\clean\20260404_trial_targets\pdbqt\receptor\4A5S_receptor.pdbqt
+Ligand: data\docking\results_v20260405\docking_193ligands_6targets_20260405\ligands\methyl_4s_5r_6s_-5-ethenyl-4-_9h-pyrido_3_4-b_indol-1-ylmethyl_-6-_2s_3r_12b1c6e523c3.pdbqt
+Grid center: X 11.927 Y 31.487 Z 68.362
+Grid size  : X 40 Y 40 Z 40
+Grid space : 0.375
+Exhaustiveness: 16
+CPU: 0
+Verbosity: 1
+
+Computing Vina grid ... done.
+Performing docking (random seed: 20260401) ... 
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1       -8.146          0          0
+   2       -8.062      2.464      3.753
+   3       -7.998      4.842      7.199
+   4       -7.854      4.319      7.666
+   5       -7.825      4.121      6.437
+   6       -7.762      3.268      5.334
+   7       -7.627       17.9      21.33
+   8       -7.625      2.107       3.34
+   9       -7.521      30.17      32.84
+  10       -7.466      2.795      7.471
+
+--- STDERR ---
+WARNING: Search space volume is greater than 27000 Angstrom^3 (See FAQ)

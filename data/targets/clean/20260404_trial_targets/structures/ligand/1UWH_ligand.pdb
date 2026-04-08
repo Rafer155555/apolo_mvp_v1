@@ -1,0 +1,482 @@
+HEADER    TRANSFERASE                             05-FEB-04   1UWH              
+TITLE     THE COMPLEX OF WILD TYPE B-RAF AND BAY439006.                         
+COMPND    MOL_ID: 1;                                                            
+COMPND   2 MOLECULE: B-RAF PROTO-ONCOGENE SERINE/THREONINE-PROTEIN KINASE;      
+COMPND   3 CHAIN: A, B;                                                         
+COMPND   4 FRAGMENT: KINASE DOMAIN, RESIDUES 447-722;                           
+COMPND   5 SYNONYM: BRAF, V-RAF MURINE SARCOMA VIRAL ONCOGENE HOMOLOG B1, P94;  
+COMPND   6 EC: 2.7.1.37, 2.7.11.1;                                              
+COMPND   7 ENGINEERED: YES                                                      
+SOURCE    MOL_ID: 1;                                                            
+SOURCE   2 ORGANISM_SCIENTIFIC: HOMO SAPIENS;                                   
+SOURCE   3 ORGANISM_COMMON: HUMAN;                                              
+SOURCE   4 ORGANISM_TAXID: 9606;                                                
+SOURCE   5 EXPRESSION_SYSTEM: SPODOPTERA FRUGIPERDA;                            
+SOURCE   6 EXPRESSION_SYSTEM_COMMON: FALL ARMYWORM;                             
+SOURCE   7 EXPRESSION_SYSTEM_TAXID: 7108;                                       
+SOURCE   8 EXPRESSION_SYSTEM_VECTOR_TYPE: BACULOVIRUS                           
+REMARK   2                                                                      
+REMARK   2 RESOLUTION.    2.95 ANGSTROMS.                                       
+REMARK   3                                                                      
+REMARK   3 REFINEMENT.                                                          
+REMARK   3   PROGRAM     : CNS 1.1                                              
+REMARK   3   AUTHORS     : BRUNGER,ADAMS,CLORE,DELANO,GROS,GROSSE-              
+REMARK   3               : KUNSTLEVE,JIANG,KUSZEWSKI,NILGES,PANNU,              
+REMARK   3               : READ,RICE,SIMONSON,WARREN                            
+REMARK   3                                                                      
+REMARK   3  REFINEMENT TARGET : NULL                                            
+REMARK   3                                                                      
+REMARK   3  DATA USED IN REFINEMENT.                                            
+REMARK   3   RESOLUTION RANGE HIGH (ANGSTROMS) : 2.95                           
+REMARK   3   RESOLUTION RANGE LOW  (ANGSTROMS) : 29.91                          
+REMARK   3   DATA CUTOFF            (SIGMA(F)) : 0.000                          
+REMARK   3   DATA CUTOFF HIGH         (ABS(F)) : 1710100.430                    
+REMARK   3   DATA CUTOFF LOW          (ABS(F)) : NULL                           
+REMARK   3   COMPLETENESS (WORKING+TEST)   (%) : 97.4                           
+REMARK   3   NUMBER OF REFLECTIONS             : 18688                          
+REMARK   3                                                                      
+REMARK   3  FIT TO DATA USED IN REFINEMENT.                                     
+REMARK   3   CROSS-VALIDATION METHOD          : THROUGHOUT                      
+REMARK   3   FREE R VALUE TEST SET SELECTION  : RANDOM                          
+REMARK   3   R VALUE            (WORKING SET) : 0.222                           
+REMARK   3   FREE R VALUE                     : 0.257                           
+REMARK   3   FREE R VALUE TEST SET SIZE   (%) : 4.900                           
+REMARK   3   FREE R VALUE TEST SET COUNT      : 907                             
+REMARK   3   ESTIMATED ERROR OF FREE R VALUE  : 0.009                           
+REMARK   3                                                                      
+REMARK   3  FIT IN THE HIGHEST RESOLUTION BIN.                                  
+REMARK   3   TOTAL NUMBER OF BINS USED           : 6                            
+REMARK   3   BIN RESOLUTION RANGE HIGH       (A) : 2.95                         
+REMARK   3   BIN RESOLUTION RANGE LOW        (A) : 3.13                         
+REMARK   3   BIN COMPLETENESS (WORKING+TEST) (%) : 94.30                        
+REMARK   3   REFLECTIONS IN BIN    (WORKING SET) : 2805                         
+REMARK   3   BIN R VALUE           (WORKING SET) : 0.3150                       
+REMARK   3   BIN FREE R VALUE                    : 0.3400                       
+REMARK   3   BIN FREE R VALUE TEST SET SIZE  (%) : 5.00                         
+REMARK   3   BIN FREE R VALUE TEST SET COUNT     : 149                          
+REMARK   3   ESTIMATED ERROR OF BIN FREE R VALUE : 0.028                        
+REMARK   3                                                                      
+REMARK   3  NUMBER OF NON-HYDROGEN ATOMS USED IN REFINEMENT.                    
+REMARK   3   PROTEIN ATOMS            : 4192                                    
+REMARK   3   NUCLEIC ACID ATOMS       : 0                                       
+REMARK   3   HETEROGEN ATOMS          : 65                                      
+REMARK   3   SOLVENT ATOMS            : 33                                      
+REMARK   3                                                                      
+REMARK   3  B VALUES.                                                           
+REMARK   3   FROM WILSON PLOT           (A**2) : 106.7                          
+REMARK   3   MEAN B VALUE      (OVERALL, A**2) : 59.00                          
+REMARK   3   OVERALL ANISOTROPIC B VALUE.                                       
+REMARK   3    B11 (A**2) : -6.73000                                             
+REMARK   3    B22 (A**2) : -6.73000                                             
+REMARK   3    B33 (A**2) : 13.46000                                             
+REMARK   3    B12 (A**2) : 0.00000                                              
+REMARK   3    B13 (A**2) : 0.00000                                              
+REMARK   3    B23 (A**2) : 0.00000                                              
+REMARK   3                                                                      
+REMARK   3  ESTIMATED COORDINATE ERROR.                                         
+REMARK   3   ESD FROM LUZZATI PLOT        (A) : 0.36                            
+REMARK   3   ESD FROM SIGMAA              (A) : 0.41                            
+REMARK   3   LOW RESOLUTION CUTOFF        (A) : 5.00                            
+REMARK   3                                                                      
+REMARK   3  CROSS-VALIDATED ESTIMATED COORDINATE ERROR.                         
+REMARK   3   ESD FROM C-V LUZZATI PLOT    (A) : 0.44                            
+REMARK   3   ESD FROM C-V SIGMAA          (A) : 0.47                            
+REMARK   3                                                                      
+REMARK   3  RMS DEVIATIONS FROM IDEAL VALUES.                                   
+REMARK   3   BOND LENGTHS                 (A) : 0.009                           
+REMARK   3   BOND ANGLES            (DEGREES) : 1.200                           
+REMARK   3   DIHEDRAL ANGLES        (DEGREES) : 21.80                           
+REMARK   3   IMPROPER ANGLES        (DEGREES) : 0.740                           
+REMARK   3                                                                      
+REMARK   3  ISOTROPIC THERMAL MODEL : RESTRAINED                                
+REMARK   3                                                                      
+REMARK   3  ISOTROPIC THERMAL FACTOR RESTRAINTS.    RMS    SIGMA                
+REMARK   3   MAIN-CHAIN BOND              (A**2) : 1.560 ; 1.500                
+REMARK   3   MAIN-CHAIN ANGLE             (A**2) : 2.840 ; 2.000                
+REMARK   3   SIDE-CHAIN BOND              (A**2) : 1.780 ; 2.000                
+REMARK   3   SIDE-CHAIN ANGLE             (A**2) : 2.930 ; 2.500                
+REMARK   3                                                                      
+REMARK   3  BULK SOLVENT MODELING.                                              
+REMARK   3   METHOD USED : FLAT MODEL                                           
+REMARK   3   KSOL        : 0.33                                                 
+REMARK   3   BSOL        : 24.65                                                
+REMARK   3                                                                      
+REMARK   3  NCS MODEL : NULL                                                    
+REMARK   3                                                                      
+REMARK   3  NCS RESTRAINTS.                         RMS   SIGMA/WEIGHT          
+REMARK   3   GROUP  1  POSITIONAL            (A) : NULL  ; NULL                 
+REMARK   3   GROUP  1  B-FACTOR           (A**2) : NULL  ; NULL                 
+REMARK   3                                                                      
+REMARK   3  PARAMETER FILE  1  : PROTEIN_REP.PARAM                              
+REMARK   3  PARAMETER FILE  2  : WATER_REP.PARAM                                
+REMARK   3  PARAMETER FILE  3  : ION.PARAM                                      
+REMARK   3  PARAMETER FILE  4  : BAX4.PAR                                       
+REMARK   3  PARAMETER FILE  5  : NULL                                           
+REMARK   3  TOPOLOGY FILE  1   : PROTEIN.TOP                                    
+REMARK   3  TOPOLOGY FILE  2   : WATER.TOP                                      
+REMARK   3  TOPOLOGY FILE  3   : ION.TOP                                        
+REMARK   3  TOPOLOGY FILE  4   : BAX4.TOP                                       
+REMARK   3  TOPOLOGY FILE  5   : NULL                                           
+REMARK   3                                                                      
+REMARK   3  OTHER REFINEMENT REMARKS: RESIDUES AT THE N AND C-TERMINI AND       
+REMARK   3  PART OF THE ACTIVATION LOOP (600-611) ARE DISORDERED AND NOT        
+REMARK   3  SEEN.                                                               
+REMARK   4                                                                      
+REMARK   4 1UWH COMPLIES WITH FORMAT V. 3.30, 13-JUL-11                         
+REMARK 100                                                                      
+REMARK 100 THIS ENTRY HAS BEEN PROCESSED BY PDBE ON 05-FEB-04.                  
+REMARK 100 THE DEPOSITION ID IS D_1290014522.                                   
+REMARK 200                                                                      
+REMARK 200 EXPERIMENTAL DETAILS                                                 
+REMARK 200  EXPERIMENT TYPE                : X-RAY DIFFRACTION                  
+REMARK 200  DATE OF DATA COLLECTION        : 15-MAR-03                          
+REMARK 200  TEMPERATURE           (KELVIN) : 100.0                              
+REMARK 200  PH                             : 8.50                               
+REMARK 200  NUMBER OF CRYSTALS USED        : 1                                  
+REMARK 200                                                                      
+REMARK 200  SYNCHROTRON              (Y/N) : Y                                  
+REMARK 200  RADIATION SOURCE               : ESRF                               
+REMARK 200  BEAMLINE                       : ID13                               
+REMARK 200  X-RAY GENERATOR MODEL          : NULL                               
+REMARK 200  MONOCHROMATIC OR LAUE    (M/L) : M                                  
+REMARK 200  WAVELENGTH OR RANGE        (A) : 0.9755                             
+REMARK 200  MONOCHROMATOR                  : NULL                               
+REMARK 200  OPTICS                         : NULL                               
+REMARK 200                                                                      
+REMARK 200  DETECTOR TYPE                  : CCD                                
+REMARK 200  DETECTOR MANUFACTURER          : MARRESEARCH                        
+REMARK 200  INTENSITY-INTEGRATION SOFTWARE : MOSFLM                             
+REMARK 200  DATA SCALING SOFTWARE          : SCALA                              
+REMARK 200                                                                      
+REMARK 200  NUMBER OF UNIQUE REFLECTIONS   : 18727                              
+REMARK 200  RESOLUTION RANGE HIGH      (A) : 2.950                              
+REMARK 200  RESOLUTION RANGE LOW       (A) : 30.000                             
+REMARK 200  REJECTION CRITERIA  (SIGMA(I)) : NULL                               
+REMARK 200                                                                      
+REMARK 200 OVERALL.                                                             
+REMARK 200  COMPLETENESS FOR RANGE     (%) : 98.0                               
+REMARK 200  DATA REDUNDANCY                : 3.500                              
+REMARK 200  R MERGE                    (I) : 0.12300                            
+REMARK 200  R SYM                      (I) : NULL                               
+REMARK 200  <I/SIGMA(I)> FOR THE DATA SET  : 8.8000                             
+REMARK 200                                                                      
+REMARK 200 IN THE HIGHEST RESOLUTION SHELL.                                     
+REMARK 200  HIGHEST RESOLUTION SHELL, RANGE HIGH (A) : 2.95                     
+REMARK 200  HIGHEST RESOLUTION SHELL, RANGE LOW  (A) : 3.07                     
+REMARK 200  COMPLETENESS FOR SHELL     (%) : 98.0                               
+REMARK 200  DATA REDUNDANCY IN SHELL       : 2.60                               
+REMARK 200  R MERGE FOR SHELL          (I) : 0.35100                            
+REMARK 200  R SYM FOR SHELL            (I) : NULL                               
+REMARK 200  <I/SIGMA(I)> FOR SHELL         : 2.100                              
+REMARK 200                                                                      
+REMARK 200 DIFFRACTION PROTOCOL: SINGLE WAVELENGTH                              
+REMARK 200 METHOD USED TO DETERMINE THE STRUCTURE: MOLECULAR REPLACEMENT        
+REMARK 200 SOFTWARE USED: BEAST                                                 
+REMARK 200 STARTING MODEL: PDB ENTRY 1WFC, 3LCK, 1JPA                           
+REMARK 200                                                                      
+REMARK 200 REMARK: NULL                                                         
+REMARK 280                                                                      
+REMARK 280 CRYSTAL                                                              
+REMARK 280 SOLVENT CONTENT, VS   (%): 62.00                                     
+REMARK 280 MATTHEWS COEFFICIENT, VM (ANGSTROMS**3/DA): 3.20                     
+REMARK 280                                                                      
+REMARK 280 CRYSTALLIZATION CONDITIONS: PH 8.50                                  
+REMARK 290                                                                      
+REMARK 290 CRYSTALLOGRAPHIC SYMMETRY                                            
+REMARK 290 SYMMETRY OPERATORS FOR SPACE GROUP: P 41 21 2                        
+REMARK 290                                                                      
+REMARK 290      SYMOP   SYMMETRY                                                
+REMARK 290     NNNMMM   OPERATOR                                                
+REMARK 290       1555   X,Y,Z                                                   
+REMARK 290       2555   -X,-Y,Z+1/2                                             
+REMARK 290       3555   -Y+1/2,X+1/2,Z+1/4                                      
+REMARK 290       4555   Y+1/2,-X+1/2,Z+3/4                                      
+REMARK 290       5555   -X+1/2,Y+1/2,-Z+1/4                                     
+REMARK 290       6555   X+1/2,-Y+1/2,-Z+3/4                                     
+REMARK 290       7555   Y,X,-Z                                                  
+REMARK 290       8555   -Y,-X,-Z+1/2                                            
+REMARK 290                                                                      
+REMARK 290     WHERE NNN -> OPERATOR NUMBER                                     
+REMARK 290           MMM -> TRANSLATION VECTOR                                  
+REMARK 290                                                                      
+REMARK 290 CRYSTALLOGRAPHIC SYMMETRY TRANSFORMATIONS                            
+REMARK 290 THE FOLLOWING TRANSFORMATIONS OPERATE ON THE ATOM/HETATM             
+REMARK 290 RECORDS IN THIS ENTRY TO PRODUCE CRYSTALLOGRAPHICALLY                
+REMARK 290 RELATED MOLECULES.                                                   
+REMARK 290   SMTRY1   1  1.000000  0.000000  0.000000        0.00000            
+REMARK 290   SMTRY2   1  0.000000  1.000000  0.000000        0.00000            
+REMARK 290   SMTRY3   1  0.000000  0.000000  1.000000        0.00000            
+REMARK 290   SMTRY1   2 -1.000000  0.000000  0.000000        0.00000            
+REMARK 290   SMTRY2   2  0.000000 -1.000000  0.000000        0.00000            
+REMARK 290   SMTRY3   2  0.000000  0.000000  1.000000       71.50500            
+REMARK 290   SMTRY1   3  0.000000 -1.000000  0.000000       55.14000            
+REMARK 290   SMTRY2   3  1.000000  0.000000  0.000000       55.14000            
+REMARK 290   SMTRY3   3  0.000000  0.000000  1.000000       35.75250            
+REMARK 290   SMTRY1   4  0.000000  1.000000  0.000000       55.14000            
+REMARK 290   SMTRY2   4 -1.000000  0.000000  0.000000       55.14000            
+REMARK 290   SMTRY3   4  0.000000  0.000000  1.000000      107.25750            
+REMARK 290   SMTRY1   5 -1.000000  0.000000  0.000000       55.14000            
+REMARK 290   SMTRY2   5  0.000000  1.000000  0.000000       55.14000            
+REMARK 290   SMTRY3   5  0.000000  0.000000 -1.000000       35.75250            
+REMARK 290   SMTRY1   6  1.000000  0.000000  0.000000       55.14000            
+REMARK 290   SMTRY2   6  0.000000 -1.000000  0.000000       55.14000            
+REMARK 290   SMTRY3   6  0.000000  0.000000 -1.000000      107.25750            
+REMARK 290   SMTRY1   7  0.000000  1.000000  0.000000        0.00000            
+REMARK 290   SMTRY2   7  1.000000  0.000000  0.000000        0.00000            
+REMARK 290   SMTRY3   7  0.000000  0.000000 -1.000000        0.00000            
+REMARK 290   SMTRY1   8  0.000000 -1.000000  0.000000        0.00000            
+REMARK 290   SMTRY2   8 -1.000000  0.000000  0.000000        0.00000            
+REMARK 290   SMTRY3   8  0.000000  0.000000 -1.000000       71.50500            
+REMARK 290                                                                      
+REMARK 290 REMARK: NULL                                                         
+REMARK 300                                                                      
+REMARK 300 BIOMOLECULE: 1                                                       
+REMARK 300 SEE REMARK 350 FOR THE AUTHOR PROVIDED AND/OR PROGRAM                
+REMARK 300 GENERATED ASSEMBLY INFORMATION FOR THE STRUCTURE IN                  
+REMARK 300 THIS ENTRY. THE REMARK MAY ALSO PROVIDE INFORMATION ON               
+REMARK 300 BURIED SURFACE AREA.                                                 
+REMARK 350                                                                      
+REMARK 350 COORDINATES FOR A COMPLETE MULTIMER REPRESENTING THE KNOWN           
+REMARK 350 BIOLOGICALLY SIGNIFICANT OLIGOMERIZATION STATE OF THE                
+REMARK 350 MOLECULE CAN BE GENERATED BY APPLYING BIOMT TRANSFORMATIONS          
+REMARK 350 GIVEN BELOW.  BOTH NON-CRYSTALLOGRAPHIC AND                          
+REMARK 350 CRYSTALLOGRAPHIC OPERATIONS ARE GIVEN.                               
+REMARK 350                                                                      
+REMARK 350 BIOMOLECULE: 1                                                       
+REMARK 350 AUTHOR DETERMINED BIOLOGICAL UNIT: DIMERIC                           
+REMARK 350 SOFTWARE DETERMINED QUATERNARY STRUCTURE: DIMERIC                    
+REMARK 350 SOFTWARE USED: PISA                                                  
+REMARK 350 TOTAL BURIED SURFACE AREA: 4610 ANGSTROM**2                          
+REMARK 350 SURFACE AREA OF THE COMPLEX: 23940 ANGSTROM**2                       
+REMARK 350 CHANGE IN SOLVENT FREE ENERGY: -27.2 KCAL/MOL                        
+REMARK 350 APPLY THE FOLLOWING TO CHAINS: A, B                                  
+REMARK 350   BIOMT1   1  1.000000  0.000000  0.000000        0.00000            
+REMARK 350   BIOMT2   1  0.000000  1.000000  0.000000        0.00000            
+REMARK 350   BIOMT3   1  0.000000  0.000000  1.000000        0.00000            
+REMARK 400                                                                      
+REMARK 400 COMPOUND                                                             
+REMARK 400 INVOLVED IN MITOGENIC SIGNAL TRANSDUCTION FROM                       
+REMARK 400  THE CELL MEMBRANE TO THE NUCLEUS.                                   
+REMARK 465                                                                      
+REMARK 465 MISSING RESIDUES                                                     
+REMARK 465 THE FOLLOWING RESIDUES WERE NOT LOCATED IN THE                       
+REMARK 465 EXPERIMENT. (M=MODEL NUMBER; RES=RESIDUE NAME; C=CHAIN               
+REMARK 465 IDENTIFIER; SSSEQ=SEQUENCE NUMBER; I=INSERTION CODE.)                
+REMARK 465                                                                      
+REMARK 465   M RES C SSSEQI                                                     
+REMARK 465     LYS A   600                                                      
+REMARK 465     SER A   601                                                      
+REMARK 465     ARG A   602                                                      
+REMARK 465     TRP A   603                                                      
+REMARK 465     SER A   604                                                      
+REMARK 465     GLY A   605                                                      
+REMARK 465     SER A   606                                                      
+REMARK 465     HIS A   607                                                      
+REMARK 465     GLN A   608                                                      
+REMARK 465     PHE A   609                                                      
+REMARK 465     GLU A   610                                                      
+REMARK 465     GLN A   611                                                      
+REMARK 465     LYS B   600                                                      
+REMARK 465     SER B   601                                                      
+REMARK 465     ARG B   602                                                      
+REMARK 465     TRP B   603                                                      
+REMARK 465     SER B   604                                                      
+REMARK 465     GLY B   605                                                      
+REMARK 465     SER B   606                                                      
+REMARK 465     HIS B   607                                                      
+REMARK 465     GLN B   608                                                      
+REMARK 465     PHE B   609                                                      
+REMARK 465     GLU B   610                                                      
+REMARK 465     GLN B   611                                                      
+REMARK 470                                                                      
+REMARK 470 MISSING ATOM                                                         
+REMARK 470 THE FOLLOWING RESIDUES HAVE MISSING ATOMS (M=MODEL NUMBER;           
+REMARK 470 RES=RESIDUE NAME; C=CHAIN IDENTIFIER; SSEQ=SEQUENCE NUMBER;          
+REMARK 470 I=INSERTION CODE):                                                   
+REMARK 470   M RES CSSEQI  ATOMS                                                
+REMARK 470     LEU A 612    CG   CD1  CD2                                       
+REMARK 470     SER A 613    OG                                                  
+REMARK 470     LYS A 722    CG   CD   CE   NZ                                   
+REMARK 470     LEU B 612    CG   CD1  CD2                                       
+REMARK 470     SER B 613    OG                                                  
+REMARK 470     LYS B 722    CG   CD   CE   NZ                                   
+REMARK 500                                                                      
+REMARK 500 GEOMETRY AND STEREOCHEMISTRY                                         
+REMARK 500 SUBTOPIC: TORSION ANGLES                                             
+REMARK 500                                                                      
+REMARK 500 TORSION ANGLES OUTSIDE THE EXPECTED RAMACHANDRAN REGIONS:            
+REMARK 500 (M=MODEL NUMBER; RES=RESIDUE NAME; C=CHAIN IDENTIFIER;               
+REMARK 500 SSEQ=SEQUENCE NUMBER; I=INSERTION CODE).                             
+REMARK 500                                                                      
+REMARK 500 STANDARD TABLE:                                                      
+REMARK 500 FORMAT:(10X,I3,1X,A3,1X,A1,I4,A1,4X,F7.2,3X,F7.2)                    
+REMARK 500                                                                      
+REMARK 500 EXPECTED VALUES: GJ KLEYWEGT AND TA JONES (1996). PHI/PSI-           
+REMARK 500 CHOLOGY: RAMACHANDRAN REVISITED. STRUCTURE 4, 1395 - 1400            
+REMARK 500                                                                      
+REMARK 500  M RES CSSEQI        PSI       PHI                                   
+REMARK 500    TRP A 475       89.74   -169.79                                   
+REMARK 500    ASN A 485      -26.20     75.49                                   
+REMARK 500    PRO A 489       96.64    -61.08                                   
+REMARK 500    ALA A 521      176.79    -48.86                                   
+REMARK 500    PRO A 522       90.57    -19.90                                   
+REMARK 500    GLN A 523      122.76     81.22                                   
+REMARK 500    ILE A 542      -65.97   -105.84                                   
+REMARK 500    GLU A 544       73.33     36.34                                   
+REMARK 500    ARG A 574       -7.91     80.22                                   
+REMARK 500    ASP A 575       35.71   -152.63                                   
+REMARK 500    LEU A 587      115.55   -169.35                                   
+REMARK 500    THR A 588      108.67     97.64                                   
+REMARK 500    THR A 598     -165.32    -76.84                                   
+REMARK 500    ARG A 625     -122.58    -78.25                                   
+REMARK 500    MET A 626       96.36   -179.08                                   
+REMARK 500    LYS A 629      -73.79     45.58                                   
+REMARK 500    SER A 719       59.64    -90.16                                   
+REMARK 500    LEU A 720      -53.72   -130.53                                   
+REMARK 500    TRP B 475       90.13   -169.42                                   
+REMARK 500    ASN B 485      -26.23     76.10                                   
+REMARK 500    PRO B 489       96.79    -61.17                                   
+REMARK 500    ALA B 521      177.01    -48.73                                   
+REMARK 500    PRO B 522       89.79    -19.72                                   
+REMARK 500    GLN B 523      122.18     81.83                                   
+REMARK 500    ILE B 542      -65.94   -105.70                                   
+REMARK 500    GLU B 544       74.80     35.34                                   
+REMARK 500    ARG B 574       -8.58     80.05                                   
+REMARK 500    ASP B 575       36.61   -152.05                                   
+REMARK 500    LEU B 587      112.78   -174.61                                   
+REMARK 500    THR B 588      106.74    106.37                                   
+REMARK 500    THR B 598     -163.86    -70.33                                   
+REMARK 500    ARG B 625     -121.36    -72.00                                   
+REMARK 500    MET B 626       60.46   -172.32                                   
+REMARK 500    LYS B 629      -76.13     27.79                                   
+REMARK 500    LEU B 720      -55.46   -138.87                                   
+REMARK 500                                                                      
+REMARK 500 REMARK: NULL                                                         
+REMARK 800                                                                      
+REMARK 800 SITE                                                                 
+REMARK 800 SITE_IDENTIFIER: AC1                                                 
+REMARK 800 EVIDENCE_CODE: SOFTWARE                                              
+REMARK 800 SITE_DESCRIPTION: BINDING SITE FOR RESIDUE CL B 1724                 
+REMARK 800                                                                      
+REMARK 800 SITE_IDENTIFIER: AC2                                                 
+REMARK 800 EVIDENCE_CODE: SOFTWARE                                              
+REMARK 800 SITE_DESCRIPTION: BINDING SITE FOR RESIDUE BAX A 1723                
+REMARK 800                                                                      
+REMARK 800 SITE_IDENTIFIER: AC3                                                 
+REMARK 800 EVIDENCE_CODE: SOFTWARE                                              
+REMARK 800 SITE_DESCRIPTION: BINDING SITE FOR RESIDUE BAX B 1723                
+REMARK 900                                                                      
+REMARK 900 RELATED ENTRIES                                                      
+REMARK 900 RELATED ID: 1UWJ   RELATED DB: PDB                                   
+REMARK 900 THE COMPLEX OF MUTANT V599E B-RAF AND BAY439006                      
+DBREF  1UWH A  447   722  UNP    P15056   BRAF_HUMAN     447    722             
+DBREF  1UWH B  447   722  UNP    P15056   BRAF_HUMAN     447    722             
+SEQRES   1 A  276  ASP ASP TRP GLU ILE PRO ASP GLY GLN ILE THR VAL GLY          
+SEQRES   2 A  276  GLN ARG ILE GLY SER GLY SER PHE GLY THR VAL TYR LYS          
+SEQRES   3 A  276  GLY LYS TRP HIS GLY ASP VAL ALA VAL LYS MET LEU ASN          
+SEQRES   4 A  276  VAL THR ALA PRO THR PRO GLN GLN LEU GLN ALA PHE LYS          
+SEQRES   5 A  276  ASN GLU VAL GLY VAL LEU ARG LYS THR ARG HIS VAL ASN          
+SEQRES   6 A  276  ILE LEU LEU PHE MET GLY TYR SER THR ALA PRO GLN LEU          
+SEQRES   7 A  276  ALA ILE VAL THR GLN TRP CYS GLU GLY SER SER LEU TYR          
+SEQRES   8 A  276  HIS HIS LEU HIS ILE ILE GLU THR LYS PHE GLU MET ILE          
+SEQRES   9 A  276  LYS LEU ILE ASP ILE ALA ARG GLN THR ALA GLN GLY MET          
+SEQRES  10 A  276  ASP TYR LEU HIS ALA LYS SER ILE ILE HIS ARG ASP LEU          
+SEQRES  11 A  276  LYS SER ASN ASN ILE PHE LEU HIS GLU ASP LEU THR VAL          
+SEQRES  12 A  276  LYS ILE GLY ASP PHE GLY LEU ALA THR VAL LYS SER ARG          
+SEQRES  13 A  276  TRP SER GLY SER HIS GLN PHE GLU GLN LEU SER GLY SER          
+SEQRES  14 A  276  ILE LEU TRP MET ALA PRO GLU VAL ILE ARG MET GLN ASP          
+SEQRES  15 A  276  LYS ASN PRO TYR SER PHE GLN SER ASP VAL TYR ALA PHE          
+SEQRES  16 A  276  GLY ILE VAL LEU TYR GLU LEU MET THR GLY GLN LEU PRO          
+SEQRES  17 A  276  TYR SER ASN ILE ASN ASN ARG ASP GLN ILE ILE PHE MET          
+SEQRES  18 A  276  VAL GLY ARG GLY TYR LEU SER PRO ASP LEU SER LYS VAL          
+SEQRES  19 A  276  ARG SER ASN CYS PRO LYS ALA MET LYS ARG LEU MET ALA          
+SEQRES  20 A  276  GLU CYS LEU LYS LYS LYS ARG ASP GLU ARG PRO LEU PHE          
+SEQRES  21 A  276  PRO GLN ILE LEU ALA SER ILE GLU LEU LEU ALA ARG SER          
+SEQRES  22 A  276  LEU PRO LYS                                                  
+SEQRES   1 B  276  ASP ASP TRP GLU ILE PRO ASP GLY GLN ILE THR VAL GLY          
+SEQRES   2 B  276  GLN ARG ILE GLY SER GLY SER PHE GLY THR VAL TYR LYS          
+SEQRES   3 B  276  GLY LYS TRP HIS GLY ASP VAL ALA VAL LYS MET LEU ASN          
+SEQRES   4 B  276  VAL THR ALA PRO THR PRO GLN GLN LEU GLN ALA PHE LYS          
+SEQRES   5 B  276  ASN GLU VAL GLY VAL LEU ARG LYS THR ARG HIS VAL ASN          
+SEQRES   6 B  276  ILE LEU LEU PHE MET GLY TYR SER THR ALA PRO GLN LEU          
+SEQRES   7 B  276  ALA ILE VAL THR GLN TRP CYS GLU GLY SER SER LEU TYR          
+SEQRES   8 B  276  HIS HIS LEU HIS ILE ILE GLU THR LYS PHE GLU MET ILE          
+SEQRES   9 B  276  LYS LEU ILE ASP ILE ALA ARG GLN THR ALA GLN GLY MET          
+SEQRES  10 B  276  ASP TYR LEU HIS ALA LYS SER ILE ILE HIS ARG ASP LEU          
+SEQRES  11 B  276  LYS SER ASN ASN ILE PHE LEU HIS GLU ASP LEU THR VAL          
+SEQRES  12 B  276  LYS ILE GLY ASP PHE GLY LEU ALA THR VAL LYS SER ARG          
+SEQRES  13 B  276  TRP SER GLY SER HIS GLN PHE GLU GLN LEU SER GLY SER          
+SEQRES  14 B  276  ILE LEU TRP MET ALA PRO GLU VAL ILE ARG MET GLN ASP          
+SEQRES  15 B  276  LYS ASN PRO TYR SER PHE GLN SER ASP VAL TYR ALA PHE          
+SEQRES  16 B  276  GLY ILE VAL LEU TYR GLU LEU MET THR GLY GLN LEU PRO          
+SEQRES  17 B  276  TYR SER ASN ILE ASN ASN ARG ASP GLN ILE ILE PHE MET          
+SEQRES  18 B  276  VAL GLY ARG GLY TYR LEU SER PRO ASP LEU SER LYS VAL          
+SEQRES  19 B  276  ARG SER ASN CYS PRO LYS ALA MET LYS ARG LEU MET ALA          
+SEQRES  20 B  276  GLU CYS LEU LYS LYS LYS ARG ASP GLU ARG PRO LEU PHE          
+SEQRES  21 B  276  PRO GLN ILE LEU ALA SER ILE GLU LEU LEU ALA ARG SER          
+SEQRES  22 B  276  LEU PRO LYS                                                  
+HETATM 4195  C1  BAX A1723      77.625  47.853  68.561  1.00 54.96           C  
+HETATM 4196  C2  BAX A1723      77.199  48.823  67.677  1.00 53.13           C  
+HETATM 4197  C3  BAX A1723      77.041  50.152  68.065  1.00 54.46           C  
+HETATM 4198  C4  BAX A1723      77.307  50.506  69.356  1.00 57.56           C  
+HETATM 4199  C13 BAX A1723      76.169  47.355  65.528  1.00 44.42           C  
+HETATM 4200  C16 BAX A1723      75.308  46.205  63.349  1.00 42.84           C  
+HETATM 4201  C17 BAX A1723      75.703  45.867  61.980  1.00 42.73           C  
+HETATM 4202  C18 BAX A1723      74.973  44.903  61.295  1.00 43.48           C  
+HETATM 4203  C19 BAX A1723      73.896  44.258  61.887  1.00 41.40           C  
+HETATM 4204  C20 BAX A1723      73.517  44.567  63.207  1.00 40.85           C  
+HETATM 4205  C21 BAX A1723      74.213  45.542  63.943  1.00 40.68           C  
+HETATM 4206  O22 BAX A1723      73.213  43.332  61.148  1.00 40.55           O  
+HETATM 4207  C24 BAX A1723      74.622  41.333  61.899  1.00 39.02           C  
+HETATM 4208  C25 BAX A1723      74.601  39.959  62.058  1.00 39.57           C  
+HETATM 4209  C27 BAX A1723      72.273  39.927  61.215  1.00 38.88           C  
+HETATM 4210  C28 BAX A1723      72.330  41.255  61.077  1.00 38.45           C  
+HETATM 4211  N30 BAX A1723      70.507  37.914  61.352  1.00 41.91           N  
+HETATM 4212  C31 BAX A1723      70.064  37.028  60.322  1.00 46.81           C  
+HETATM 4213  C5  BAX A1723      77.737  49.545  70.265  1.00 60.31           C  
+HETATM 4214  C6  BAX A1723      77.905  48.158  69.867  1.00 58.78           C  
+HETATM 4215  C7  BAX A1723      78.334  47.148  70.727  1.00 58.92           C  
+HETATM 4216  F8  BAX A1723      79.563  47.394  71.138  1.00 59.97           F  
+HETATM 4217  F9  BAX A1723      77.504  47.070  71.771  1.00 60.15           F  
+HETATM 4218  F10 BAX A1723      78.372  45.937  70.183  1.00 61.31           F  
+HETATM 4219 CL11 BAX A1723      78.046  50.140  71.917  1.00 71.58          CL  
+HETATM 4220  N12 BAX A1723      76.919  48.400  66.358  1.00 47.45           N  
+HETATM 4221  N14 BAX A1723      76.065  47.355  64.145  1.00 43.59           N  
+HETATM 4222  O15 BAX A1723      76.250  46.299  66.055  1.00 44.01           O  
+HETATM 4223  C23 BAX A1723      73.416  41.976  61.384  1.00 38.92           C  
+HETATM 4224  N26 BAX A1723      73.393  39.243  61.707  1.00 39.31           N  
+HETATM 4225  C29 BAX A1723      70.926  39.222  60.821  1.00 39.99           C  
+HETATM 4226  O32 BAX A1723      69.916  39.977  60.567  1.00 40.11           O  
+HETATM 4227  C1  BAX B1723      97.439  32.631  64.443  1.00 58.44           C  
+HETATM 4228  C2  BAX B1723      98.543  32.654  65.253  1.00 55.43           C  
+HETATM 4229  C3  BAX B1723      99.824  32.858  64.740  1.00 57.67           C  
+HETATM 4230  C4  BAX B1723      99.980  33.032  63.384  1.00 60.94           C  
+HETATM 4231  C13 BAX B1723      97.619  31.494  67.639  1.00 47.09           C  
+HETATM 4232  C16 BAX B1723      96.941  30.667  70.060  1.00 44.49           C  
+HETATM 4233  C17 BAX B1723      96.763  31.033  71.470  1.00 44.37           C  
+HETATM 4234  C18 BAX B1723      96.133  30.131  72.325  1.00 44.37           C  
+HETATM 4235  C19 BAX B1723      95.674  28.912  71.844  1.00 43.79           C  
+HETATM 4236  C20 BAX B1723      95.841  28.568  70.501  1.00 44.80           C  
+HETATM 4237  C21 BAX B1723      96.471  29.431  69.612  1.00 44.24           C  
+HETATM 4238  O22 BAX B1723      95.062  28.039  72.708  1.00 46.06           O  
+HETATM 4239  C24 BAX B1723      92.643  28.719  72.082  1.00 45.20           C  
+HETATM 4240  C25 BAX B1723      91.323  28.270  72.059  1.00 48.00           C  
+HETATM 4241  C27 BAX B1723      92.096  26.098  73.007  1.00 45.58           C  
+HETATM 4242  C28 BAX B1723      93.350  26.566  73.011  1.00 42.71           C  
+HETATM 4243  N30 BAX B1723      90.804  23.730  73.140  1.00 47.88           N  
+HETATM 4244  C31 BAX B1723      89.859  23.548  74.200  1.00 47.01           C  
+HETATM 4245  C5  BAX B1723      98.859  33.010  62.545  1.00 62.31           C  
+HETATM 4246  C6  BAX B1723      97.534  32.797  63.092  1.00 61.69           C  
+HETATM 4247  C7  BAX B1723      96.373  32.755  62.334  1.00 62.15           C  
+HETATM 4248  F8  BAX B1723      96.182  33.902  61.691  1.00 63.14           F  
+HETATM 4249  F9  BAX B1723      96.484  31.757  61.457  1.00 64.77           F  
+HETATM 4250  F10 BAX B1723      95.267  32.516  63.047  1.00 63.01           F  
+HETATM 4251 CL11 BAX B1723      99.170  33.242  60.794  1.00 73.20          CL  
+HETATM 4252  N12 BAX B1723      98.294  32.447  66.621  1.00 49.12           N  
+HETATM 4253  N14 BAX B1723      97.696  31.623  69.051  1.00 44.97           N  
+HETATM 4254  O15 BAX B1723      96.686  30.907  67.145  1.00 45.30           O  
+HETATM 4255  C23 BAX B1723      93.674  27.795  72.592  1.00 44.42           C  
+HETATM 4256  N26 BAX B1723      91.043  26.917  72.532  1.00 47.47           N  
+HETATM 4257  C29 BAX B1723      91.913  24.634  73.525  1.00 46.18           C  
+HETATM 4258  O32 BAX B1723      92.996  23.982  73.735  1.00 48.42           O  
+END

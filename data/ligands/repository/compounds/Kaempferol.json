@@ -1,0 +1,15 @@
+{
+  "query": "Kaempferol",
+  "input_label": "Kaempferol",
+  "source": "PubChem",
+  "pubchem_cid": "5280863",
+  "canonical_smiles": "C1=CC(=CC=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O",
+  "isomeric_smiles": "C1=CC(=CC=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O",
+  "inchikey": "IYRMWMYZSQPJKC-UHFFFAOYSA-N",
+  "iupac_name": "3,5,7-trihydroxy-2-(4-hydroxyphenyl)chromen-4-one",
+  "molecular_formula": "C15H10O6",
+  "molecular_weight": "286.24",
+  "synonyms": "kaempferol | 520-18-3 | Kaempherol | Robigenin | Populnetin | Rhamnolutein | Trifolitin | Indigo Yellow | Pelargidenolon | Kempferol",
+  "title": "kaempferol",
+  "stored_at": "2026-04-01T12:00:15"
+}

@@ -1,0 +1,15 @@
+{
+  "query": "Gallic acid",
+  "input_label": "Gallic_Acid",
+  "source": "PubChem",
+  "pubchem_cid": "370",
+  "canonical_smiles": "C1=C(C=C(C(=C1O)O)O)C(=O)O",
+  "isomeric_smiles": "C1=C(C=C(C(=C1O)O)O)C(=O)O",
+  "inchikey": "LNTHITQWFMADLM-UHFFFAOYSA-N",
+  "iupac_name": "3,4,5-trihydroxybenzoic acid",
+  "molecular_formula": "C7H6O5",
+  "molecular_weight": "170.12",
+  "synonyms": "Gallic acid | 3,4,5-Trihydroxybenzoic acid | 149-91-7 | Benzoic acid, 3,4,5-trihydroxy- | Gallic acid, tech. | Pyrogallol-5-carboxylic acid | Kyselina gallova | DTXSID0020650 | NSC-20103 | NSC-674319",
+  "title": "Gallic acid",
+  "stored_at": "2026-04-01T12:00:18"
+}

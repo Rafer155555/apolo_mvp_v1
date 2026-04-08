@@ -1,0 +1,315 @@
+{
+  "run_id": "dti_full_20260401",
+  "generated_at": "20260401_211852",
+  "model_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\models\\apolo_dti_xgboost_v3.json",
+  "model_metadata": {
+    "date": "2026-04-01 21:55:06.923853",
+    "model_type": "XGBoost",
+    "esm_version": "facebook/esm2_t33_650M_UR50D",
+    "features_dim": 2304,
+    "threshold_nM": 1000,
+    "metrics": {
+      "roc_auc": 0.9154936942045094,
+      "auprc": 0.9165189586294453
+    },
+    "training_environment": {
+      "platform": "Google Colab",
+      "accelerator": "GPU"
+    },
+    "training_dataset": {
+      "source": "BindingDB_Kd",
+      "download_scope": "complete",
+      "precomputed_pairs": 30000,
+      "label_threshold_nM": 1000
+    },
+    "feature_pipeline": {
+      "protein_encoder": "facebook/esm2_t33_650M_UR50D",
+      "ligand_features": {
+        "type": "Morgan",
+        "radius": 2,
+        "bits": 1024
+      },
+      "chunking": {
+        "chunk_residues": 1000,
+        "chunk_overlap": 200
+      }
+    },
+    "training_notes": {
+      "imbalance_handling": "XGBoost with class-imbalance handling",
+      "embedding_stage": "ESM-2 embeddings precomputed on GPU",
+      "intended_use": "massive DTI screening for Apolo"
+    },
+    "production_status": "ready_for_inference"
+  },
+  "fasta_dir": "data\\targets\\fasta_screening_20260401",
+  "ligands_csv": "data\\ligands\\v20260401_ligand_summary_rerun\\ligand_library.csv",
+  "target_summary_csv": "data\\targets\\summary.csv",
+  "output_csv": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\results\\dti_screening\\dti_full_20260401\\ai_massive_predictions.csv",
+  "docking_csv": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\results\\dti_screening\\dti_full_20260401\\ai_docking_manifest.csv",
+  "target_cache_key": "84540a530033d12abcf9b4806b9dcdeeb26486f6e5a9e8fbf39f1d0bcc8311ef",
+  "ligand_cache_key": "9f5480c69a2d104bc598721c112abc23eb30ed361aef8c8fed681ab48fb3193f",
+  "total_predictions": 60,
+  "total_targets": 5,
+  "total_ligands": 12,
+  "selected_for_docking": 25,
+  "selected_and_docking_ready": 25,
+  "probability_threshold": 0.75,
+  "top_percent": 1.0,
+  "min_selected_per_target": 5,
+  "selected_per_target": {
+    "P00533": 5,
+    "P04626": 5,
+    "P15056": 5,
+    "P27487": 5,
+    "P29990": 5
+  },
+  "docking_ready_per_target": {
+    "P00533": 5,
+    "P04626": 5,
+    "P15056": 5,
+    "P27487": 5,
+    "P29990": 5
+  },
+  "top_hits_preview": [
+    {
+      "target_id": "P15056",
+      "ligand_name": "Quinine",
+      "ligand_id": "3034034",
+      "prob_hit": 0.8512469530105591,
+      "rank_within_target": 1,
+      "selection_reason": "probability_and_top_percent",
+      "target_receptor_pdbqt_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\targets\\clean\\20260401_pdbqt_retry\\pdbqt\\receptor\\1UWH_receptor.pdbqt",
+      "grid_center_x": "85.366",
+      "grid_center_y": "37.333",
+      "grid_center_z": "66.757"
+    },
+    {
+      "target_id": "P15056",
+      "ligand_name": "Quinidine",
+      "ligand_id": "441074",
+      "prob_hit": 0.8512469530105591,
+      "rank_within_target": 2,
+      "selection_reason": "probability_and_top_percent",
+      "target_receptor_pdbqt_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\targets\\clean\\20260401_pdbqt_retry\\pdbqt\\receptor\\1UWH_receptor.pdbqt",
+      "grid_center_x": "85.366",
+      "grid_center_y": "37.333",
+      "grid_center_z": "66.757"
+    },
+    {
+      "target_id": "P15056",
+      "ligand_name": "Chlorogenic acid",
+      "ligand_id": "1794427",
+      "prob_hit": 0.8344747424125671,
+      "rank_within_target": 3,
+      "selection_reason": "probability_and_top_percent",
+      "target_receptor_pdbqt_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\targets\\clean\\20260401_pdbqt_retry\\pdbqt\\receptor\\1UWH_receptor.pdbqt",
+      "grid_center_x": "85.366",
+      "grid_center_y": "37.333",
+      "grid_center_z": "66.757"
+    },
+    {
+      "target_id": "P27487",
+      "ligand_name": "Chlorogenic acid",
+      "ligand_id": "1794427",
+      "prob_hit": 0.8151884078979492,
+      "rank_within_target": 1,
+      "selection_reason": "probability_and_top_percent",
+      "target_receptor_pdbqt_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\targets\\clean\\20260401_pdbqt_retry\\pdbqt\\receptor\\4A5S_receptor.pdbqt",
+      "grid_center_x": "11.927",
+      "grid_center_y": "31.487",
+      "grid_center_z": "68.362"
+    },
+    {
+      "target_id": "P27487",
+      "ligand_name": "Catechin",
+      "ligand_id": "9064",
+      "prob_hit": 0.8058748841285706,
+      "rank_within_target": 2,
+      "selection_reason": "probability_and_top_percent",
+      "target_receptor_pdbqt_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\targets\\clean\\20260401_pdbqt_retry\\pdbqt\\receptor\\4A5S_receptor.pdbqt",
+      "grid_center_x": "11.927",
+      "grid_center_y": "31.487",
+      "grid_center_z": "68.362"
+    },
+    {
+      "target_id": "P27487",
+      "ligand_name": "Epicatechin",
+      "ligand_id": "72276",
+      "prob_hit": 0.8058748841285706,
+      "rank_within_target": 3,
+      "selection_reason": "probability_and_top_percent",
+      "target_receptor_pdbqt_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\targets\\clean\\20260401_pdbqt_retry\\pdbqt\\receptor\\4A5S_receptor.pdbqt",
+      "grid_center_x": "11.927",
+      "grid_center_y": "31.487",
+      "grid_center_z": "68.362"
+    },
+    {
+      "target_id": "P15056",
+      "ligand_name": "Quercetin",
+      "ligand_id": "5280343",
+      "prob_hit": 0.8027193546295166,
+      "rank_within_target": 4,
+      "selection_reason": "probability_and_top_percent",
+      "target_receptor_pdbqt_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\targets\\clean\\20260401_pdbqt_retry\\pdbqt\\receptor\\1UWH_receptor.pdbqt",
+      "grid_center_x": "85.366",
+      "grid_center_y": "37.333",
+      "grid_center_z": "66.757"
+    },
+    {
+      "target_id": "P27487",
+      "ligand_name": "Curcumin",
+      "ligand_id": "969516",
+      "prob_hit": 0.7852956056594849,
+      "rank_within_target": 4,
+      "selection_reason": "probability_and_top_percent",
+      "target_receptor_pdbqt_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\targets\\clean\\20260401_pdbqt_retry\\pdbqt\\receptor\\4A5S_receptor.pdbqt",
+      "grid_center_x": "11.927",
+      "grid_center_y": "31.487",
+      "grid_center_z": "68.362"
+    },
+    {
+      "target_id": "P15056",
+      "ligand_name": "Kaempferol",
+      "ligand_id": "5280863",
+      "prob_hit": 0.7821127772331238,
+      "rank_within_target": 5,
+      "selection_reason": "probability_and_top_percent",
+      "target_receptor_pdbqt_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\targets\\clean\\20260401_pdbqt_retry\\pdbqt\\receptor\\1UWH_receptor.pdbqt",
+      "grid_center_x": "85.366",
+      "grid_center_y": "37.333",
+      "grid_center_z": "66.757"
+    },
+    {
+      "target_id": "P27487",
+      "ligand_name": "Quinine",
+      "ligand_id": "3034034",
+      "prob_hit": 0.77879399061203,
+      "rank_within_target": 5,
+      "selection_reason": "probability_and_top_percent",
+      "target_receptor_pdbqt_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\targets\\clean\\20260401_pdbqt_retry\\pdbqt\\receptor\\4A5S_receptor.pdbqt",
+      "grid_center_x": "11.927",
+      "grid_center_y": "31.487",
+      "grid_center_z": "68.362"
+    },
+    {
+      "target_id": "P00533",
+      "ligand_name": "Chlorogenic acid",
+      "ligand_id": "1794427",
+      "prob_hit": 0.7308973073959351,
+      "rank_within_target": 1,
+      "selection_reason": "top_percent_fallback",
+      "target_receptor_pdbqt_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\targets\\clean\\20260401_summary_rerun\\pdbqt\\receptor\\1M17_receptor.pdbqt",
+      "grid_center_x": "22.014",
+      "grid_center_y": "0.253",
+      "grid_center_z": "52.794"
+    },
+    {
+      "target_id": "P00533",
+      "ligand_name": "Quinine",
+      "ligand_id": "3034034",
+      "prob_hit": 0.7151498198509216,
+      "rank_within_target": 2,
+      "selection_reason": "top_percent_fallback",
+      "target_receptor_pdbqt_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\targets\\clean\\20260401_summary_rerun\\pdbqt\\receptor\\1M17_receptor.pdbqt",
+      "grid_center_x": "22.014",
+      "grid_center_y": "0.253",
+      "grid_center_z": "52.794"
+    },
+    {
+      "target_id": "P00533",
+      "ligand_name": "Quinidine",
+      "ligand_id": "441074",
+      "prob_hit": 0.7151498198509216,
+      "rank_within_target": 3,
+      "selection_reason": "top_percent_fallback",
+      "target_receptor_pdbqt_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\targets\\clean\\20260401_summary_rerun\\pdbqt\\receptor\\1M17_receptor.pdbqt",
+      "grid_center_x": "22.014",
+      "grid_center_y": "0.253",
+      "grid_center_z": "52.794"
+    },
+    {
+      "target_id": "P29990",
+      "ligand_name": "Chlorogenic acid",
+      "ligand_id": "1794427",
+      "prob_hit": 0.662992000579834,
+      "rank_within_target": 1,
+      "selection_reason": "top_percent_fallback",
+      "target_receptor_pdbqt_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\targets\\clean\\20260401_summary_rerun\\pdbqt\\receptor\\2JLQ_receptor.pdbqt",
+      "grid_center_x": "-11.169",
+      "grid_center_y": "9.824",
+      "grid_center_z": "-10.810"
+    },
+    {
+      "target_id": "P29990",
+      "ligand_name": "Catechin",
+      "ligand_id": "9064",
+      "prob_hit": 0.6572778820991516,
+      "rank_within_target": 2,
+      "selection_reason": "top_percent_fallback",
+      "target_receptor_pdbqt_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\targets\\clean\\20260401_summary_rerun\\pdbqt\\receptor\\2JLQ_receptor.pdbqt",
+      "grid_center_x": "-11.169",
+      "grid_center_y": "9.824",
+      "grid_center_z": "-10.810"
+    },
+    {
+      "target_id": "P29990",
+      "ligand_name": "Epicatechin",
+      "ligand_id": "72276",
+      "prob_hit": 0.6572778820991516,
+      "rank_within_target": 3,
+      "selection_reason": "top_percent_fallback",
+      "target_receptor_pdbqt_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\targets\\clean\\20260401_summary_rerun\\pdbqt\\receptor\\2JLQ_receptor.pdbqt",
+      "grid_center_x": "-11.169",
+      "grid_center_y": "9.824",
+      "grid_center_z": "-10.810"
+    },
+    {
+      "target_id": "P00533",
+      "ligand_name": "Quercetin",
+      "ligand_id": "5280343",
+      "prob_hit": 0.6354017853736877,
+      "rank_within_target": 4,
+      "selection_reason": "top_percent_fallback",
+      "target_receptor_pdbqt_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\targets\\clean\\20260401_summary_rerun\\pdbqt\\receptor\\1M17_receptor.pdbqt",
+      "grid_center_x": "22.014",
+      "grid_center_y": "0.253",
+      "grid_center_z": "52.794"
+    },
+    {
+      "target_id": "P29990",
+      "ligand_name": "Curcumin",
+      "ligand_id": "969516",
+      "prob_hit": 0.6117024421691895,
+      "rank_within_target": 4,
+      "selection_reason": "top_percent_fallback",
+      "target_receptor_pdbqt_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\targets\\clean\\20260401_summary_rerun\\pdbqt\\receptor\\2JLQ_receptor.pdbqt",
+      "grid_center_x": "-11.169",
+      "grid_center_y": "9.824",
+      "grid_center_z": "-10.810"
+    },
+    {
+      "target_id": "P29990",
+      "ligand_name": "Caffeine",
+      "ligand_id": "2519",
+      "prob_hit": 0.5996571183204651,
+      "rank_within_target": 5,
+      "selection_reason": "top_percent_fallback",
+      "target_receptor_pdbqt_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\targets\\clean\\20260401_summary_rerun\\pdbqt\\receptor\\2JLQ_receptor.pdbqt",
+      "grid_center_x": "-11.169",
+      "grid_center_y": "9.824",
+      "grid_center_z": "-10.810"
+    },
+    {
+      "target_id": "P00533",
+      "ligand_name": "Catechin",
+      "ligand_id": "9064",
+      "prob_hit": 0.5928373336791992,
+      "rank_within_target": 5,
+      "selection_reason": "top_percent_fallback",
+      "target_receptor_pdbqt_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\targets\\clean\\20260401_summary_rerun\\pdbqt\\receptor\\1M17_receptor.pdbqt",
+      "grid_center_x": "22.014",
+      "grid_center_y": "0.253",
+      "grid_center_z": "52.794"
+    }
+  ]
+}

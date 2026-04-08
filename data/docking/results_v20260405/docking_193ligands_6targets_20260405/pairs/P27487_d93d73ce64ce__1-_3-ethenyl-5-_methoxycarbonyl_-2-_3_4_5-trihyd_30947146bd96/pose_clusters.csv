@@ -1,0 +1,4 @@
+cluster_id,cluster_size,best_affinity_kcal_mol,representative_model_index,member_model_indices,representative_pose_path
+3,5,-8.463,3,3|5|6|7|9,data\docking\results_v20260405\docking_193ligands_6targets_20260405\pairs\P27487_d93d73ce64ce__1-_3-ethenyl-5-_methoxycarbonyl_-2-_3_4_5-trihyd_30947146bd96\cluster_representatives\cluster_3_representative.pdbqt
+2,4,-8.829,2,2|4|8|10,data\docking\results_v20260405\docking_193ligands_6targets_20260405\pairs\P27487_d93d73ce64ce__1-_3-ethenyl-5-_methoxycarbonyl_-2-_3_4_5-trihyd_30947146bd96\cluster_representatives\cluster_2_representative.pdbqt
+1,1,-8.915,1,1,data\docking\results_v20260405\docking_193ligands_6targets_20260405\pairs\P27487_d93d73ce64ce__1-_3-ethenyl-5-_methoxycarbonyl_-2-_3_4_5-trihyd_30947146bd96\cluster_representatives\cluster_1_representative.pdbqt

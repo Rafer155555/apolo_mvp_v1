@@ -1,0 +1,16 @@
+{
+  "query": "Epicatechin",
+  "input_label": "Epicatechin",
+  "source": "PubChem",
+  "pubchem_cid": "72276",
+  "canonical_smiles": "C1C(C(OC2=CC(=CC(=C21)O)O)C3=CC(=C(C=C3)O)O)O",
+  "isomeric_smiles": "C1[C@H]([C@H](OC2=CC(=CC(=C21)O)O)C3=CC(=C(C=C3)O)O)O",
+  "identity_smiles": "Oc1cc(O)c2c(c1)O[C@H](c1ccc(O)c(O)c1)[C@H](O)C2",
+  "inchikey": "PFTAWBLQPZVEMU-UKRRQHHQSA-N",
+  "iupac_name": "(2R,3R)-2-(3,4-dihydroxyphenyl)-3,4-dihydro-2H-chromene-3,5,7-triol",
+  "molecular_formula": "C15H14O6",
+  "molecular_weight": "290.27",
+  "synonyms": "(-)-Epicatechin | Epicatechin | 490-46-0 | L-Epicatechin | Epicatechol | (-)-Epicatechol | epi-Catechin | epi-Catechol | l-Acacatechin | (2R,3R)-(-)-Epicatechin",
+  "title": "(-)-Epicatechin",
+  "stored_at": "2026-04-01T12:01:49"
+}

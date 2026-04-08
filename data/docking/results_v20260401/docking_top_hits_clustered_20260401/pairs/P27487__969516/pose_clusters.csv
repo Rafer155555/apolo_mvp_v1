@@ -1,0 +1,7 @@
+cluster_id,cluster_size,best_affinity_kcal_mol,representative_model_index,member_model_indices,representative_pose_path
+1,4,-8.666,1,1|3|4|10,C:\Users\rafer\Downloads\Pruebas GC\data\docking\results_v20260401\docking_top_hits_clustered_20260401\pairs\P27487__969516\cluster_representatives\cluster_1_representative.pdbqt
+3,2,-8.014,5,5|9,C:\Users\rafer\Downloads\Pruebas GC\data\docking\results_v20260401\docking_top_hits_clustered_20260401\pairs\P27487__969516\cluster_representatives\cluster_3_representative.pdbqt
+2,1,-8.553,2,2,C:\Users\rafer\Downloads\Pruebas GC\data\docking\results_v20260401\docking_top_hits_clustered_20260401\pairs\P27487__969516\cluster_representatives\cluster_2_representative.pdbqt
+4,1,-7.989,6,6,C:\Users\rafer\Downloads\Pruebas GC\data\docking\results_v20260401\docking_top_hits_clustered_20260401\pairs\P27487__969516\cluster_representatives\cluster_4_representative.pdbqt
+5,1,-7.939,7,7,C:\Users\rafer\Downloads\Pruebas GC\data\docking\results_v20260401\docking_top_hits_clustered_20260401\pairs\P27487__969516\cluster_representatives\cluster_5_representative.pdbqt
+6,1,-7.939,8,8,C:\Users\rafer\Downloads\Pruebas GC\data\docking\results_v20260401\docking_top_hits_clustered_20260401\pairs\P27487__969516\cluster_representatives\cluster_6_representative.pdbqt

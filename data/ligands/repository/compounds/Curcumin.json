@@ -1,0 +1,15 @@
+{
+  "query": "Curcumin",
+  "input_label": "Curcumin",
+  "source": "PubChem",
+  "pubchem_cid": "969516",
+  "canonical_smiles": "COC1=C(C=CC(=C1)C=CC(=O)CC(=O)C=CC2=CC(=C(C=C2)O)OC)O",
+  "isomeric_smiles": "COC1=C(C=CC(=C1)/C=C/C(=O)CC(=O)/C=C/C2=CC(=C(C=C2)O)OC)O",
+  "inchikey": "VFLDPWHFBUODDF-FCXRPNKRSA-N",
+  "iupac_name": "(1E,6E)-1,7-bis(4-hydroxy-3-methoxyphenyl)hepta-1,6-diene-3,5-dione",
+  "molecular_formula": "C21H20O6",
+  "molecular_weight": "368.4",
+  "synonyms": "curcumin | 458-37-7 | Diferuloylmethane | Natural yellow 3 | Kacha haldi | Curcumin I | Curcuma | Haldar | Indian saffron | Gelbwurz",
+  "title": "curcumin",
+  "stored_at": "2026-04-01T12:00:13"
+}

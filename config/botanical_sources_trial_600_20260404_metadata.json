@@ -1,0 +1,91 @@
+{
+  "generated_at": "2026-04-04",
+  "selected_compounds": 600,
+  "per_tier": {
+    "Ecuador": 177,
+    "Amazonia": 423
+  },
+  "species_count": 20,
+  "top_species": [
+    [
+      "Theobroma cacao",
+      102
+    ],
+    [
+      "Uncaria tomentosa",
+      98
+    ],
+    [
+      "Croton lechleri",
+      82
+    ],
+    [
+      "Bixa orellana",
+      59
+    ],
+    [
+      "Baccharis latifolia",
+      34
+    ],
+    [
+      "Euterpe oleracea",
+      31
+    ],
+    [
+      "Croton cajucara",
+      27
+    ],
+    [
+      "Piper aduncum",
+      25
+    ],
+    [
+      "Bursera graveolens",
+      20
+    ],
+    [
+      "Copaifera langsdorffii",
+      20
+    ],
+    [
+      "Paullinia cupana",
+      19
+    ],
+    [
+      "Banisteriopsis caapi",
+      18
+    ],
+    [
+      "Aristeguietia glutinosa",
+      11
+    ],
+    [
+      "Passiflora tripartita",
+      10
+    ],
+    [
+      "Cinchona officinalis",
+      9
+    ],
+    [
+      "Rubus glaucus",
+      9
+    ],
+    [
+      "Uncaria guianensis",
+      9
+    ],
+    [
+      "Bertholletia excelsa",
+      9
+    ],
+    [
+      "Myrciaria dubia",
+      6
+    ],
+    [
+      "Ilex guayusa",
+      2
+    ]
+  ]
+}

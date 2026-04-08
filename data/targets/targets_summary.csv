@@ -1,0 +1,5 @@
+PDB_ID,Nombre,Enfermedad,Receptor_Path,Ligand_Path,Estado,Mensaje
+1HSG,Proteasa_VIH1,VIH/SIDA,data\targets\clean\1HSG_receptor.pdb,data\targets\clean\1HSG_ligand.pdb,success,Ligandos: ['MK1']
+1BZL,Tripanotion_Reductasa,Chagas/Leishmaniasis,data\targets\clean\1BZL_receptor.pdb,data\targets\clean\1BZL_ligand.pdb,success,"Ligandos: ['GCG', 'FAD']"
+3IUT,Cruzipaina,Chagas,data\targets\clean\3IUT_receptor.pdb,data\targets\clean\3IUT_ligand.pdb,success,"Ligandos: ['KB2', 'EDO']"
+1GYP,GAPDH,Leishmaniasis,data\targets\clean\1GYP_receptor.pdb,data\targets\clean\1GYP_ligand.pdb,success,"Ligandos: ['PO4', 'NAD']"

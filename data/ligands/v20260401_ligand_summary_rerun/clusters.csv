@@ -1,0 +1,13 @@
+resolved_label,cluster_id,is_cluster_representative,identity_smiles,pubchem_cid
+Caffeine,cluster_10,yes,Cn1c(=O)c2c(ncn2C)n(C)c1=O,2519
+Theobromine,cluster_9,yes,Cn1cnc2c1c(=O)[nH]c(=O)n2C,5429
+Chlorogenic acid,cluster_8,yes,O=C(/C=C/c1ccc(O)c(O)c1)O[C@@H]1C[C@](O)(C(=O)O)C[C@@H](O)[C@H]1O,1794427
+Quercetin,cluster_7,yes,O=c1c(O)c(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12,5280343
+Kaempferol,cluster_6,yes,O=c1c(O)c(-c2ccc(O)cc2)oc2cc(O)cc(O)c12,5280863
+Catechin,cluster_2,no,Oc1cc(O)c2c(c1)O[C@H](c1ccc(O)c(O)c1)[C@@H](O)C2,9064
+Epicatechin,cluster_2,yes,Oc1cc(O)c2c(c1)O[C@H](c1ccc(O)c(O)c1)[C@H](O)C2,72276
+Quinine,cluster_1,no,C=C[C@H]1CN2CC[C@H]1C[C@H]2[C@H](O)c1ccnc2ccc(OC)cc12,3034034
+Quinidine,cluster_1,yes,C=C[C@H]1CN2CC[C@H]1C[C@@H]2[C@@H](O)c1ccnc2ccc(OC)cc12,441074
+Curcumin,cluster_5,yes,COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O,969516
+Ellagic acid,cluster_4,yes,O=c1oc2c(O)c(O)cc3c(=O)oc4c(O)c(O)cc1c4c23,5281855
+Gallic acid,cluster_3,yes,O=C(O)c1cc(O)c(O)c(O)c1,370

@@ -1,0 +1,10 @@
+{
+  "generated_at": "2026-04-04",
+  "source_yaml": "config/botanical_sources_trial_600_20260404.yaml",
+  "selected_compounds": 500,
+  "species_count": 15,
+  "per_tier": {
+    "Ecuador": 177,
+    "Amazonia": 323
+  }
+}

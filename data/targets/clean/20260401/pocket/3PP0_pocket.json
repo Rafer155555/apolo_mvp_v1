@@ -1,0 +1,8 @@
+{
+  "center_x": 25.85639705882353,
+  "center_y": 30.61211764705882,
+  "center_z": 7.552073529411765,
+  "estimated_volume_a3": 64539.119625288,
+  "method": "cocrystal_ligand_bbox",
+  "druggable": true
+}

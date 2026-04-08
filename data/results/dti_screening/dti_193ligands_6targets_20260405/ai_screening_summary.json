@@ -1,0 +1,317 @@
+{
+  "run_id": "dti_193ligands_6targets_20260405",
+  "generated_at": "20260405_034051",
+  "model_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\apolo_mvp_v1\\data\\models\\apolo_dti_xgboost_v3.json",
+  "model_metadata": {
+    "date": "2026-04-01 21:55:06.923853",
+    "model_type": "XGBoost",
+    "esm_version": "facebook/esm2_t33_650M_UR50D",
+    "features_dim": 2304,
+    "threshold_nM": 1000,
+    "metrics": {
+      "roc_auc": 0.9154936942045094,
+      "auprc": 0.9165189586294453
+    },
+    "training_environment": {
+      "platform": "Google Colab",
+      "accelerator": "GPU"
+    },
+    "training_dataset": {
+      "source": "BindingDB_Kd",
+      "download_scope": "complete",
+      "precomputed_pairs": 30000,
+      "label_threshold_nM": 1000
+    },
+    "feature_pipeline": {
+      "protein_encoder": "facebook/esm2_t33_650M_UR50D",
+      "ligand_features": {
+        "type": "Morgan",
+        "radius": 2,
+        "bits": 1024
+      },
+      "chunking": {
+        "chunk_residues": 1000,
+        "chunk_overlap": 200
+      }
+    },
+    "training_notes": {
+      "imbalance_handling": "XGBoost with class-imbalance handling",
+      "embedding_stage": "ESM-2 embeddings precomputed on GPU",
+      "intended_use": "massive DTI screening for Apolo"
+    },
+    "production_status": "ready_for_inference"
+  },
+  "fasta_dir": "data\\targets\\fasta_screening_20260405_trial6",
+  "ligands_csv": "data\\ligands\\v20260404_bio500_ecuador_amazonia_lotus\\ligand_library.csv",
+  "target_summary_csv": "data\\targets\\summary.csv",
+  "output_csv": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\apolo_mvp_v1\\data\\results\\dti_screening\\dti_193ligands_6targets_20260405\\ai_massive_predictions.csv",
+  "docking_csv": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\apolo_mvp_v1\\data\\results\\dti_screening\\dti_193ligands_6targets_20260405\\ai_docking_manifest.csv",
+  "target_cache_key": "e1848b223c23c1f8223f5ae9bd412153ce9b8668082f9b12cf64af40b5a95cd2",
+  "ligand_cache_key": "10781dd921f827e35dfccb8d5659c5efbf388b9e2e4751d2495beb600b817157",
+  "total_predictions": 1158,
+  "total_targets": 6,
+  "total_ligands": 193,
+  "selected_for_docking": 28,
+  "selected_and_docking_ready": 28,
+  "probability_threshold": 0.75,
+  "top_percent": 1.0,
+  "min_selected_per_target": 5,
+  "selected_per_target": {
+    "P00533": 5,
+    "P04626": 3,
+    "P0DTD1": 5,
+    "P15056": 5,
+    "P27487": 5,
+    "P29990": 5
+  },
+  "docking_ready_per_target": {
+    "P00533": 5,
+    "P04626": 3,
+    "P0DTD1": 5,
+    "P15056": 5,
+    "P27487": 5,
+    "P29990": 5
+  },
+  "top_hits_preview": [
+    {
+      "target_id": "P27487",
+      "ligand_name": "1-{[3-ethenyl-5-(methoxycarbonyl)-2-{[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}-3,4-dihydro-2h-pyran-4-yl]methyl}-1h,2h,3h,4h,9h-pyrido[3,4-b]indole-3-carboxylic acid",
+      "ligand_id": "1-{[3-ethenyl-5-(methoxycarbonyl)-2-{[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}-3,4-dihydro-2h-pyran-4-yl]methyl}-1h,2h,3h,4h,9h-pyrido[3,4-b]indole-3-carboxylic acid",
+      "prob_hit": 0.9470658302307129,
+      "rank_within_target": 1,
+      "selection_reason": "probability_and_top_percent",
+      "target_receptor_pdbqt_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\apolo_mvp_v1\\data\\targets\\clean\\20260404_trial_targets\\pdbqt\\receptor\\4A5S_receptor.pdbqt",
+      "grid_center_x": "11.927",
+      "grid_center_y": "31.487",
+      "grid_center_z": "68.362"
+    },
+    {
+      "target_id": "P27487",
+      "ligand_name": "1-{[3-ethenyl-5-(methoxycarbonyl)-2-{[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}-3,4-dihydro-2h-pyran-4-yl]methyl}-3h,4h,9h-pyrido[3,4-b]indole-3-carboxylic acid",
+      "ligand_id": "1-{[3-ethenyl-5-(methoxycarbonyl)-2-{[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}-3,4-dihydro-2h-pyran-4-yl]methyl}-3h,4h,9h-pyrido[3,4-b]indole-3-carboxylic acid",
+      "prob_hit": 0.9204816818237305,
+      "rank_within_target": 2,
+      "selection_reason": "probability_and_top_percent",
+      "target_receptor_pdbqt_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\apolo_mvp_v1\\data\\targets\\clean\\20260404_trial_targets\\pdbqt\\receptor\\4A5S_receptor.pdbqt",
+      "grid_center_x": "11.927",
+      "grid_center_y": "31.487",
+      "grid_center_z": "68.362"
+    },
+    {
+      "target_id": "P15056",
+      "ligand_name": "procyanidin a1",
+      "ligand_id": "procyanidin a1",
+      "prob_hit": 0.900993287563324,
+      "rank_within_target": 1,
+      "selection_reason": "probability_and_top_percent",
+      "target_receptor_pdbqt_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\apolo_mvp_v1\\data\\targets\\clean\\20260404_trial_targets\\pdbqt\\receptor\\1UWH_receptor.pdbqt",
+      "grid_center_x": "85.366",
+      "grid_center_y": "37.333",
+      "grid_center_z": "66.757"
+    },
+    {
+      "target_id": "P27487",
+      "ligand_name": "methyl (4s,5r,6s)-5-ethenyl-4-{9h-pyrido[3,4-b]indol-1-ylmethyl}-6-{[(2s,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}-5,6-dihydro-4h-pyran-3-carboxylate",
+      "ligand_id": "methyl (4s,5r,6s)-5-ethenyl-4-{9h-pyrido[3,4-b]indol-1-ylmethyl}-6-{[(2s,3r,4s,5s,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}-5,6-dihydro-4h-pyran-3-carboxylate",
+      "prob_hit": 0.898028552532196,
+      "rank_within_target": 3,
+      "selection_reason": "probability_and_top_percent",
+      "target_receptor_pdbqt_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\apolo_mvp_v1\\data\\targets\\clean\\20260404_trial_targets\\pdbqt\\receptor\\4A5S_receptor.pdbqt",
+      "grid_center_x": "11.927",
+      "grid_center_y": "31.487",
+      "grid_center_z": "68.362"
+    },
+    {
+      "target_id": "P27487",
+      "ligand_name": "procyanidin a1",
+      "ligand_id": "procyanidin a1",
+      "prob_hit": 0.8877489566802979,
+      "rank_within_target": 4,
+      "selection_reason": "probability_and_top_percent",
+      "target_receptor_pdbqt_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\apolo_mvp_v1\\data\\targets\\clean\\20260404_trial_targets\\pdbqt\\receptor\\4A5S_receptor.pdbqt",
+      "grid_center_x": "11.927",
+      "grid_center_y": "31.487",
+      "grid_center_z": "68.362"
+    },
+    {
+      "target_id": "P15056",
+      "ligand_name": "6-hydroxy-2,6-dimethylocta-2,7-dienoic acid",
+      "ligand_id": "6-hydroxy-2,6-dimethylocta-2,7-dienoic acid",
+      "prob_hit": 0.8751939535140991,
+      "rank_within_target": 2,
+      "selection_reason": "probability_and_top_percent",
+      "target_receptor_pdbqt_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\apolo_mvp_v1\\data\\targets\\clean\\20260404_trial_targets\\pdbqt\\receptor\\1UWH_receptor.pdbqt",
+      "grid_center_x": "85.366",
+      "grid_center_y": "37.333",
+      "grid_center_z": "66.757"
+    },
+    {
+      "target_id": "P15056",
+      "ligand_name": "(2z,6z)-10-isopropyl-3,7-dimethylcyclodeca-2,6-dien-1-one",
+      "ligand_id": "(2z,6z)-10-isopropyl-3,7-dimethylcyclodeca-2,6-dien-1-one",
+      "prob_hit": 0.8720406293869019,
+      "rank_within_target": 3,
+      "selection_reason": "probability_and_top_percent",
+      "target_receptor_pdbqt_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\apolo_mvp_v1\\data\\targets\\clean\\20260404_trial_targets\\pdbqt\\receptor\\1UWH_receptor.pdbqt",
+      "grid_center_x": "85.366",
+      "grid_center_y": "37.333",
+      "grid_center_z": "66.757"
+    },
+    {
+      "target_id": "P27487",
+      "ligand_name": "4-isopropyl-1-methylcyclodeca-2,7-dien-1-ol",
+      "ligand_id": "4-isopropyl-1-methylcyclodeca-2,7-dien-1-ol",
+      "prob_hit": 0.861395001411438,
+      "rank_within_target": 5,
+      "selection_reason": "probability_and_top_percent",
+      "target_receptor_pdbqt_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\apolo_mvp_v1\\data\\targets\\clean\\20260404_trial_targets\\pdbqt\\receptor\\4A5S_receptor.pdbqt",
+      "grid_center_x": "11.927",
+      "grid_center_y": "31.487",
+      "grid_center_z": "68.362"
+    },
+    {
+      "target_id": "P15056",
+      "ligand_name": "quinine",
+      "ligand_id": "quinine",
+      "prob_hit": 0.8512469530105591,
+      "rank_within_target": 4,
+      "selection_reason": "probability_and_top_percent",
+      "target_receptor_pdbqt_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\apolo_mvp_v1\\data\\targets\\clean\\20260404_trial_targets\\pdbqt\\receptor\\1UWH_receptor.pdbqt",
+      "grid_center_x": "85.366",
+      "grid_center_y": "37.333",
+      "grid_center_z": "66.757"
+    },
+    {
+      "target_id": "P15056",
+      "ligand_name": "(2s)-6-methyl-2-[(1s,4r)-4-(hydroxymethyl)cyclohexyl]hept-5-en-2-ol",
+      "ligand_id": "(2s)-6-methyl-2-[(1s,4r)-4-(hydroxymethyl)cyclohexyl]hept-5-en-2-ol",
+      "prob_hit": 0.8499128818511963,
+      "rank_within_target": 5,
+      "selection_reason": "probability_and_top_percent",
+      "target_receptor_pdbqt_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\apolo_mvp_v1\\data\\targets\\clean\\20260404_trial_targets\\pdbqt\\receptor\\1UWH_receptor.pdbqt",
+      "grid_center_x": "85.366",
+      "grid_center_y": "37.333",
+      "grid_center_z": "66.757"
+    },
+    {
+      "target_id": "P0DTD1",
+      "ligand_name": "procyanidin a1",
+      "ligand_id": "procyanidin a1",
+      "prob_hit": 0.8434769511222839,
+      "rank_within_target": 1,
+      "selection_reason": "probability_and_top_percent",
+      "target_receptor_pdbqt_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\apolo_mvp_v1\\data\\targets\\clean\\20260404_trial_targets\\pdbqt\\receptor\\6LU7_receptor.pdbqt",
+      "grid_center_x": "-9.997",
+      "grid_center_y": "13.086",
+      "grid_center_z": "67.796"
+    },
+    {
+      "target_id": "P00533",
+      "ligand_name": "(2z)-2-{2-[(1s,2r,4ar,8ar)-5-(hydroxymethyl)-1,2,4a-trimethyl-2,3,4,7,8,8a-hexahydronaphthalen-1-yl]ethyl}but-2-ene-1,4-diol",
+      "ligand_id": "(2z)-2-{2-[(1s,2r,4ar,8ar)-5-(hydroxymethyl)-1,2,4a-trimethyl-2,3,4,7,8,8a-hexahydronaphthalen-1-yl]ethyl}but-2-ene-1,4-diol",
+      "prob_hit": 0.8231785893440247,
+      "rank_within_target": 1,
+      "selection_reason": "probability_and_top_percent",
+      "target_receptor_pdbqt_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\apolo_mvp_v1\\data\\targets\\clean\\20260404_trial_targets\\pdbqt\\receptor\\1M17_receptor.pdbqt",
+      "grid_center_x": "22.014",
+      "grid_center_y": "0.253",
+      "grid_center_z": "52.794"
+    },
+    {
+      "target_id": "P00533",
+      "ligand_name": "4-isopropyl-1-methylcyclodeca-2,7-dien-1-ol",
+      "ligand_id": "4-isopropyl-1-methylcyclodeca-2,7-dien-1-ol",
+      "prob_hit": 0.8109591603279114,
+      "rank_within_target": 2,
+      "selection_reason": "probability_and_top_percent",
+      "target_receptor_pdbqt_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\apolo_mvp_v1\\data\\targets\\clean\\20260404_trial_targets\\pdbqt\\receptor\\1M17_receptor.pdbqt",
+      "grid_center_x": "22.014",
+      "grid_center_y": "0.253",
+      "grid_center_z": "52.794"
+    },
+    {
+      "target_id": "P29990",
+      "ligand_name": "methyl (1's,3s,4'as,5'ar,10'as)-2-hydroxy-1'-methyl-1',4'a,5',5'a,7',8',10',10'a-octahydrospiro[indole-3,6'-pyrano[3,4-f]indolizine]-4'-carboxylate",
+      "ligand_id": "methyl (1's,3s,4'as,5'ar,10'as)-2-hydroxy-1'-methyl-1',4'a,5',5'a,7',8',10',10'a-octahydrospiro[indole-3,6'-pyrano[3,4-f]indolizine]-4'-carboxylate",
+      "prob_hit": 0.808748185634613,
+      "rank_within_target": 1,
+      "selection_reason": "probability_and_top_percent",
+      "target_receptor_pdbqt_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\apolo_mvp_v1\\data\\targets\\clean\\20260404_trial_targets\\pdbqt\\receptor\\2JLQ_receptor.pdbqt",
+      "grid_center_x": "-11.169",
+      "grid_center_y": "9.824",
+      "grid_center_z": "-10.810"
+    },
+    {
+      "target_id": "P29990",
+      "ligand_name": "methyl (2e)-2-[(3s,6'r,7's,8'as)-6'-ethenyl-2-hydroxy-3',5',6',7',8',8'a-hexahydro-2'h-spiro[indole-3,1'-indolizin]-7'-yl]-3-methoxyprop-2-enoate",
+      "ligand_id": "methyl (2e)-2-[(3s,6'r,7's,8'as)-6'-ethenyl-2-hydroxy-3',5',6',7',8',8'a-hexahydro-2'h-spiro[indole-3,1'-indolizin]-7'-yl]-3-methoxyprop-2-enoate",
+      "prob_hit": 0.8020144701004028,
+      "rank_within_target": 2,
+      "selection_reason": "probability_and_top_percent",
+      "target_receptor_pdbqt_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\apolo_mvp_v1\\data\\targets\\clean\\20260404_trial_targets\\pdbqt\\receptor\\2JLQ_receptor.pdbqt",
+      "grid_center_x": "-11.169",
+      "grid_center_y": "9.824",
+      "grid_center_z": "-10.810"
+    },
+    {
+      "target_id": "P04626",
+      "ligand_name": "1-{[3-ethenyl-5-(methoxycarbonyl)-2-{[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}-3,4-dihydro-2h-pyran-4-yl]methyl}-3h,4h,9h-pyrido[3,4-b]indole-3-carboxylic acid",
+      "ligand_id": "1-{[3-ethenyl-5-(methoxycarbonyl)-2-{[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}-3,4-dihydro-2h-pyran-4-yl]methyl}-3h,4h,9h-pyrido[3,4-b]indole-3-carboxylic acid",
+      "prob_hit": 0.7800835371017456,
+      "rank_within_target": 1,
+      "selection_reason": "probability_and_top_percent",
+      "target_receptor_pdbqt_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\targets\\clean\\20260401_pdbqt_retry\\pdbqt\\receptor\\3PP0_receptor.pdbqt",
+      "grid_center_x": "25.856",
+      "grid_center_y": "30.612",
+      "grid_center_z": "7.552"
+    },
+    {
+      "target_id": "P0DTD1",
+      "ligand_name": "1-{[3-ethenyl-5-(methoxycarbonyl)-2-{[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}-3,4-dihydro-2h-pyran-4-yl]methyl}-3h,4h,9h-pyrido[3,4-b]indole-3-carboxylic acid",
+      "ligand_id": "1-{[3-ethenyl-5-(methoxycarbonyl)-2-{[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}-3,4-dihydro-2h-pyran-4-yl]methyl}-3h,4h,9h-pyrido[3,4-b]indole-3-carboxylic acid",
+      "prob_hit": 0.7687503695487976,
+      "rank_within_target": 2,
+      "selection_reason": "probability_and_top_percent",
+      "target_receptor_pdbqt_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\apolo_mvp_v1\\data\\targets\\clean\\20260404_trial_targets\\pdbqt\\receptor\\6LU7_receptor.pdbqt",
+      "grid_center_x": "-9.997",
+      "grid_center_y": "13.086",
+      "grid_center_z": "67.796"
+    },
+    {
+      "target_id": "P29990",
+      "ligand_name": "procyanidin a1",
+      "ligand_id": "procyanidin a1",
+      "prob_hit": 0.7683791518211365,
+      "rank_within_target": 3,
+      "selection_reason": "probability_and_top_percent",
+      "target_receptor_pdbqt_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\apolo_mvp_v1\\data\\targets\\clean\\20260404_trial_targets\\pdbqt\\receptor\\2JLQ_receptor.pdbqt",
+      "grid_center_x": "-11.169",
+      "grid_center_y": "9.824",
+      "grid_center_z": "-10.810"
+    },
+    {
+      "target_id": "P00533",
+      "ligand_name": "4,8,13,17-tetramethylicosa-2,4,6,8,10,12,14,16,18-nonaenedioic acid",
+      "ligand_id": "4,8,13,17-tetramethylicosa-2,4,6,8,10,12,14,16,18-nonaenedioic acid",
+      "prob_hit": 0.7680858373641968,
+      "rank_within_target": 3,
+      "selection_reason": "probability_and_top_percent",
+      "target_receptor_pdbqt_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\apolo_mvp_v1\\data\\targets\\clean\\20260404_trial_targets\\pdbqt\\receptor\\1M17_receptor.pdbqt",
+      "grid_center_x": "22.014",
+      "grid_center_y": "0.253",
+      "grid_center_z": "52.794"
+    },
+    {
+      "target_id": "P04626",
+      "ligand_name": "1-{[3-ethenyl-5-(methoxycarbonyl)-2-{[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}-3,4-dihydro-2h-pyran-4-yl]methyl}-1h,2h,3h,4h,9h-pyrido[3,4-b]indole-3-carboxylic acid",
+      "ligand_id": "1-{[3-ethenyl-5-(methoxycarbonyl)-2-{[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}-3,4-dihydro-2h-pyran-4-yl]methyl}-1h,2h,3h,4h,9h-pyrido[3,4-b]indole-3-carboxylic acid",
+      "prob_hit": 0.7678828835487366,
+      "rank_within_target": 2,
+      "selection_reason": "probability_and_top_percent",
+      "target_receptor_pdbqt_path": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\targets\\clean\\20260401_pdbqt_retry\\pdbqt\\receptor\\3PP0_receptor.pdbqt",
+      "grid_center_x": "25.856",
+      "grid_center_y": "30.612",
+      "grid_center_z": "7.552"
+    }
+  ]
+}

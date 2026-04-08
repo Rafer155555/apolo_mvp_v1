@@ -1,0 +1,2 @@
+cluster_id,cluster_size,best_affinity_kcal_mol,representative_model_index,member_model_indices,representative_pose_path
+1,2,-8.668,1,1|2,data\docking\results_v20260405\docking_193ligands_6targets_20260405\pairs\P29990_741c850b17a5__methyl_2e_-2-_3s_6_r_7_s_8_as_-6_-ethenyl-2-hydr_d2fa72e15204\cluster_representatives\cluster_1_representative.pdbqt

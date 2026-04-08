@@ -1,0 +1,86 @@
+{
+  "run_id": "docking_top_hits_clustered_20260401",
+  "manifest_csv": "data\\results\\dti_screening\\dti_full_20260401\\ai_docking_manifest.csv",
+  "config_path": "config\\docking_params.yaml",
+  "config": {
+    "selection": {
+      "use_selected_only": true,
+      "docking_ready_only": true,
+      "probability_threshold": 0.75,
+      "top_n_per_target": 50,
+      "include_fallback_selected": false
+    },
+    "vina": {
+      "binary": "",
+      "exhaustiveness": 16,
+      "num_modes": 10,
+      "energy_range": 3,
+      "seed": 20260401,
+      "cpu": 0,
+      "timeout_seconds": 600
+    },
+    "preparation": {
+      "ligand_embed_seed": 42,
+      "allow_receptor_fallback": true,
+      "cleanup_temp_files": true
+    },
+    "validation": {
+      "redocking_enabled": true,
+      "rmsd_threshold_a": 2.0,
+      "require_cocrystal_ligand": true,
+      "require_pass_for_screening": true
+    },
+    "postprocess": {
+      "pose_clustering_enabled": true,
+      "cluster_rmsd_threshold_a": 2.0,
+      "save_cluster_representatives": true
+    },
+    "checkpoint": {
+      "retry_failed": false
+    }
+  },
+  "generated_at": "2026-04-04T17:34:18",
+  "vina_executable": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\apolo_mvp_v1\\vina.exe",
+  "vina_version": "AutoDock Vina v1.2.7",
+  "selection": {
+    "target_ids": [],
+    "ligand_names": [],
+    "top_n_per_target": 50,
+    "probability_threshold": 0.75,
+    "include_fallback_selected": false,
+    "use_selected_only": true
+  },
+  "validation": {
+    "redocking_enabled": true,
+    "rmsd_threshold_a": 2.0,
+    "require_cocrystal_ligand": true,
+    "require_pass_for_screening": true,
+    "passed_targets": [
+      "P15056",
+      "P27487"
+    ]
+  },
+  "postprocess": {
+    "pose_clustering_enabled": true,
+    "cluster_rmsd_threshold_a": 2.0,
+    "save_cluster_representatives": true
+  },
+  "counts": {
+    "input_rows": 25,
+    "selected_rows": 10,
+    "successful_pairs": 10,
+    "failed_pairs": 0,
+    "validated_targets": 2,
+    "targets_passing_redocking": 2,
+    "pairs_with_pose_clustering": 0
+  },
+  "artifacts": {
+    "results_root": "data\\docking\\results_v20260401",
+    "run_dir": "data\\docking\\results_v20260401\\docking_top_hits_clustered_20260401",
+    "results_csv": "data\\docking\\results_v20260401\\docking_top_hits_clustered_20260401\\docking_results.csv",
+    "best_hits_csv": "data\\docking\\results_v20260401\\docking_top_hits_clustered_20260401\\best_docking_hits.csv",
+    "checkpoint_json": "data\\docking\\results_v20260401\\docking_top_hits_clustered_20260401\\checkpoint_state.json",
+    "redocking_csv": "data\\docking\\results_v20260401\\docking_top_hits_clustered_20260401\\redocking\\redocking_summary.csv",
+    "pose_cluster_summary_csv": "data\\docking\\results_v20260401\\docking_top_hits_clustered_20260401\\pose_cluster_summary.csv"
+  }
+}

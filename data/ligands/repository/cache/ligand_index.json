@@ -1,0 +1,35 @@
+{
+  "smiles": {
+    "COC1=C(C=CC(=C1)C=CC(=O)CC(=O)C=CC2=CC(=C(C=C2)O)OC)O": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\ligands\\repository\\compounds\\Curcumin.json",
+    "C1=CC(=C(C=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O)O": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\ligands\\repository\\compounds\\Quercetin.json",
+    "C1=CC(=CC=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\ligands\\repository\\compounds\\Kaempferol.json",
+    "C1=C2C3=C(C(=C1O)O)OC(=O)C4=CC(=C(C(=C43)OC2=O)O)O": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\ligands\\repository\\compounds\\Ellagic_Acid.json",
+    "C1=C(C=C(C(=C1O)O)O)C(=O)O": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\ligands\\repository\\compounds\\Gallic_Acid.json",
+    "CN1C=NC2=C1C(=O)N(C(=O)N2C)C": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\ligands\\repository\\compounds\\Caffeine.json",
+    "CN1C=NC2=C1C(=O)NC(=O)N2C": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\ligands\\repository\\compounds\\Theobromine.json",
+    "C1C(C(C(CC1(C(=O)O)O)OC(=O)C=CC2=CC(=C(C=C2)O)O)O)O": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\ligands\\repository\\compounds\\Chlorogenic_Acid.json",
+    "C1C(C(OC2=CC(=CC(=C21)O)O)C3=CC(=C(C=C3)O)O)O": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\ligands\\repository\\compounds\\Catechin.json",
+    "COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\ligands\\repository\\compounds\\Curcumin.json",
+    "O=c1c(O)c(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\ligands\\repository\\compounds\\Quercetin.json",
+    "O=c1c(O)c(-c2ccc(O)cc2)oc2cc(O)cc(O)c12": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\ligands\\repository\\compounds\\Kaempferol.json",
+    "O=c1oc2c(O)c(O)cc3c(=O)oc4c(O)c(O)cc1c4c23": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\ligands\\repository\\compounds\\Ellagic_Acid.json",
+    "O=C(O)c1cc(O)c(O)c(O)c1": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\ligands\\repository\\compounds\\Gallic_Acid.json",
+    "Cn1c(=O)c2c(ncn2C)n(C)c1=O": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\ligands\\repository\\compounds\\Caffeine.json",
+    "Cn1cnc2c1c(=O)[nH]c(=O)n2C": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\ligands\\repository\\compounds\\Theobromine.json",
+    "O=C(/C=C/c1ccc(O)c(O)c1)O[C@@H]1C[C@](O)(C(=O)O)C[C@@H](O)[C@H]1O": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\ligands\\repository\\compounds\\Chlorogenic_Acid.json",
+    "Oc1cc(O)c2c(c1)O[C@H](c1ccc(O)c(O)c1)[C@@H](O)C2": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\ligands\\repository\\compounds\\Catechin.json",
+    "Oc1cc(O)c2c(c1)O[C@H](c1ccc(O)c(O)c1)[C@H](O)C2": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\ligands\\repository\\compounds\\Epicatechin.json"
+  },
+  "inchikey": {
+    "VFLDPWHFBUODDF-FCXRPNKRSA-N": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\ligands\\repository\\compounds\\Curcumin.json",
+    "REFJWTPEDVJJIY-UHFFFAOYSA-N": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\ligands\\repository\\compounds\\Quercetin.json",
+    "IYRMWMYZSQPJKC-UHFFFAOYSA-N": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\ligands\\repository\\compounds\\Kaempferol.json",
+    "AFSDNFLWKVMVRB-UHFFFAOYSA-N": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\ligands\\repository\\compounds\\Ellagic_Acid.json",
+    "LNTHITQWFMADLM-UHFFFAOYSA-N": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\ligands\\repository\\compounds\\Gallic_Acid.json",
+    "RYYVLZVUVIJVGH-UHFFFAOYSA-N": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\ligands\\repository\\compounds\\Caffeine.json",
+    "YAPQBXQYLJRXSA-UHFFFAOYSA-N": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\ligands\\repository\\compounds\\Theobromine.json",
+    "CWVRJTMFETXNAD-JUHZACGLSA-N": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\ligands\\repository\\compounds\\Chlorogenic_Acid.json",
+    "PFTAWBLQPZVEMU-DZGCQCFKSA-N": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\ligands\\repository\\compounds\\Catechin.json",
+    "PFTAWBLQPZVEMU-UKRRQHHQSA-N": "C:\\Users\\rafer\\Downloads\\Pruebas GC\\data\\ligands\\repository\\compounds\\Epicatechin.json"
+  }
+}

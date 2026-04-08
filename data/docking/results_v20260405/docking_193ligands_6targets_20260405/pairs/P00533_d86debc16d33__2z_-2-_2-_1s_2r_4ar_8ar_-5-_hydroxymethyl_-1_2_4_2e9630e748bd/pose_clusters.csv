@@ -1,0 +1,4 @@
+cluster_id,cluster_size,best_affinity_kcal_mol,representative_model_index,member_model_indices,representative_pose_path
+1,6,-7.392,1,1|4|6|8|9|10,data\docking\results_v20260405\docking_193ligands_6targets_20260405\pairs\P00533_d86debc16d33__2z_-2-_2-_1s_2r_4ar_8ar_-5-_hydroxymethyl_-1_2_4_2e9630e748bd\cluster_representatives\cluster_1_representative.pdbqt
+2,3,-7.244,2,2|3|7,data\docking\results_v20260405\docking_193ligands_6targets_20260405\pairs\P00533_d86debc16d33__2z_-2-_2-_1s_2r_4ar_8ar_-5-_hydroxymethyl_-1_2_4_2e9630e748bd\cluster_representatives\cluster_2_representative.pdbqt
+3,1,-6.728,5,5,data\docking\results_v20260405\docking_193ligands_6targets_20260405\pairs\P00533_d86debc16d33__2z_-2-_2-_1s_2r_4ar_8ar_-5-_hydroxymethyl_-1_2_4_2e9630e748bd\cluster_representatives\cluster_3_representative.pdbqt

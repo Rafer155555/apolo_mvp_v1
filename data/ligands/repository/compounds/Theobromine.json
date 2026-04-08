@@ -1,0 +1,15 @@
+{
+  "query": "Theobromine",
+  "input_label": "Theobromine",
+  "source": "PubChem",
+  "pubchem_cid": "5429",
+  "canonical_smiles": "CN1C=NC2=C1C(=O)NC(=O)N2C",
+  "isomeric_smiles": "CN1C=NC2=C1C(=O)NC(=O)N2C",
+  "inchikey": "YAPQBXQYLJRXSA-UHFFFAOYSA-N",
+  "iupac_name": "3,7-dimethylpurine-2,6-dione",
+  "molecular_formula": "C7H8N4O2",
+  "molecular_weight": "180.16",
+  "synonyms": "theobromine | 83-67-0 | 3,7-Dimethylxanthine | Diurobromine | Theosalvose | Santheose | Teobromin | Theostene | Thesal | 3,7-Dimethyl-3,7-dihydro-1H-purine-2,6-dione",
+  "title": "theobromine",
+  "stored_at": "2026-04-01T12:00:20"
+}
