@@ -8,6 +8,16 @@ La prioridad de esta distribucion es dejar una base publica, reproducible y
 trazable sin subir artefactos gigantes o temporales que compliquen el push a
 GitHub.
 
+## Highlights
+
+- flujo end-to-end de cribado virtual asistido por IA y docking molecular
+- biblioteca botanica priorizada de Ecuador y Amazonia
+- 6 targets terapeuticos consolidados
+- 193 ligandos retenidos desde una entrada inicial de 500
+- 1158 pares evaluados por screening AI
+- 20 pares finales dockeados con `docking_status=success`
+- corridas de referencia incluidas para `20260401` y `20260405`
+
 ## Alcance del MVP
 
 Este MVP incluye:
